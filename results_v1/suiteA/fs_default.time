@@ -1,0 +1,23 @@
+	Command being timed: "foldseek easy-search ~/vabench/data/scope/dom ~/vabench/db/scope40_fs ~/vabench/results/suiteA/fs_default.m8 ~/vabench/results/suiteA/fs_tmp -e 10 --max-seqs 2000 --format-output query,target,evalue,bits,alntmscore,prob"
+	User time (seconds): 30396.59
+	System time (seconds): 321.35
+	Percent of CPU this job got: 278%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:04:03
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2461788
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 259
+	Minor (reclaiming a frame) page faults: 1399250
+	Voluntary context switches: 2962
+	Involuntary context switches: 412216
+	Swaps: 0
+	File system inputs: 186016
+	File system outputs: 10862600
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

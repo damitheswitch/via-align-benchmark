@@ -1,0 +1,4 @@
+fpr	cutoff_z	hard_pairs	affected_hard_pairs	affected_found_as_used	affected_found_moved	recall_published	recall_with_moved_files
+0.434%	5.0	18433	810	75	372	0.28145	0.29756
+0.5%	4.8	18433	810	78	383	0.29854	0.31509
+1%	4.1	18433	810	95	428	0.37422	0.39229

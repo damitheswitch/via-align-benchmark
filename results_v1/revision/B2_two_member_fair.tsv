@@ -1,0 +1,14 @@
+groups	tool	recall	search_minus	lo	hi
+177	search	0.66667	0.00000	0.00000	0.00000
+177	Foldseek iterative 0, same databases	0.49379	0.17288	0.13220	0.21610
+177	VIA aligner (Z)	0.50621	0.16045	0.11243	0.20650
+177	Foldseek (bits)	0.53531	0.13136	0.09096	0.17345
+177	Foldseek iterative 0 (bits)	0.52627	0.14040	0.09887	0.18333
+177	Foldseek iterative 3 (bits)	0.51525	0.15141	0.10876	0.19520
+177	Foldseek TM mode (mean TM, weaker direction)	0.53023	0.13644	0.09068	0.18192
+177	LoL-align mode 0 (bits)	0.53390	0.13277	0.09011	0.17429
+177	LoL-align mode 1 (bits)	0.53503	0.13164	0.08926	0.17401
+177	Reseek 3.01 (-log10 P)	0.42006	0.24661	0.20000	0.29266
+177	DaliLite (Z)	0.46497	0.20169	0.14858	0.25198
+177	US-align (mean TM)	0.52627	0.14040	0.09434	0.18729
+177	GTalign (mean TM)	0.52373	0.14294	0.09463	0.19097

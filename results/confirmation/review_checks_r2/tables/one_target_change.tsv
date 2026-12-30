@@ -1,0 +1,97 @@
+database	lead_over	rule	part	lead	lo	hi	share_percent
+full database	LoL-align	strict	whole lead	8.0963	5.1106	11.0435	100.0000
+one target per group, mean of 20	LoL-align	strict	whole lead	5.7543	2.7675	8.5892	100.0000
+full minus one target	LoL-align	strict	whole lead	2.3420	1.0117	3.9475	100.0000
+full database	LoL-align	strict	TM < 0.45	6.2644	4.2357	8.6206	77.3736
+one target per group, mean of 20	LoL-align	strict	TM < 0.45	4.6695	2.6510	6.6809	81.1486
+full minus one target	LoL-align	strict	TM < 0.45	1.5948	0.5579	2.9942	68.0982
+full database	LoL-align	strict	TM 0.45-0.55	2.1049	0.3524	3.6411	25.9982
+one target per group, mean of 20	LoL-align	strict	TM 0.45-0.55	1.3218	-0.4446	3.0300	22.9713
+full minus one target	LoL-align	strict	TM 0.45-0.55	0.7830	0.0757	1.4103	33.4356
+full database	LoL-align	strict	TM >= 0.55	-0.2730	-0.9634	0.1953	-3.3718
+one target per group, mean of 20	LoL-align	strict	TM >= 0.55	-0.2371	-0.9730	0.2361	-4.1199
+full minus one target	LoL-align	strict	TM >= 0.55	-0.0359	-0.3157	0.2074	-1.5337
+full database	Foldseek	strict	whole lead	13.0508	10.1796	16.5679	100.0000
+one target per group, mean of 20	Foldseek	strict	whole lead	11.2823	8.1146	14.4944	100.0000
+full minus one target	Foldseek	strict	whole lead	1.7684	0.5391	3.5466	100.0000
+full database	Foldseek	strict	TM < 0.45	4.6911	2.8205	6.8837	35.9450
+one target per group, mean of 20	Foldseek	strict	TM < 0.45	2.8736	0.8877	4.8201	25.4696
+full minus one target	Foldseek	strict	TM < 0.45	1.8175	0.7496	3.2874	102.7759
+full database	Foldseek	strict	TM 0.45-0.55	6.0536	4.1496	8.2868	46.3853
+one target per group, mean of 20	Foldseek	strict	TM 0.45-0.55	5.7220	3.6857	7.9526	50.7163
+full minus one target	Foldseek	strict	TM 0.45-0.55	0.3317	-0.3965	1.1565	18.7542
+full database	Foldseek	strict	TM >= 0.55	2.3060	1.3182	3.6345	17.6697
+one target per group, mean of 20	Foldseek	strict	TM >= 0.55	2.6868	1.5650	3.9425	23.8141
+full minus one target	Foldseek	strict	TM >= 0.55	-0.3807	-0.7824	0.1293	-21.5301
+full database	US-align	strict	whole lead	9.4935	5.5468	13.1176	100.0000
+one target per group, mean of 20	US-align	strict	whole lead	7.1049	3.4145	10.6760	100.0000
+full minus one target	US-align	strict	whole lead	2.3886	0.8749	3.8005	100.0000
+full database	US-align	strict	TM < 0.45	9.6552	7.0280	12.6596	101.7026
+one target per group, mean of 20	US-align	strict	TM < 0.45	7.7838	5.5375	10.3162	109.5551
+full minus one target	US-align	strict	TM < 0.45	1.8714	0.7949	3.1433	78.3459
+full database	US-align	strict	TM 0.45-0.55	0.3843	-2.7312	3.0296	4.0484
+one target per group, mean of 20	US-align	strict	TM 0.45-0.55	-0.1976	-3.0510	2.6360	-2.7806
+full minus one target	US-align	strict	TM 0.45-0.55	0.5819	-0.5330	1.2591	24.3609
+full database	US-align	strict	TM >= 0.55	-0.5460	-1.2876	-0.0289	-5.7510
+one target per group, mean of 20	US-align	strict	TM >= 0.55	-0.4813	-1.2667	-0.0230	-6.7745
+full minus one target	US-align	strict	TM >= 0.55	-0.0647	-0.3211	0.1724	-2.7068
+full database	via aligner	strict	whole lead	13.6722	9.5441	18.2367	100.0000
+one target per group, mean of 20	via aligner	strict	whole lead	11.7960	7.5102	16.2278	100.0000
+full minus one target	via aligner	strict	whole lead	1.8762	0.3715	3.6704	100.0000
+full database	via aligner	strict	TM < 0.45	7.0259	4.6737	9.6296	51.3880
+one target per group, mean of 20	via aligner	strict	TM < 0.45	5.3125	3.3084	7.4605	45.0365
+full minus one target	via aligner	strict	TM < 0.45	1.7134	0.6496	2.9429	91.3210
+full database	via aligner	strict	TM 0.45-0.55	5.9207	3.2157	8.8400	43.3050
+one target per group, mean of 20	via aligner	strict	TM 0.45-0.55	5.3376	2.5144	8.5593	45.2497
+full minus one target	via aligner	strict	TM 0.45-0.55	0.5831	-0.3142	1.3341	31.0785
+full database	via aligner	strict	TM >= 0.55	0.7256	-0.2886	2.3093	5.3069
+one target per group, mean of 20	via aligner	strict	TM >= 0.55	1.1458	-0.1788	2.6675	9.7138
+full minus one target	via aligner	strict	TM >= 0.55	-0.4203	-0.8697	0.1414	-22.3995
+full database	LoL-align	ties shared	whole lead	8.0963	5.1106	11.0435	100.0000
+one target per group, mean of 20	LoL-align	ties shared	whole lead	5.7433	2.7675	8.5892	100.0000
+full minus one target	LoL-align	ties shared	whole lead	2.3530	1.0117	3.9475	100.0000
+full database	LoL-align	ties shared	TM < 0.45	6.2644	4.2357	8.6206	77.3736
+one target per group, mean of 20	LoL-align	ties shared	TM < 0.45	4.6609	2.6510	6.6809	81.1541
+full minus one target	LoL-align	ties shared	TM < 0.45	1.6034	0.5566	2.9962	68.1457
+full database	LoL-align	ties shared	TM 0.45-0.55	2.1049	0.3508	3.6411	25.9982
+one target per group, mean of 20	LoL-align	ties shared	TM 0.45-0.55	1.3194	-0.4446	3.0300	22.9736
+full minus one target	LoL-align	ties shared	TM 0.45-0.55	0.7854	0.0733	1.4119	33.3808
+full database	LoL-align	ties shared	TM >= 0.55	-0.2730	-0.9634	0.1953	-3.3718
+one target per group, mean of 20	LoL-align	ties shared	TM >= 0.55	-0.2371	-0.9730	0.2361	-4.1278
+full minus one target	LoL-align	ties shared	TM >= 0.55	-0.0359	-0.3155	0.2074	-1.5266
+full database	Foldseek	ties shared	whole lead	12.9140	9.8020	16.1608	100.0000
+one target per group, mean of 20	Foldseek	ties shared	whole lead	10.8922	7.7369	13.9412	100.0000
+full minus one target	Foldseek	ties shared	whole lead	2.0218	0.6537	3.5706	100.0000
+full database	Foldseek	ties shared	TM < 0.45	4.6390	2.7135	6.7370	35.9222
+one target per group, mean of 20	Foldseek	ties shared	TM < 0.45	2.7276	0.7670	4.6786	25.0418
+full minus one target	Foldseek	ties shared	TM < 0.45	1.9114	0.8079	3.3263	94.5390
+full database	Foldseek	ties shared	TM 0.45-0.55	5.9930	4.0121	8.0449	46.4072
+one target per group, mean of 20	Foldseek	ties shared	TM 0.45-0.55	5.5911	3.5263	7.7770	51.3314
+full minus one target	Foldseek	ties shared	TM 0.45-0.55	0.4019	-0.4237	1.0982	19.8786
+full database	Foldseek	ties shared	TM >= 0.55	2.2820	1.2436	3.4912	17.6706
+one target per group, mean of 20	Foldseek	ties shared	TM >= 0.55	2.5735	1.4922	3.8372	23.6268
+full minus one target	Foldseek	ties shared	TM >= 0.55	-0.2915	-0.7453	0.1239	-14.4176
+full database	US-align	ties shared	whole lead	9.4935	5.5468	13.1176	100.0000
+one target per group, mean of 20	US-align	ties shared	whole lead	7.1049	3.3836	10.6760	100.0000
+full minus one target	US-align	ties shared	whole lead	2.3886	0.8749	3.7992	100.0000
+full database	US-align	ties shared	TM < 0.45	9.6552	7.0280	12.6596	101.7026
+one target per group, mean of 20	US-align	ties shared	TM < 0.45	7.7838	5.5375	10.3162	109.5551
+full minus one target	US-align	ties shared	TM < 0.45	1.8714	0.7949	3.1433	78.3459
+full database	US-align	ties shared	TM 0.45-0.55	0.3843	-2.7312	3.0045	4.0484
+one target per group, mean of 20	US-align	ties shared	TM 0.45-0.55	-0.1976	-3.0594	2.6256	-2.7806
+full minus one target	US-align	ties shared	TM 0.45-0.55	0.5819	-0.5319	1.2591	24.3609
+full database	US-align	ties shared	TM >= 0.55	-0.5460	-1.2876	-0.0289	-5.7510
+one target per group, mean of 20	US-align	ties shared	TM >= 0.55	-0.4813	-1.2667	-0.0230	-6.7745
+full minus one target	US-align	ties shared	TM >= 0.55	-0.0647	-0.3211	0.1724	-2.7068
+full database	via aligner	ties shared	whole lead	13.6722	9.4381	18.1533	100.0000
+one target per group, mean of 20	via aligner	ties shared	whole lead	11.7452	7.4767	16.1503	100.0000
+full minus one target	via aligner	ties shared	whole lead	1.9270	0.3991	3.6623	100.0000
+full database	via aligner	ties shared	TM < 0.45	7.0259	4.6724	9.6296	51.3880
+one target per group, mean of 20	via aligner	ties shared	TM < 0.45	5.3063	3.3052	7.4604	45.1788
+full minus one target	via aligner	ties shared	TM < 0.45	1.7195	0.6502	2.9431	89.2344
+full database	via aligner	ties shared	TM 0.45-0.55	5.9207	3.1984	8.7731	43.3050
+one target per group, mean of 20	via aligner	ties shared	TM 0.45-0.55	5.3002	2.4921	8.5585	45.1266
+full minus one target	via aligner	ties shared	TM 0.45-0.55	0.6205	-0.3080	1.3438	32.2021
+full database	via aligner	ties shared	TM >= 0.55	0.7256	-0.3125	2.2728	5.3069
+one target per group, mean of 20	via aligner	ties shared	TM >= 0.55	1.1386	-0.1970	2.6464	9.6946
+full minus one target	via aligner	ties shared	TM >= 0.55	-0.4131	-0.8592	0.1441	-21.4365

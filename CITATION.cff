@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, please cite it."
+title: "Data and code for a temporal benchmark of via-align for remote homology detection"
+type: dataset
+authors:
+  - family-names: Charradi
+    given-names: Imad
+    orcid: "https://orcid.org/0009-0006-3334-6157"
+    affiliation: "School of Artificial Intelligence, Xidian University"
+version: 1.0.0
+doi: 10.5281/zenodo.25665321
+license:
+  - CC-BY-4.0
+  - MIT
+keywords: [protein structure alignment, structure search, remote homology, benchmark, ECOD]

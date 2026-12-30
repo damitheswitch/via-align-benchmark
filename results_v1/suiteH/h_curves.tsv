@@ -1,0 +1,608 @@
+tool	fpr	recall
+via search (score+z)	0.00010	0.03977
+via search (score+z)	0.00011	0.04535
+via search (score+z)	0.00013	0.05843
+via search (score+z)	0.00014	0.07156
+via search (score+z)	0.00016	0.08995
+via search (score+z)	0.00018	0.10476
+via search (score+z)	0.00020	0.12347
+via search (score+z)	0.00022	0.14279
+via search (score+z)	0.00025	0.17132
+via search (score+z)	0.00028	0.20843
+via search (score+z)	0.00032	0.24944
+via search (score+z)	0.00036	0.26865
+via search (score+z)	0.00040	0.28655
+via search (score+z)	0.00045	0.29973
+via search (score+z)	0.00050	0.31400
+via search (score+z)	0.00056	0.33131
+via search (score+z)	0.00063	0.34373
+via search (score+z)	0.00071	0.35865
+via search (score+z)	0.00079	0.37080
+via search (score+z)	0.00089	0.38529
+via search (score+z)	0.00100	0.39836
+via search (score+z)	0.00112	0.41502
+via search (score+z)	0.00126	0.43021
+via search (score+z)	0.00141	0.44469
+via search (score+z)	0.00159	0.46167
+via search (score+z)	0.00178	0.48044
+via search (score+z)	0.00199	0.49938
+via search (score+z)	0.00224	0.51929
+via search (score+z)	0.00251	0.53822
+via search (score+z)	0.00282	0.55677
+via search (score+z)	0.00316	0.57723
+via search (score+z)	0.00355	0.59784
+via search (score+z)	0.00398	0.62046
+Foldseek (bits)	0.00010	0.05148
+Foldseek (bits)	0.00011	0.06130
+Foldseek (bits)	0.00013	0.06781
+Foldseek (bits)	0.00014	0.08398
+Foldseek (bits)	0.00016	0.09640
+Foldseek (bits)	0.00018	0.11452
+Foldseek (bits)	0.00020	0.12960
+Foldseek (bits)	0.00022	0.14078
+Foldseek (bits)	0.00025	0.14941
+Foldseek (bits)	0.00028	0.16036
+Foldseek (bits)	0.00032	0.17306
+Foldseek (bits)	0.00036	0.18147
+Foldseek (bits)	0.00040	0.19069
+Foldseek (bits)	0.00045	0.20002
+Foldseek (bits)	0.00050	0.20594
+Foldseek (bits)	0.00056	0.21738
+Foldseek (bits)	0.00063	0.22422
+Foldseek (bits)	0.00071	0.23789
+Foldseek (bits)	0.00079	0.24483
+Foldseek (bits)	0.00089	0.25156
+Foldseek (bits)	0.00100	0.25921
+Foldseek (bits)	0.00112	0.26805
+Foldseek (bits)	0.00126	0.27901
+Foldseek (bits)	0.00141	0.28791
+Foldseek (bits)	0.00159	0.29849
+Foldseek (bits)	0.00178	0.30782
+Foldseek (bits)	0.00199	0.30782
+Foldseek (bits)	0.00224	0.31758
+Foldseek (bits)	0.00251	0.32832
+Foldseek (bits)	0.00282	0.34010
+Foldseek (bits)	0.00316	0.34010
+Foldseek (bits)	0.00355	0.35355
+Foldseek (bits)	0.00398	0.36646
+Foldseek (bits)	0.00447	0.38116
+Foldseek (bits)	0.00501	0.38116
+Foldseek (bits)	0.00562	0.39657
+Foldseek (bits)	0.00631	0.41361
+Foldseek (bits)	0.00708	0.41361
+Foldseek (bits)	0.00794	0.43151
+Foldseek (bits)	0.00891	0.43151
+Foldseek (bits)	0.01000	0.44751
+Foldseek (bits) + one hop	0.00010	0.04432
+Foldseek (bits) + one hop	0.00011	0.05311
+Foldseek (bits) + one hop	0.00013	0.05837
+Foldseek (bits) + one hop	0.00014	0.06412
+Foldseek (bits) + one hop	0.00016	0.07752
+Foldseek (bits) + one hop	0.00018	0.09266
+Foldseek (bits) + one hop	0.00020	0.10926
+Foldseek (bits) + one hop	0.00022	0.12847
+Foldseek (bits) + one hop	0.00025	0.17593
+Foldseek (bits) + one hop	0.00028	0.19281
+Foldseek (bits) + one hop	0.00032	0.21141
+Foldseek (bits) + one hop	0.00036	0.22709
+Foldseek (bits) + one hop	0.00040	0.23078
+Foldseek (bits) + one hop	0.00045	0.24440
+Foldseek (bits) + one hop	0.00050	0.25351
+Foldseek (bits) + one hop	0.00056	0.26767
+Foldseek (bits) + one hop	0.00063	0.28693
+Foldseek (bits) + one hop	0.00071	0.30066
+Foldseek (bits) + one hop	0.00079	0.30066
+Foldseek (bits) + one hop	0.00089	0.31069
+Foldseek (bits) + one hop	0.00100	0.33820
+Foldseek (bits) + one hop	0.00112	0.34818
+Foldseek (bits) + one hop	0.00126	0.36592
+Foldseek (bits) + one hop	0.00141	0.37889
+Foldseek (bits) + one hop	0.00159	0.40194
+Foldseek (bits) + one hop	0.00178	0.41442
+Foldseek (bits) + one hop	0.00199	0.41442
+Foldseek (bits) + one hop	0.00224	0.42657
+Foldseek (bits) + one hop	0.00251	0.43666
+Foldseek (bits) + one hop	0.00282	0.44854
+Foldseek (bits) + one hop	0.00316	0.46259
+Foldseek (bits) + one hop	0.00355	0.46259
+Foldseek (bits) + one hop	0.00398	0.47751
+Foldseek (bits) + one hop	0.00447	0.49439
+Foldseek (bits) + one hop	0.00501	0.51137
+Foldseek (bits) + one hop	0.00562	0.52835
+Foldseek (bits) + one hop	0.00631	0.52835
+Foldseek (bits) + one hop	0.00708	0.54316
+Foldseek (bits) + one hop	0.00794	0.55607
+Foldseek (bits) + one hop	0.00891	0.57299
+Foldseek (bits) + one hop	0.01000	0.57299
+Foldseek iterative 0 (bits)	0.00010	0.05246
+Foldseek iterative 0 (bits)	0.00011	0.06054
+Foldseek iterative 0 (bits)	0.00013	0.07237
+Foldseek iterative 0 (bits)	0.00014	0.08007
+Foldseek iterative 0 (bits)	0.00016	0.09195
+Foldseek iterative 0 (bits)	0.00018	0.10308
+Foldseek iterative 0 (bits)	0.00020	0.11897
+Foldseek iterative 0 (bits)	0.00022	0.13264
+Foldseek iterative 0 (bits)	0.00025	0.14550
+Foldseek iterative 0 (bits)	0.00028	0.15630
+Foldseek iterative 0 (bits)	0.00032	0.16508
+Foldseek iterative 0 (bits)	0.00036	0.17539
+Foldseek iterative 0 (bits)	0.00040	0.18489
+Foldseek iterative 0 (bits)	0.00045	0.19595
+Foldseek iterative 0 (bits)	0.00050	0.20545
+Foldseek iterative 0 (bits)	0.00056	0.21754
+Foldseek iterative 0 (bits)	0.00063	0.23230
+Foldseek iterative 0 (bits)	0.00071	0.24494
+Foldseek iterative 0 (bits)	0.00079	0.25498
+Foldseek iterative 0 (bits)	0.00089	0.27190
+Foldseek iterative 0 (bits)	0.00100	0.28265
+Foldseek iterative 0 (bits)	0.00112	0.29453
+Foldseek iterative 0 (bits)	0.00126	0.30695
+Foldseek iterative 0 (bits)	0.00141	0.31926
+Foldseek iterative 0 (bits)	0.00159	0.32632
+Foldseek iterative 0 (bits)	0.00178	0.34210
+Foldseek iterative 0 (bits)	0.00199	0.34943
+Foldseek iterative 0 (bits)	0.00224	0.35713
+Foldseek iterative 0 (bits)	0.00251	0.37748
+Foldseek iterative 0 (bits)	0.00282	0.38751
+Foldseek iterative 0 (bits)	0.00316	0.39549
+Foldseek iterative 0 (bits)	0.00355	0.40541
+Foldseek iterative 0 (bits)	0.00398	0.41654
+Foldseek iterative 0 (bits)	0.00447	0.42744
+Foldseek iterative 0 (bits)	0.00501	0.43889
+Foldseek iterative 0 (bits)	0.00562	0.44985
+Foldseek iterative 0 (bits)	0.00631	0.44985
+Foldseek iterative 0 (bits)	0.00708	0.46091
+Foldseek iterative 0 (bits)	0.00794	0.47268
+Foldseek iterative 0 (bits)	0.00891	0.48505
+Foldseek iterative 0 (bits)	0.01000	0.49677
+Foldseek iterative 0 (bits) + one hop	0.00010	0.04400
+Foldseek iterative 0 (bits) + one hop	0.00011	0.04709
+Foldseek iterative 0 (bits) + one hop	0.00013	0.05208
+Foldseek iterative 0 (bits) + one hop	0.00014	0.06727
+Foldseek iterative 0 (bits) + one hop	0.00016	0.08642
+Foldseek iterative 0 (bits) + one hop	0.00018	0.10210
+Foldseek iterative 0 (bits) + one hop	0.00020	0.11501
+Foldseek iterative 0 (bits) + one hop	0.00022	0.13291
+Foldseek iterative 0 (bits) + one hop	0.00025	0.16411
+Foldseek iterative 0 (bits) + one hop	0.00028	0.17729
+Foldseek iterative 0 (bits) + one hop	0.00032	0.19541
+Foldseek iterative 0 (bits) + one hop	0.00036	0.21575
+Foldseek iterative 0 (bits) + one hop	0.00040	0.22085
+Foldseek iterative 0 (bits) + one hop	0.00045	0.23062
+Foldseek iterative 0 (bits) + one hop	0.00050	0.23328
+Foldseek iterative 0 (bits) + one hop	0.00056	0.23621
+Foldseek iterative 0 (bits) + one hop	0.00063	0.24462
+Foldseek iterative 0 (bits) + one hop	0.00071	0.25058
+Foldseek iterative 0 (bits) + one hop	0.00079	0.26138
+Foldseek iterative 0 (bits) + one hop	0.00089	0.26865
+Foldseek iterative 0 (bits) + one hop	0.00100	0.27293
+Foldseek iterative 0 (bits) + one hop	0.00112	0.28151
+Foldseek iterative 0 (bits) + one hop	0.00126	0.29436
+Foldseek iterative 0 (bits) + one hop	0.00141	0.30055
+Foldseek iterative 0 (bits) + one hop	0.00159	0.32138
+Foldseek iterative 0 (bits) + one hop	0.00178	0.32854
+Foldseek iterative 0 (bits) + one hop	0.00199	0.33565
+Foldseek iterative 0 (bits) + one hop	0.00224	0.34997
+Foldseek iterative 0 (bits) + one hop	0.00251	0.36993
+Foldseek iterative 0 (bits) + one hop	0.00282	0.38116
+Foldseek iterative 0 (bits) + one hop	0.00316	0.40021
+Foldseek iterative 0 (bits) + one hop	0.00355	0.41068
+Foldseek iterative 0 (bits) + one hop	0.00398	0.42391
+Foldseek iterative 0 (bits) + one hop	0.00447	0.43970
+Foldseek iterative 0 (bits) + one hop	0.00501	0.46259
+Foldseek iterative 0 (bits) + one hop	0.00562	0.48088
+Foldseek iterative 0 (bits) + one hop	0.00631	0.49401
+Foldseek iterative 0 (bits) + one hop	0.00708	0.51543
+Foldseek iterative 0 (bits) + one hop	0.00794	0.53583
+Foldseek iterative 0 (bits) + one hop	0.00891	0.54712
+Foldseek iterative 0 (bits) + one hop	0.01000	0.56138
+via aligner (Z)	0.00010	0.05062
+via aligner (Z)	0.00011	0.05745
+via aligner (Z)	0.00013	0.07025
+via aligner (Z)	0.00014	0.07888
+via aligner (Z)	0.00016	0.09136
+via aligner (Z)	0.00018	0.10074
+via aligner (Z)	0.00020	0.11159
+via aligner (Z)	0.00022	0.12201
+via aligner (Z)	0.00025	0.12917
+via aligner (Z)	0.00028	0.13546
+via aligner (Z)	0.00032	0.14235
+via aligner (Z)	0.00036	0.15103
+via aligner (Z)	0.00040	0.15819
+via aligner (Z)	0.00045	0.16362
+via aligner (Z)	0.00050	0.17078
+via aligner (Z)	0.00056	0.17821
+via aligner (Z)	0.00063	0.18423
+via aligner (Z)	0.00071	0.19096
+via aligner (Z)	0.00079	0.19812
+via aligner (Z)	0.00089	0.20599
+via aligner (Z)	0.00100	0.21299
+via aligner (Z)	0.00112	0.22009
+via aligner (Z)	0.00126	0.22818
+via aligner (Z)	0.00141	0.23480
+via aligner (Z)	0.00159	0.24288
+via aligner (Z)	0.00178	0.25091
+via aligner (Z)	0.00199	0.26138
+via aligner (Z)	0.00224	0.27228
+via aligner (Z)	0.00251	0.28199
+via aligner (Z)	0.00282	0.29214
+via aligner (Z)	0.00316	0.30201
+via aligner (Z)	0.00355	0.31259
+via aligner (Z)	0.00398	0.32431
+via aligner (Z)	0.00447	0.33554
+via aligner (Z)	0.00501	0.34883
+via aligner (Z)	0.00562	0.36337
+via aligner (Z)	0.00631	0.37710
+via aligner (Z)	0.00708	0.39109
+via aligner (Z)	0.00794	0.40373
+via aligner (Z)	0.00891	0.42055
+via aligner (Z)	0.01000	0.43482
+US-align (TM, longer)	0.00010	0.05615
+US-align (TM, longer)	0.00011	0.06266
+US-align (TM, longer)	0.00013	0.06830
+US-align (TM, longer)	0.00014	0.07432
+US-align (TM, longer)	0.00016	0.07959
+US-align (TM, longer)	0.00018	0.08718
+US-align (TM, longer)	0.00020	0.09353
+US-align (TM, longer)	0.00022	0.09988
+US-align (TM, longer)	0.00025	0.10828
+US-align (TM, longer)	0.00028	0.11593
+US-align (TM, longer)	0.00032	0.12695
+US-align (TM, longer)	0.00036	0.13525
+US-align (TM, longer)	0.00040	0.14599
+US-align (TM, longer)	0.00045	0.15451
+US-align (TM, longer)	0.00050	0.16167
+US-align (TM, longer)	0.00056	0.17008
+US-align (TM, longer)	0.00063	0.17946
+US-align (TM, longer)	0.00071	0.18836
+US-align (TM, longer)	0.00079	0.19655
+US-align (TM, longer)	0.00089	0.20599
+US-align (TM, longer)	0.00100	0.21456
+US-align (TM, longer)	0.00112	0.22454
+US-align (TM, longer)	0.00126	0.23355
+US-align (TM, longer)	0.00141	0.24402
+US-align (TM, longer)	0.00159	0.25378
+US-align (TM, longer)	0.00178	0.26344
+US-align (TM, longer)	0.00199	0.27239
+US-align (TM, longer)	0.00224	0.28216
+US-align (TM, longer)	0.00251	0.29084
+US-align (TM, longer)	0.00282	0.29919
+US-align (TM, longer)	0.00316	0.31026
+US-align (TM, longer)	0.00355	0.31905
+US-align (TM, longer)	0.00398	0.32849
+US-align (TM, longer)	0.00447	0.33885
+US-align (TM, longer)	0.00501	0.34959
+US-align (TM, longer)	0.00562	0.36017
+US-align (TM, longer)	0.00631	0.37248
+US-align (TM, longer)	0.00708	0.38469
+US-align (TM, longer)	0.00794	0.39581
+US-align (TM, longer)	0.00891	0.40666
+US-align (TM, longer)	0.01000	0.41740
+DaliLite (Z)	0.00010	0.04888
+DaliLite (Z)	0.00011	0.05544
+DaliLite (Z)	0.00013	0.06347
+DaliLite (Z)	0.00014	0.07356
+DaliLite (Z)	0.00016	0.08197
+DaliLite (Z)	0.00018	0.09320
+DaliLite (Z)	0.00020	0.10378
+DaliLite (Z)	0.00022	0.10926
+DaliLite (Z)	0.00025	0.12060
+DaliLite (Z)	0.00028	0.13047
+DaliLite (Z)	0.00032	0.13617
+DaliLite (Z)	0.00036	0.14762
+DaliLite (Z)	0.00040	0.15369
+DaliLite (Z)	0.00045	0.15988
+DaliLite (Z)	0.00050	0.16389
+DaliLite (Z)	0.00056	0.17013
+DaliLite (Z)	0.00063	0.17442
+DaliLite (Z)	0.00071	0.18163
+DaliLite (Z)	0.00079	0.18570
+DaliLite (Z)	0.00089	0.19487
+DaliLite (Z)	0.00100	0.19926
+DaliLite (Z)	0.00112	0.20355
+DaliLite (Z)	0.00126	0.20876
+DaliLite (Z)	0.00141	0.21841
+DaliLite (Z)	0.00159	0.22405
+DaliLite (Z)	0.00178	0.23018
+DaliLite (Z)	0.00199	0.23632
+DaliLite (Z)	0.00224	0.24331
+DaliLite (Z)	0.00251	0.25091
+DaliLite (Z)	0.00282	0.25758
+DaliLite (Z)	0.00316	0.27272
+DaliLite (Z)	0.00355	0.28037
+DaliLite (Z)	0.00398	0.28888
+DaliLite (Z)	0.00447	0.29756
+DaliLite (Z)	0.00501	0.30570
+DaliLite (Z)	0.00562	0.31509
+DaliLite (Z)	0.00631	0.33608
+DaliLite (Z)	0.00708	0.34682
+DaliLite (Z)	0.00794	0.35708
+DaliLite (Z)	0.00891	0.36728
+DaliLite (Z)	0.01000	0.37997
+search stage, pair score only	0.00010	0.03982
+search stage, pair score only	0.00011	0.04628
+search stage, pair score only	0.00013	0.05740
+search stage, pair score only	0.00014	0.07156
+search stage, pair score only	0.00016	0.08588
+search stage, pair score only	0.00018	0.10487
+search stage, pair score only	0.00020	0.12928
+search stage, pair score only	0.00022	0.14951
+search stage, pair score only	0.00025	0.18044
+search stage, pair score only	0.00028	0.20301
+search stage, pair score only	0.00032	0.22449
+search stage, pair score only	0.00036	0.24396
+search stage, pair score only	0.00040	0.25823
+search stage, pair score only	0.00045	0.27239
+search stage, pair score only	0.00050	0.28682
+search stage, pair score only	0.00056	0.29887
+search stage, pair score only	0.00063	0.31400
+search stage, pair score only	0.00071	0.32713
+search stage, pair score only	0.00079	0.34221
+search stage, pair score only	0.00089	0.35377
+search stage, pair score only	0.00100	0.36635
+search stage, pair score only	0.00112	0.38078
+search stage, pair score only	0.00126	0.39234
+search stage, pair score only	0.00141	0.40563
+search stage, pair score only	0.00159	0.41925
+search stage, pair score only	0.00178	0.43466
+search stage, pair score only	0.00199	0.45299
+search stage, pair score only	0.00224	0.46845
+search stage, pair score only	0.00251	0.48522
+search stage, pair score only	0.00282	0.50122
+search stage, pair score only	0.00316	0.51722
+search stage, pair score only	0.00355	0.53524
+search stage, pair score only	0.00398	0.55178
+search stage, pair score only	0.00447	0.56692
+search stage, pair score only	0.00501	0.58406
+search stage, pair score only	0.00562	0.60186
+search stage, pair score only	0.00631	0.62073
+search stage, pair score only	0.00708	0.63988
+search stage, pair score only	0.00794	0.65480
+search stage, pair score only	0.00891	0.67102
+search stage, pair score only	0.01000	0.68719
+LoL-align mode 0 (bits)	0.00010	0.04020
+LoL-align mode 0 (bits)	0.00011	0.04020
+LoL-align mode 0 (bits)	0.00013	0.06195
+LoL-align mode 0 (bits)	0.00014	0.07655
+LoL-align mode 0 (bits)	0.00016	0.08658
+LoL-align mode 0 (bits)	0.00018	0.09391
+LoL-align mode 0 (bits)	0.00020	0.10595
+LoL-align mode 0 (bits)	0.00022	0.11642
+LoL-align mode 0 (bits)	0.00025	0.12803
+LoL-align mode 0 (bits)	0.00028	0.13866
+LoL-align mode 0 (bits)	0.00032	0.15109
+LoL-align mode 0 (bits)	0.00036	0.16118
+LoL-align mode 0 (bits)	0.00040	0.17046
+LoL-align mode 0 (bits)	0.00045	0.18320
+LoL-align mode 0 (bits)	0.00050	0.19546
+LoL-align mode 0 (bits)	0.00056	0.20485
+LoL-align mode 0 (bits)	0.00063	0.21472
+LoL-align mode 0 (bits)	0.00071	0.22530
+LoL-align mode 0 (bits)	0.00079	0.23648
+LoL-align mode 0 (bits)	0.00089	0.24630
+LoL-align mode 0 (bits)	0.00100	0.25883
+LoL-align mode 0 (bits)	0.00112	0.26859
+LoL-align mode 0 (bits)	0.00126	0.28107
+LoL-align mode 0 (bits)	0.00141	0.29507
+LoL-align mode 0 (bits)	0.00159	0.30814
+LoL-align mode 0 (bits)	0.00178	0.32171
+LoL-align mode 0 (bits)	0.00199	0.33386
+LoL-align mode 0 (bits)	0.00224	0.34568
+LoL-align mode 0 (bits)	0.00251	0.35963
+LoL-align mode 0 (bits)	0.00282	0.37427
+LoL-align mode 0 (bits)	0.00316	0.38843
+LoL-align mode 0 (bits)	0.00355	0.40156
+LoL-align mode 0 (bits)	0.00398	0.41491
+LoL-align mode 0 (bits)	0.00447	0.42983
+LoL-align mode 0 (bits)	0.00501	0.44388
+LoL-align mode 0 (bits)	0.00562	0.45695
+LoL-align mode 0 (bits)	0.00631	0.46954
+LoL-align mode 0 (bits)	0.00708	0.48234
+LoL-align mode 0 (bits)	0.00794	0.49585
+LoL-align mode 0 (bits)	0.00891	0.50925
+LoL-align mode 0 (bits)	0.01000	0.52270
+LoL-align mode 0 (bits) + one hop	0.00010	0.00000
+LoL-align mode 0 (bits) + one hop	0.00011	0.00000
+LoL-align mode 0 (bits) + one hop	0.00013	0.00000
+LoL-align mode 0 (bits) + one hop	0.00014	0.00000
+LoL-align mode 0 (bits) + one hop	0.00016	0.08615
+LoL-align mode 0 (bits) + one hop	0.00018	0.08615
+LoL-align mode 0 (bits) + one hop	0.00020	0.11984
+LoL-align mode 0 (bits) + one hop	0.00022	0.11984
+LoL-align mode 0 (bits) + one hop	0.00025	0.13785
+LoL-align mode 0 (bits) + one hop	0.00028	0.13785
+LoL-align mode 0 (bits) + one hop	0.00032	0.15212
+LoL-align mode 0 (bits) + one hop	0.00036	0.16270
+LoL-align mode 0 (bits) + one hop	0.00040	0.18288
+LoL-align mode 0 (bits) + one hop	0.00045	0.18830
+LoL-align mode 0 (bits) + one hop	0.00050	0.20203
+LoL-align mode 0 (bits) + one hop	0.00056	0.20946
+LoL-align mode 0 (bits) + one hop	0.00063	0.22221
+LoL-align mode 0 (bits) + one hop	0.00071	0.23236
+LoL-align mode 0 (bits) + one hop	0.00079	0.24717
+LoL-align mode 0 (bits) + one hop	0.00089	0.27760
+LoL-align mode 0 (bits) + one hop	0.00100	0.28525
+LoL-align mode 0 (bits) + one hop	0.00112	0.30098
+LoL-align mode 0 (bits) + one hop	0.00126	0.31237
+LoL-align mode 0 (bits) + one hop	0.00141	0.31986
+LoL-align mode 0 (bits) + one hop	0.00159	0.34113
+LoL-align mode 0 (bits) + one hop	0.00178	0.35990
+LoL-align mode 0 (bits) + one hop	0.00199	0.37140
+LoL-align mode 0 (bits) + one hop	0.00224	0.38648
+LoL-align mode 0 (bits) + one hop	0.00251	0.39918
+LoL-align mode 0 (bits) + one hop	0.00282	0.41019
+LoL-align mode 0 (bits) + one hop	0.00316	0.42424
+LoL-align mode 0 (bits) + one hop	0.00355	0.44268
+LoL-align mode 0 (bits) + one hop	0.00398	0.45695
+LoL-align mode 0 (bits) + one hop	0.00447	0.46373
+LoL-align mode 0 (bits) + one hop	0.00501	0.48370
+LoL-align mode 0 (bits) + one hop	0.00562	0.50100
+LoL-align mode 0 (bits) + one hop	0.00631	0.52352
+LoL-align mode 0 (bits) + one hop	0.00708	0.54223
+LoL-align mode 0 (bits) + one hop	0.00794	0.55319
+LoL-align mode 0 (bits) + one hop	0.00891	0.56789
+LoL-align mode 0 (bits) + one hop	0.01000	0.58504
+Foldseek iterative 3 (bits)	0.00010	0.06119
+Foldseek iterative 3 (bits)	0.00011	0.06852
+Foldseek iterative 3 (bits)	0.00013	0.07525
+Foldseek iterative 3 (bits)	0.00014	0.08273
+Foldseek iterative 3 (bits)	0.00016	0.08968
+Foldseek iterative 3 (bits)	0.00018	0.10563
+Foldseek iterative 3 (bits)	0.00020	0.12233
+Foldseek iterative 3 (bits)	0.00022	0.13611
+Foldseek iterative 3 (bits)	0.00025	0.16660
+Foldseek iterative 3 (bits)	0.00028	0.18521
+Foldseek iterative 3 (bits)	0.00032	0.19818
+Foldseek iterative 3 (bits)	0.00036	0.21201
+Foldseek iterative 3 (bits)	0.00040	0.22449
+Foldseek iterative 3 (bits)	0.00045	0.23279
+Foldseek iterative 3 (bits)	0.00050	0.24163
+Foldseek iterative 3 (bits)	0.00056	0.25368
+Foldseek iterative 3 (bits)	0.00063	0.25986
+Foldseek iterative 3 (bits)	0.00071	0.26566
+Foldseek iterative 3 (bits)	0.00079	0.27760
+Foldseek iterative 3 (bits)	0.00089	0.28346
+Foldseek iterative 3 (bits)	0.00100	0.28921
+Foldseek iterative 3 (bits)	0.00112	0.29605
+Foldseek iterative 3 (bits)	0.00126	0.30440
+Foldseek iterative 3 (bits)	0.00141	0.31346
+Foldseek iterative 3 (bits)	0.00159	0.32181
+Foldseek iterative 3 (bits)	0.00178	0.33071
+Foldseek iterative 3 (bits)	0.00199	0.33874
+Foldseek iterative 3 (bits)	0.00224	0.34715
+Foldseek iterative 3 (bits)	0.00251	0.35757
+Foldseek iterative 3 (bits)	0.00282	0.36793
+Foldseek iterative 3 (bits)	0.00316	0.37818
+Foldseek iterative 3 (bits)	0.00355	0.37818
+Foldseek iterative 3 (bits)	0.00398	0.38946
+Foldseek iterative 3 (bits)	0.00447	0.40021
+Foldseek iterative 3 (bits)	0.00501	0.41160
+Foldseek iterative 3 (bits)	0.00562	0.42288
+Foldseek iterative 3 (bits)	0.00631	0.42288
+Foldseek iterative 3 (bits)	0.00708	0.43444
+Foldseek iterative 3 (bits)	0.00794	0.44659
+Foldseek iterative 3 (bits)	0.00891	0.46021
+Foldseek iterative 3 (bits)	0.01000	0.46021
+Foldseek iterative 3 (bits) + one hop	0.00010	0.04774
+Foldseek iterative 3 (bits) + one hop	0.00011	0.05409
+Foldseek iterative 3 (bits) + one hop	0.00013	0.05902
+Foldseek iterative 3 (bits) + one hop	0.00014	0.06939
+Foldseek iterative 3 (bits) + one hop	0.00016	0.08116
+Foldseek iterative 3 (bits) + one hop	0.00018	0.09646
+Foldseek iterative 3 (bits) + one hop	0.00020	0.11675
+Foldseek iterative 3 (bits) + one hop	0.00022	0.13351
+Foldseek iterative 3 (bits) + one hop	0.00025	0.15890
+Foldseek iterative 3 (bits) + one hop	0.00028	0.16546
+Foldseek iterative 3 (bits) + one hop	0.00032	0.20669
+Foldseek iterative 3 (bits) + one hop	0.00036	0.22628
+Foldseek iterative 3 (bits) + one hop	0.00040	0.25606
+Foldseek iterative 3 (bits) + one hop	0.00045	0.28259
+Foldseek iterative 3 (bits) + one hop	0.00050	0.30407
+Foldseek iterative 3 (bits) + one hop	0.00056	0.32523
+Foldseek iterative 3 (bits) + one hop	0.00063	0.33261
+Foldseek iterative 3 (bits) + one hop	0.00071	0.34167
+Foldseek iterative 3 (bits) + one hop	0.00079	0.36532
+Foldseek iterative 3 (bits) + one hop	0.00089	0.38214
+Foldseek iterative 3 (bits) + one hop	0.00100	0.39028
+Foldseek iterative 3 (bits) + one hop	0.00112	0.41317
+Foldseek iterative 3 (bits) + one hop	0.00126	0.41860
+Foldseek iterative 3 (bits) + one hop	0.00141	0.43178
+Foldseek iterative 3 (bits) + one hop	0.00159	0.44513
+Foldseek iterative 3 (bits) + one hop	0.00178	0.45560
+Foldseek iterative 3 (bits) + one hop	0.00199	0.46563
+Foldseek iterative 3 (bits) + one hop	0.00224	0.47252
+Foldseek iterative 3 (bits) + one hop	0.00251	0.48115
+Foldseek iterative 3 (bits) + one hop	0.00282	0.49086
+Foldseek iterative 3 (bits) + one hop	0.00316	0.50068
+Foldseek iterative 3 (bits) + one hop	0.00355	0.50068
+Foldseek iterative 3 (bits) + one hop	0.00398	0.51212
+Foldseek iterative 3 (bits) + one hop	0.00447	0.52943
+Foldseek iterative 3 (bits) + one hop	0.00501	0.52943
+Foldseek iterative 3 (bits) + one hop	0.00562	0.54272
+Foldseek iterative 3 (bits) + one hop	0.00631	0.55536
+Foldseek iterative 3 (bits) + one hop	0.00708	0.56757
+Foldseek iterative 3 (bits) + one hop	0.00794	0.56757
+Foldseek iterative 3 (bits) + one hop	0.00891	0.57668
+Foldseek iterative 3 (bits) + one hop	0.01000	0.59312
+LoL-align mode 1 (bits)	0.00010	0.04101
+LoL-align mode 1 (bits)	0.00011	0.04101
+LoL-align mode 1 (bits)	0.00013	0.06364
+LoL-align mode 1 (bits)	0.00014	0.07888
+LoL-align mode 1 (bits)	0.00016	0.08870
+LoL-align mode 1 (bits)	0.00018	0.09749
+LoL-align mode 1 (bits)	0.00020	0.10883
+LoL-align mode 1 (bits)	0.00022	0.12369
+LoL-align mode 1 (bits)	0.00025	0.13438
+LoL-align mode 1 (bits)	0.00028	0.14203
+LoL-align mode 1 (bits)	0.00032	0.15499
+LoL-align mode 1 (bits)	0.00036	0.16438
+LoL-align mode 1 (bits)	0.00040	0.17409
+LoL-align mode 1 (bits)	0.00045	0.18575
+LoL-align mode 1 (bits)	0.00050	0.19525
+LoL-align mode 1 (bits)	0.00056	0.20501
+LoL-align mode 1 (bits)	0.00063	0.21744
+LoL-align mode 1 (bits)	0.00071	0.22731
+LoL-align mode 1 (bits)	0.00079	0.23691
+LoL-align mode 1 (bits)	0.00089	0.24890
+LoL-align mode 1 (bits)	0.00100	0.26154
+LoL-align mode 1 (bits)	0.00112	0.27413
+LoL-align mode 1 (bits)	0.00126	0.28633
+LoL-align mode 1 (bits)	0.00141	0.29995
+LoL-align mode 1 (bits)	0.00159	0.31205
+LoL-align mode 1 (bits)	0.00178	0.32626
+LoL-align mode 1 (bits)	0.00199	0.33890
+LoL-align mode 1 (bits)	0.00224	0.34948
+LoL-align mode 1 (bits)	0.00251	0.36386
+LoL-align mode 1 (bits)	0.00282	0.37650
+LoL-align mode 1 (bits)	0.00316	0.39131
+LoL-align mode 1 (bits)	0.00355	0.40824
+LoL-align mode 1 (bits)	0.00398	0.42088
+LoL-align mode 1 (bits)	0.00447	0.43672
+LoL-align mode 1 (bits)	0.00501	0.45039
+LoL-align mode 1 (bits)	0.00562	0.46189
+LoL-align mode 1 (bits)	0.00631	0.47491
+LoL-align mode 1 (bits)	0.00708	0.48788
+LoL-align mode 1 (bits)	0.00794	0.50339
+LoL-align mode 1 (bits)	0.00891	0.51500
+LoL-align mode 1 (bits)	0.01000	0.52710
+LoL-align mode 1 (bits) + one hop	0.00010	0.00000
+LoL-align mode 1 (bits) + one hop	0.00011	0.00000
+LoL-align mode 1 (bits) + one hop	0.00013	0.00000
+LoL-align mode 1 (bits) + one hop	0.00014	0.00000
+LoL-align mode 1 (bits) + one hop	0.00016	0.08832
+LoL-align mode 1 (bits) + one hop	0.00018	0.08832
+LoL-align mode 1 (bits) + one hop	0.00020	0.12233
+LoL-align mode 1 (bits) + one hop	0.00022	0.12233
+LoL-align mode 1 (bits) + one hop	0.00025	0.14306
+LoL-align mode 1 (bits) + one hop	0.00028	0.15760
+LoL-align mode 1 (bits) + one hop	0.00032	0.16850
+LoL-align mode 1 (bits) + one hop	0.00036	0.18055
+LoL-align mode 1 (bits) + one hop	0.00040	0.18613
+LoL-align mode 1 (bits) + one hop	0.00045	0.19568
+LoL-align mode 1 (bits) + one hop	0.00050	0.20631
+LoL-align mode 1 (bits) + one hop	0.00056	0.23149
+LoL-align mode 1 (bits) + one hop	0.00063	0.23664
+LoL-align mode 1 (bits) + one hop	0.00071	0.24657
+LoL-align mode 1 (bits) + one hop	0.00079	0.26149
+LoL-align mode 1 (bits) + one hop	0.00089	0.28465
+LoL-align mode 1 (bits) + one hop	0.00100	0.28975
+LoL-align mode 1 (bits) + one hop	0.00112	0.29935
+LoL-align mode 1 (bits) + one hop	0.00126	0.31042
+LoL-align mode 1 (bits) + one hop	0.00141	0.32165
+LoL-align mode 1 (bits) + one hop	0.00159	0.33717
+LoL-align mode 1 (bits) + one hop	0.00178	0.35691
+LoL-align mode 1 (bits) + one hop	0.00199	0.37178
+LoL-align mode 1 (bits) + one hop	0.00224	0.39131
+LoL-align mode 1 (bits) + one hop	0.00251	0.40113
+LoL-align mode 1 (bits) + one hop	0.00282	0.41399
+LoL-align mode 1 (bits) + one hop	0.00316	0.42798
+LoL-align mode 1 (bits) + one hop	0.00355	0.44995
+LoL-align mode 1 (bits) + one hop	0.00398	0.46981
+LoL-align mode 1 (bits) + one hop	0.00447	0.47746
+LoL-align mode 1 (bits) + one hop	0.00501	0.48554
+LoL-align mode 1 (bits) + one hop	0.00562	0.50789
+LoL-align mode 1 (bits) + one hop	0.00631	0.52260
+LoL-align mode 1 (bits) + one hop	0.00708	0.53898
+LoL-align mode 1 (bits) + one hop	0.00794	0.55487
+LoL-align mode 1 (bits) + one hop	0.00891	0.57120
+LoL-align mode 1 (bits) + one hop	0.01000	0.58585

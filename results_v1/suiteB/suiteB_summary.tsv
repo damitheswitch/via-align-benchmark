@@ -1,0 +1,15 @@
+tool	cov50	thr_1pct	recall_hard	recall_easy	auc_hard
+via search score+z	False	-1000000000.0	0.6684	0.812	0.8326
+via search score+z	True	-1000000000.0	0.5878	0.7778	0.7927
+via search z	False	-1000000000.0	0.6684	0.812	0.8324
+via search z	True	-1000000000.0	0.5878	0.7778	0.7925
+via exhaustive z	False	3.69	0.4228	0.6068	0.8904
+via exhaustive z	True	3.09	0.4416	0.6581	0.826
+Foldseek bits	False	17.0	0.4461	0.6496	0.8634
+Foldseek bits	True	16.0	0.4529	0.6325	0.8573
+US-align TM (shorter)	False	0.521	0.3082	0.5983	0.8348
+US-align TM (shorter)	True	0.521	0.3082	0.5983	0.8171
+US-align TM (longer)	False	0.359	0.4062	0.6667	0.8581
+US-align TM (longer)	True	0.359	0.4069	0.6667	0.824
+DaliLite Z	False	4.6	0.3353	0.5214	0.8306
+DaliLite Z	True	3.8	0.3708	0.5812	0.7695

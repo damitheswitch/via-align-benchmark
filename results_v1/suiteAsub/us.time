@@ -1,0 +1,23 @@
+	Command being timed: "bash -c cat '~/vabench/results/suiteAsub/queries.txt' | xargs -P 22 -I{} sh -c 'USalign ~/vabench/results/suiteAsub/q/{}.ent -dir2 ~/vabench/data/scope/dom/ ~/vabench/results/suiteAsub/us_list.txt -outfmt 2 > ~/vabench/results/suiteAsub/us_{}.out 2>/dev/null'"
+	User time (seconds): 72071.30
+	System time (seconds): 466.03
+	Percent of CPU this job got: 1443%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:23:44
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 15032
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 51
+	Minor (reclaiming a frame) page faults: 2249036
+	Voluntary context switches: 114700
+	Involuntary context switches: 404546
+	Swaps: 0
+	File system inputs: 4295936
+	File system outputs: 202920
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

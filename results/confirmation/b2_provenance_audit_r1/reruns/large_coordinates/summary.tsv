@@ -1,0 +1,10 @@
+engine	pairs	pairs_changed	reported_as_used	reported_moved	median_change_if_changed	largest_change
+VIA aligner (Z)	839	0	839	839	0.0	0.0
+VIA search (score+z)	579	9	579	579	0.12	0.78
+Foldseek (bits)	839	7	839	839	1.0	1.0
+Foldseek TM mode	839	235	839	839	0.0005	0.0649
+LoL-align (bits)	839	91	839	839	0.0002	0.1015
+US-align (TM, longer)	1620	0	1620	1620	0.0	0.0
+GTalign (TM, longer; speed 9; 2 partners per file)	598	270	598	598	0.0013	0.069
+Reseek (AQ)	839	18	839	839	0.0001	0.0002
+DaliLite	1620	924	304	1146	7.7	37.9

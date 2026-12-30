@@ -1,0 +1,6 @@
+createdb /tmp/b2aud.rZs8/q12 /tmp/b2aud.rZs8/tmp_lol/16535048893091130114/query --gpu 0 --chain-name-mode 0 --model-name
+Ignore 0 out of 12.
+Too short: 0, incorrect: 0, not proteins: 0.
+createdb ~/vabench/data/b2fix/dom /tmp/b2aud.rZs8/tmp_lol/16535048893091130114/target --gpu 0 --chain-name-mode
+Ignore 0 out of 1708.
+Too short: 0, incorrect: 0, not proteins: 0.

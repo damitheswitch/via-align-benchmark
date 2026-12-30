@@ -1,0 +1,9 @@
+pairs	queries	hit_in_any	hit_in_all	unstable	median_range	absent_somewhere
+cross-fold	all	80	18	0.7750	3.8146	0
+cross-fold	Rossmann queries	46	6	0.8696	2.8394	0
+cross-fold	TIM queries	30	10	0.6667	6.9905	0
+cross-fold	other queries	4	2	0.5000	4.7166	0
+same fold	all	4329	2433	0.4380	3.8158	1
+same fold	Rossmann queries	968	749	0.2262	2.0928	0
+same fold	TIM queries	3088	1415	0.5418	4.9116	1
+same fold	other queries	273	269	0.0147	1.6515	0

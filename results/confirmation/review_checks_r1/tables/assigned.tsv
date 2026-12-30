@@ -1,0 +1,16 @@
+test	groups	pairs	tool	recall	lead	lo	hi
+1-36, two assigned different families	117	497	search	0.7235	0.0000	0.0000	0.0000
+1-36, two assigned different families	117	497	LoL-align	0.5764	0.1472	0.0862	0.2094
+1-36, two assigned different families	117	497	Foldseek	0.5581	0.1654	0.1164	0.2305
+1-36, two assigned different families	117	497	US-align	0.5757	0.1478	0.0840	0.2224
+1-36, two assigned different families	117	497	via aligner	0.5361	0.1874	0.1196	0.2595
+1-36, same, TM < 0.45	64	195	search	0.4648	0.0000	0.0000	0.0000
+1-36, same, TM < 0.45	64	195	LoL-align	0.1189	0.3459	0.2305	0.4628
+1-36, same, TM < 0.45	64	195	Foldseek	0.2184	0.2465	0.1430	0.3658
+1-36, same, TM < 0.45	64	195	US-align	0.0000	0.4648	0.3494	0.5931
+1-36, same, TM < 0.45	64	195	via aligner	0.0951	0.3698	0.2370	0.4839
+all, two assigned different families	290	1822	search	0.7328	0.0000	0.0000	0.0000
+all, two assigned different families	290	1822	LoL-align	0.5698	0.1631	0.1254	0.2088
+all, two assigned different families	290	1822	Foldseek	0.5185	0.2143	0.1815	0.2575
+all, two assigned different families	290	1822	US-align	0.5030	0.2298	0.1835	0.2729
+all, two assigned different families	290	1822	via aligner	0.5005	0.2323	0.1859	0.2849

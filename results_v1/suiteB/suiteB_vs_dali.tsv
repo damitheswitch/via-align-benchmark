@@ -1,0 +1,13 @@
+tool	cov50	diff_vs_dali_hard	ci_lo	ci_hi
+via search score+z	False	0.3331	0.1297	0.4862
+via search z	False	0.3331	0.1355	0.4955
+via exhaustive z	False	0.0874	0.0325	0.1351
+Foldseek bits	False	0.1108	0.0133	0.1966
+US-align TM (shorter)	False	-0.0271	-0.1707	0.0768
+US-align TM (longer)	False	0.0708	-0.1658	0.2623
+via search score+z	True	0.217	0.0851	0.3323
+via search z	True	0.217	0.0879	0.3381
+via exhaustive z	True	0.0708	0.0386	0.0935
+Foldseek bits	True	0.0821	-0.0033	0.1395
+US-align TM (shorter)	True	-0.0625	-0.102	-0.0238
+US-align TM (longer)	True	0.0362	-0.1006	0.151

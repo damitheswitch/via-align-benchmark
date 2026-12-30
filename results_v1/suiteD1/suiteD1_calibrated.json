@@ -1,0 +1,22 @@
+{
+ "thresholds": {
+  "via search score+z": -1000000000.0,
+  "via search z": -1000000000.0,
+  "via exhaustive z": 3.69,
+  "Foldseek bits": 17.0,
+  "US-align TM (shorter)": 0.521,
+  "US-align TM (longer)": 0.359,
+  "DaliLite Z": 4.6
+ },
+ "mcnemar_via_vs_dali_natural_p": 0.021484375,
+ "table": {
+  "False": {
+   "False": 8,
+   "True": 9
+  },
+  "True": {
+   "False": 1,
+   "True": 29
+  }
+ }
+}

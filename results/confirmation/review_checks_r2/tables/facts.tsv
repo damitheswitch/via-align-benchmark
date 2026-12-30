@@ -1,0 +1,18 @@
+count	value
+related pairs	3727
+related pairs, 1-36 known	1387
+different family codes, 1-36 known	981
+different family codes, 1-36 known: none unassigned	497
+different family codes, 1-36 known: one unassigned	484
+different family codes, 1-36 known: both unassigned	0
+sequence matches within the holdout limits (30% identity, half of the domain, E < 0.001)	7
+their queries	7
+of them related	7
+of them in groups with 1-36 known	5
+lowest identity, percent	30.3
+highest identity, percent	47
+matches within the limits at any E	48
+related pairs with E < 0.001	135
+targets	2070
+targets with unobserved residues	533
+lowest observed share, percent	80

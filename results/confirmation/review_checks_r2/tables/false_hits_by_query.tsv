@@ -1,0 +1,6 @@
+tool	false_hits	queries_without	median_per_query	largest	share_in_worst_tenth_percent	true_hits	undecided	undecided_percent
+search	800	620	0.0000	47	82.8750	2287	910	22.7671
+LoL-align	792	674	0.0000	42	93.1818	1484	174	7.1020
+Foldseek	751	577	0.0000	31	71.9041	1649	364	13.1693
+US-align	800	704	0.0000	44	98.0000	1221	139	6.4352
+via aligner	799	697	0.0000	76	97.1214	1376	114	4.9803

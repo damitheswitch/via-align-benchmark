@@ -1,0 +1,11 @@
+tool	measure	value	lead	lo	hi
+search	precision	74.0849	0.0000	0.0000	0.0000
+search	queries_with_a_true_hit	78.8340	0.0000	0.0000	0.0000
+LoL-align	precision	65.2021	8.8828	6.7934	10.8083
+LoL-align	queries_with_a_true_hit	64.3853	14.4487	10.2616	18.6345
+Foldseek	precision	68.7083	5.3765	3.5322	7.1121
+Foldseek	queries_with_a_true_hit	69.7085	9.1255	6.2092	11.7730
+US-align	precision	60.4156	13.6692	11.3161	16.8716
+US-align	queries_with_a_true_hit	55.3866	23.4474	19.1905	28.2695
+via aligner	precision	63.2644	10.8205	8.6401	13.0016
+via aligner	queries_with_a_true_hit	57.2877	21.5463	16.8336	25.1239

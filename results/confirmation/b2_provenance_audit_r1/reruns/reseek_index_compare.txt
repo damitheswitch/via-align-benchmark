@@ -1,0 +1,2 @@
+entries rebuilt 1708 entries in stored index 1708 same names True entries with different residues or CA coordinates 0
+names e10cwA1_A e10cyD1_A e10dnA1_A

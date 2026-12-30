@@ -1,0 +1,10 @@
+set	domains_removed	domains	hard_pairs	h_groups	negatives
+all	0	1708	18433	177	1425222
+assigned only (no .0)	541	1167	8251	132	666462
+without H-group 11.1	108	1600	13450	176	1254582
+without H-group 109.4	93	1615	14605	176	1278654
+without H-groups 11.1 and 109.4	201	1507	9622	175	1118058
+assigned only, without 11.1 and 109.4	667	1041	4445	130	534036
+without 23 incomplete-backbone	23	1685	17387	175	1388173
+without 26 large-coordinate	26	1682	17623	175	1382866
+without either (union)	49	1659	16585	173	1346389

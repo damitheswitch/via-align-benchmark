@@ -1,0 +1,738 @@
+{
+ "run": "b2_provenance_audit_r1",
+ "date": "2026-12-24T20:01",
+ "scope": "corrected Suite B2 (1,708 domains) and what the paper derives from it",
+ "labels": {
+  "VERIFIED": 8,
+  "REPRODUCED": 4,
+  "FAIL": 1
+ },
+ "checks_failed": [],
+ "hash_note": "Hashes below identify this audit's own files. They were computed today and are not used as evidence of what any engine read.",
+ "inputs": {
+  "b2fix": {
+   "files": 1708,
+   "files_with_coordinates_of_1000_or_more": 26,
+   "files_with_an_incomplete_backbone": 23,
+   "table_rows": 1708,
+   "files_equal_table": true,
+   "files_with_more_than_one_MODEL": 0,
+   "files_with_other_than_one_chain": 0,
+   "length_differs_from_table": 0,
+   "last_ctime": "2026-12-23 01:24:32.340984",
+   "setup_step_done": "2026-12-23 01:24:32",
+   "first_engine_start": "2026-12-23 01:24:32",
+   "unchanged_since_before_first_engine": true,
+   "ids_only_in_corrected_set": 254,
+   "ids_only_in_old_set": 40,
+   "shared_ids": 1454,
+   "shared_ids_with_different_CA_atoms": 459,
+   "shared_ids_with_different_length": 196,
+   "nmr_domains": 9
+  },
+  "bfix": {
+   "files": 442,
+   "files_with_coordinates_of_1000_or_more": 0,
+   "files_with_an_incomplete_backbone": 2,
+   "table_rows": 442,
+   "files_equal_table": true,
+   "files_with_more_than_one_MODEL": 0,
+   "files_with_other_than_one_chain": 0,
+   "length_differs_from_table": 0,
+   "last_ctime": "2026-12-23 01:24:32.704984",
+   "setup_step_done": "2026-12-23 01:24:32",
+   "first_engine_start": "2026-12-23 01:26:39",
+   "unchanged_since_before_first_engine": true,
+   "ids_only_in_corrected_set": 99,
+   "ids_only_in_old_set": 26,
+   "shared_ids": 343,
+   "shared_ids_with_different_CA_atoms": 98,
+   "shared_ids_with_different_length": 62,
+   "nmr_domains": 3
+  },
+  "check_against_mmCIF": "b2fix domains 1708 | atom-level failures 0 [] | set-level failures 0 []"
+ },
+ "membership": {
+  "via_search": {
+   "rows": 43920,
+   "queries": 1516,
+   "targets": 1516,
+   "unknown_ids": 0,
+   "legacy_only_ids": 0,
+   "model_suffixed_names": 0,
+   "repeated_directed_pairs": 0,
+   "ids_with_reported_length": 1516,
+   "length_differs_from_corrected_file": 0,
+   "discriminating_ids": 176,
+   "length_equals_old_cut": 0,
+   "ids_with_unexplained_length": [],
+   "expected_rows": null,
+   "rerun": null,
+   "recall_recomputed": 0.638,
+   "recall_in_paper_table": 0.638,
+   "agrees": true,
+   "suite_H_score_matrix_equals_raw_output": true
+  },
+  "via_search_m20": {
+   "rows": 126436,
+   "queries": 1699,
+   "targets": 1699,
+   "unknown_ids": 0,
+   "legacy_only_ids": 0,
+   "model_suffixed_names": 0,
+   "repeated_directed_pairs": 0,
+   "ids_with_reported_length": 1699,
+   "length_differs_from_corrected_file": 0,
+   "discriminating_ids": 195,
+   "length_equals_old_cut": 0,
+   "ids_with_unexplained_length": [],
+   "expected_rows": null,
+   "rerun": null
+  },
+  "via_aligner": {
+   "rows": 2917264,
+   "queries": 1708,
+   "targets": 1708,
+   "unknown_ids": 0,
+   "legacy_only_ids": 0,
+   "model_suffixed_names": 0,
+   "repeated_directed_pairs": 0,
+   "ids_with_reported_length": 1708,
+   "length_differs_from_corrected_file": 0,
+   "discriminating_ids": 196,
+   "length_equals_old_cut": 0,
+   "ids_with_unexplained_length": [],
+   "expected_rows": 2917264,
+   "rerun": {
+    "queries": 20,
+    "queries_with_changed_file": 20,
+    "pairs_compared": 34160,
+    "pairs_only_in_one_run": 0,
+    "rows_equal_in_every_column": 34160,
+    "columns": [
+     "z",
+     "ql",
+     "tl"
+    ]
+   },
+   "recall_recomputed": 0.3488,
+   "recall_in_paper_table": 0.3488,
+   "agrees": true,
+   "suite_H_score_matrix_equals_raw_output": true
+  },
+  "fs_exh": {
+   "rows": 2917264,
+   "queries": 1708,
+   "targets": 1708,
+   "unknown_ids": 0,
+   "legacy_only_ids": 0,
+   "model_suffixed_names": 0,
+   "repeated_directed_pairs": 0,
+   "ids_with_reported_length": 1708,
+   "length_differs_from_corrected_file": 0,
+   "discriminating_ids": 196,
+   "length_equals_old_cut": 0,
+   "ids_with_unexplained_length": [],
+   "expected_rows": 2917264,
+   "rerun": {
+    "queries": 40,
+    "queries_with_changed_file": 40,
+    "pairs_compared": 68320,
+    "pairs_only_in_one_run": 0,
+    "rows_equal_in_every_column": 68320,
+    "columns": [
+     "evalue",
+     "bits",
+     "alntm",
+     "prob",
+     "alnlen",
+     "ql",
+     "tl"
+    ]
+   },
+   "recall_recomputed": 0.3812,
+   "recall_in_paper_table": 0.3812,
+   "agrees": true,
+   "suite_H_score_matrix_equals_raw_output": true
+  },
+  "fs_iter": {
+   "rows": 303799,
+   "queries": 1708,
+   "targets": 1702,
+   "unknown_ids": 0,
+   "legacy_only_ids": 0,
+   "model_suffixed_names": 0,
+   "repeated_directed_pairs": 0,
+   "ids_with_reported_length": 1708,
+   "length_differs_from_corrected_file": 0,
+   "discriminating_ids": 196,
+   "length_equals_old_cut": 0,
+   "ids_with_unexplained_length": [],
+   "expected_rows": null,
+   "rerun": {
+    "queries": 40,
+    "queries_with_changed_file": 40,
+    "pairs_compared": 7522,
+    "pairs_only_in_one_run": 0,
+    "rows_equal_in_every_column": 7522,
+    "columns": [
+     "evalue",
+     "bits",
+     "alntm",
+     "prob",
+     "alnlen",
+     "ql",
+     "tl"
+    ]
+   },
+   "recall_recomputed": 0.4116,
+   "recall_in_paper_table": 0.4116,
+   "agrees": true,
+   "suite_H_score_matrix_equals_raw_output": true
+  },
+  "fs_tm": {
+   "rows": 2917264,
+   "queries": 1708,
+   "targets": 1708,
+   "unknown_ids": 0,
+   "legacy_only_ids": 0,
+   "model_suffixed_names": 0,
+   "repeated_directed_pairs": 0,
+   "ids_with_reported_length": 1708,
+   "length_differs_from_corrected_file": 0,
+   "discriminating_ids": 196,
+   "length_equals_old_cut": 0,
+   "ids_with_unexplained_length": [],
+   "expected_rows": 2917264,
+   "rerun": {
+    "queries": 6,
+    "queries_with_changed_file": 6,
+    "pairs_compared": 10248,
+    "pairs_only_in_one_run": 0,
+    "rows_equal_in_every_column": 10248,
+    "columns": [
+     "evalue",
+     "bits",
+     "alntm",
+     "prob",
+     "alnlen",
+     "ql",
+     "tl"
+    ]
+   },
+   "recall_recomputed": 0.3939,
+   "recall_in_paper_table": 0.3939,
+   "agrees": true,
+   "suite_H_score_matrix_equals_raw_output": true
+  },
+  "lol": {
+   "rows": 2917264,
+   "queries": 1708,
+   "targets": 1708,
+   "unknown_ids": 0,
+   "legacy_only_ids": 0,
+   "model_suffixed_names": 0,
+   "repeated_directed_pairs": 0,
+   "ids_with_reported_length": 1708,
+   "length_differs_from_corrected_file": 0,
+   "discriminating_ids": 196,
+   "length_equals_old_cut": 0,
+   "ids_with_unexplained_length": [],
+   "expected_rows": 2917264,
+   "rerun": {
+    "queries": 12,
+    "queries_with_changed_file": 12,
+    "pairs_compared": 20496,
+    "pairs_only_in_one_run": 0,
+    "rows_equal_in_every_column": 20496,
+    "columns": [
+     "evalue",
+     "bits",
+     "qtm",
+     "ttm",
+     "lddt",
+     "alnlen",
+     "ql",
+     "tl"
+    ]
+   },
+   "recall_recomputed": 0.4502,
+   "recall_in_paper_table": 0.4502,
+   "agrees": true,
+   "suite_H_score_matrix_equals_raw_output": true
+  },
+  "main": {
+   "rows": 2917264,
+   "queries": 1708,
+   "targets": 1708,
+   "unknown_ids": 0,
+   "legacy_only_ids": 0,
+   "model_suffixed_names": 0,
+   "repeated_directed_pairs": 0,
+   "ids_with_reported_length": 1708,
+   "length_differs_from_corrected_file": 0,
+   "discriminating_ids": 196,
+   "length_equals_old_cut": 0,
+   "ids_with_unexplained_length": [],
+   "expected_rows": 2917264,
+   "rerun": {
+    "queries": 18,
+    "queries_with_changed_file": 4,
+    "pairs_compared": 30744,
+    "pairs_only_in_one_run": 0,
+    "rows_equal_in_every_column": 30744,
+    "columns": [
+     "tm_query",
+     "tm_target",
+     "aligned",
+     "rmsd",
+     "ql",
+     "tl"
+    ]
+   },
+   "recall_recomputed": 0.3509,
+   "recall_in_paper_table": 0.3509,
+   "agrees": true,
+   "suite_H_score_matrix_equals_raw_output": true
+  },
+  "def": {
+   "rows": 606063,
+   "queries": 1708,
+   "targets": 1708,
+   "unknown_ids": 0,
+   "legacy_only_ids": 0,
+   "model_suffixed_names": 0,
+   "repeated_directed_pairs": 0,
+   "ids_with_reported_length": 1708,
+   "length_differs_from_corrected_file": 0,
+   "discriminating_ids": 196,
+   "length_equals_old_cut": 0,
+   "ids_with_unexplained_length": [],
+   "expected_rows": null,
+   "rerun": {
+    "queries": 18,
+    "queries_with_changed_file": 4,
+    "pairs_compared": 6000,
+    "pairs_only_in_one_run": 0,
+    "rows_equal_in_every_column": 6000,
+    "columns": [
+     "tm_query",
+     "tm_target",
+     "aligned",
+     "rmsd",
+     "ql",
+     "tl"
+    ]
+   },
+   "recall_recomputed": 0.3232,
+   "recall_in_paper_table": 0.3232,
+   "agrees": true
+  },
+  "dali": {
+   "rows": 2915556,
+   "queries": 1708,
+   "targets": 1708,
+   "unknown_ids": 0,
+   "legacy_only_ids": 0,
+   "model_suffixed_names": 0,
+   "repeated_directed_pairs": 0,
+   "ids_with_reported_length": 1639,
+   "length_differs_from_corrected_file": 5,
+   "discriminating_ids": 212,
+   "length_equals_old_cut": 0,
+   "ids_with_unexplained_length": [
+    "e9e5c0t1",
+    "e9e5c0u1",
+    "e9e5c5d2",
+    "e9sobR1",
+    "e9y6s7L2"
+   ],
+   "expected_rows": 2915556,
+   "rerun": {
+    "queries": 4,
+    "queries_with_changed_file": 4,
+    "pairs_compared": 6828,
+    "pairs_only_in_one_run": 0,
+    "rows_equal_in_every_column": 6828,
+    "columns": [
+     "z",
+     "lali",
+     "ql",
+     "tl"
+    ]
+   },
+   "recall_recomputed": 0.3057,
+   "recall_in_paper_table": 0.3057,
+   "agrees": true,
+   "suite_H_score_matrix_equals_raw_output": true
+  },
+  "us": {
+   "rows": 2917264,
+   "queries": 1708,
+   "targets": 1708,
+   "unknown_ids": 0,
+   "legacy_only_ids": 0,
+   "model_suffixed_names": 0,
+   "repeated_directed_pairs": 0,
+   "ids_with_reported_length": 1708,
+   "length_differs_from_corrected_file": 0,
+   "discriminating_ids": 196,
+   "length_equals_old_cut": 0,
+   "ids_with_unexplained_length": [],
+   "expected_rows": 2917264,
+   "rerun": {
+    "queries": 4,
+    "queries_with_changed_file": 4,
+    "pairs_compared": 6832,
+    "pairs_only_in_one_run": 0,
+    "rows_equal_in_every_column": 6832,
+    "columns": [
+     "TM1",
+     "TM2",
+     "RMSD",
+     "ID1",
+     "ID2",
+     "IDali",
+     "ql",
+     "tl",
+     "Lali"
+    ]
+   },
+   "recall_recomputed": 0.3496,
+   "recall_in_paper_table": 0.3496,
+   "agrees": true,
+   "suite_H_score_matrix_equals_raw_output": true
+  },
+  "reseek": {
+   "rows": 2917264,
+   "queries": 1708,
+   "targets": 1708,
+   "unknown_ids": 0,
+   "legacy_only_ids": 0,
+   "model_suffixed_names": 0,
+   "repeated_directed_pairs": 0,
+   "ids_with_reported_length": 1708,
+   "length_differs_from_corrected_file": 0,
+   "discriminating_ids": 196,
+   "length_equals_old_cut": 0,
+   "ids_with_unexplained_length": [],
+   "expected_rows": null,
+   "rerun": {
+    "queries": 40,
+    "queries_with_changed_file": 40,
+    "pairs_compared": 68320,
+    "pairs_only_in_one_run": 0,
+    "rows_equal_in_every_column": 68320,
+    "columns": [
+     "aq",
+     "qlo",
+     "qhi",
+     "ql",
+     "tlo",
+     "thi",
+     "tl"
+    ]
+   },
+   "recall_recomputed": 0.1071,
+   "recall_in_paper_table": 0.1071,
+   "agrees": true,
+   "suite_H_score_matrix_equals_raw_output": true
+  }
+ },
+ "records": {
+  "pairs": {
+   "hard": 18433,
+   "negative": 1425222
+  },
+  "via_index": {
+   "entries": 1708,
+   "sources_all_corrected": true,
+   "written_during_the_run": true,
+   "rebuilt_index": [
+    "VERSION identical",
+    "atoms identical",
+    "backbone identical",
+    "chains.tsv identical",
+    "dssp identical",
+    "front identical",
+    "index identical"
+   ],
+   "rerun_search": "all-vs-all search table byte-identical to via_allvsall.tsv"
+  },
+  "fs_exh_createdb": {
+   "calls": [
+    [
+     "~/vabench/data/b2fix/dom",
+     "query"
+    ],
+    [
+     "~/vabench/data/b2fix/dom",
+     "target"
+    ]
+   ],
+   "ignored_out_of": [
+    [
+     "0",
+     "1708"
+    ],
+    [
+     "0",
+     "1708"
+    ]
+   ],
+   "too_short_incorrect_nonprotein": [
+    [
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "0",
+     "0",
+     "0"
+    ]
+   ]
+  },
+  "fs_iter_createdb": {
+   "calls": [
+    [
+     "~/vabench/data/b2fix/dom",
+     "query"
+    ],
+    [
+     "~/vabench/data/b2fix/dom",
+     "target"
+    ]
+   ],
+   "ignored_out_of": [
+    [
+     "0",
+     "1708"
+    ],
+    [
+     "0",
+     "1708"
+    ]
+   ],
+   "too_short_incorrect_nonprotein": [
+    [
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "0",
+     "0",
+     "0"
+    ]
+   ]
+  },
+  "fs_tm_createdb": {
+   "calls": [
+    [
+     "~/vabench/data/b2fix/dom",
+     "query"
+    ],
+    [
+     "~/vabench/data/b2fix/dom",
+     "target"
+    ]
+   ],
+   "ignored_out_of": [
+    [
+     "0",
+     "1708"
+    ],
+    [
+     "0",
+     "1708"
+    ]
+   ],
+   "too_short_incorrect_nonprotein": [
+    [
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "0",
+     "0",
+     "0"
+    ]
+   ]
+  },
+  "gtalign": {
+   "query_copies": 1708,
+   "identical_to_corrected_files": true,
+   "copied_at_start_of_main_run": true,
+   "wrapper_names_corrected_targets": true,
+   "wrapper_written": "2026-12-24 01:26:26.193604",
+   "wrapper_belongs_to": "default-setting run (it replaced the main run's copy)"
+  },
+  "dali": {
+   "pieces": 43,
+   "logs_with_1708_structures_and_no_failure": 43,
+   "imports_missing_or_not_chain_A": 0,
+   "entries_files_ids_per_piece": [
+    [
+     1708,
+     1708,
+     1708
+    ]
+   ],
+   "queries_run": 1708
+  },
+  "dali_fused_columns": {
+   "rows_reported": 175773,
+   "rows_fused": 108,
+   "rows_fused_without_a_readable_reverse_row": 103,
+   "hard": 45,
+   "negative": 63,
+   "z_max": 18.2,
+   "fused_rows_at_or_above_z_4p8": 14,
+   "recall_raw_table": 0.29854,
+   "recall_with_these_rows_repaired": 0.29876,
+   "recall_1pct_raw_table": 0.37422,
+   "recall_1pct_repaired": 0.37449
+  },
+  "reseek_index": [
+   "entries rebuilt 1708 entries in stored index 1708 same names True entries with different residues or CA coordinates 0",
+   "names e10cwA1_A e10cyD1_A e10dnA1_A"
+  ],
+  "large_coordinates": [
+   {
+    "engine": "VIA aligner (Z)",
+    "pairs": 839,
+    "pairs_changed": 0,
+    "reported_as_used": 839,
+    "reported_moved": 839,
+    "median_change_if_changed": 0.0,
+    "largest_change": 0.0
+   },
+   {
+    "engine": "VIA search (score+z)",
+    "pairs": 579,
+    "pairs_changed": 9,
+    "reported_as_used": 579,
+    "reported_moved": 579,
+    "median_change_if_changed": 0.12,
+    "largest_change": 0.78
+   },
+   {
+    "engine": "Foldseek (bits)",
+    "pairs": 839,
+    "pairs_changed": 7,
+    "reported_as_used": 839,
+    "reported_moved": 839,
+    "median_change_if_changed": 1.0,
+    "largest_change": 1.0
+   },
+   {
+    "engine": "Foldseek TM mode",
+    "pairs": 839,
+    "pairs_changed": 235,
+    "reported_as_used": 839,
+    "reported_moved": 839,
+    "median_change_if_changed": 0.0005,
+    "largest_change": 0.0649
+   },
+   {
+    "engine": "LoL-align (bits)",
+    "pairs": 839,
+    "pairs_changed": 91,
+    "reported_as_used": 839,
+    "reported_moved": 839,
+    "median_change_if_changed": 0.0002,
+    "largest_change": 0.1015
+   },
+   {
+    "engine": "US-align (TM, longer)",
+    "pairs": 1620,
+    "pairs_changed": 0,
+    "reported_as_used": 1620,
+    "reported_moved": 1620,
+    "median_change_if_changed": 0.0,
+    "largest_change": 0.0
+   },
+   {
+    "engine": "GTalign (TM, longer; speed 9; 2 partners per file)",
+    "pairs": 598,
+    "pairs_changed": 270,
+    "reported_as_used": 598,
+    "reported_moved": 598,
+    "median_change_if_changed": 0.0013,
+    "largest_change": 0.069
+   },
+   {
+    "engine": "Reseek (AQ)",
+    "pairs": 839,
+    "pairs_changed": 18,
+    "reported_as_used": 839,
+    "reported_moved": 839,
+    "median_change_if_changed": 0.0001,
+    "largest_change": 0.0002
+   },
+   {
+    "engine": "DaliLite",
+    "pairs": 1620,
+    "pairs_changed": 924,
+    "reported_as_used": 304,
+    "reported_moved": 1146,
+    "median_change_if_changed": 7.7,
+    "largest_change": 37.9
+   }
+  ]
+ },
+ "files": {
+  "LIMITATIONS_AND_RERUNS.md": "e352217567c385eff21f4a78f9a4c04883eae8b00a8b07de248a09874ea1d39e",
+  "audit_b2_provenance.py": "c9243ac9f8ac2471b38408a04731bb7146a55577835d72fe62fd59d376c1b2a1",
+  "changed_cells.tsv": "32b243399cee59ca14202776a7fc7d11e6dd96cbfa8314ea2b08a8a5b4290fa8",
+  "compare_before_after.py": "5cc3f8859756c747378ba2eaba42d241ef9d41e589b182c1012338f8ba1e202f",
+  "controlled_reruns.sh": "625c0da6065c6a9abdc462b817723e01abd58c2103742a77ed6fcd7ae407e8f6",
+  "dali_corrected_effect.py": "bdd50366b2c849cd997e4c4959a60ff360713e282a8620e1d2a09f23d3b1d911",
+  "dali_corrected_rerun.sh": "74080d9a2efda0353d2a6de1e9fbfc97af42502c2f03ea2f09d50a2e9dc617fa",
+  "gtalign_call_composition.sh": "649ccef6cad6d2d7568758b9eb4ab0fb4382f4e1a387fb61171fc25c48f773fc",
+  "gtalign_run_stability.py": "a45499d7b004cf0864ade11d3388b187600cdfe19fa6dc347dc7765f3d446bac",
+  "large_coordinate_summary.py": "6bd7165e9df873753efba8b3f6c9b468022f7aee0291d50dbb0f7eef7909fea2",
+  "large_coordinate_test.sh": "be31353f43bc600e5cc80abbe143835a1c88fa61b0c84164ee0219d9b9b5d8da",
+  "leak_checks.tsv": "b9c91259f8443cbc0f112d0e7a56759ed08b37252d5d068010dda37b70687f9a",
+  "main_tex_changes.diff": "6e83f995398e06432881d9c4922ececd3450dd4362234c873548566d4e838259",
+  "provenance_table.tsv": "c5ece883fbaf91fa8c35afac51e74c966d450d96df448cbee291dbaf7accb754",
+  "verify_mmcif.txt": "c747e574c8d2bc7b4c38bc57c3584db671e3534e2f364e310944cade6e35bdee",
+  "reruns/changed.txt": "a07eceb067b8c827b11eb67ad4eaf766d9947a277a0a74160b2c3ffbb6f3581e",
+  "reruns/dali.ok": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "reruns/dali.tsv.gz": "10fa5a4290ad31d45f2866b1f627d953027a8b726dadb480fc239d96600b2d95",
+  "reruns/dali_corrected_effect.tsv": "605fbc40a257e0dcc8e1f752ba3b31c0e504ea50dadbbca2b846289b05d5ac7b",
+  "reruns/dali_corrected_rows.tsv.gz": "3f805e39d6a046d2b07d201bca7b19f05aa6210a5d13b1748d63c4d9b75a7673",
+  "reruns/fs_exh.createdb.txt": "0c12771a9da009f490028e00158757cb393aa615ee5a9647c8a551c8686a3ea1",
+  "reruns/fs_exh.m8.gz": "baa998a6f54d52482a006d7b08074c6731390cceca5dce72953db8a8de0289d2",
+  "reruns/fs_exh.ok": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "reruns/fs_iter.createdb.txt": "656e1ecde1487d2adbf6ad376e986a93bce33e92e3a1b2e27fcf333a1e8b9c13",
+  "reruns/fs_iter.m8.gz": "1723f79f746b2085dc17f9d09b3f4f3797086fcc6c99edcbf381f07144d72bfb",
+  "reruns/fs_iter.ok": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "reruns/fs_tm.createdb.txt": "6066155a7a1e62d88a03cc58cc4b80408aea635812ae03af0ec1f53802e0c04d",
+  "reruns/fs_tm.m8.gz": "3e366e420e39614ce80fcc29f468488023c05be42a8981a87a176d10e9b26828",
+  "reruns/fs_tm.ok": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "reruns/gtalign_call_composition.tsv": "8b15ed9405c8f46c153c6155f62b4beb0f19aad562c364b5adbc1185fbc82ec6",
+  "reruns/gtalign_call_composition_pairs.tsv.gz": "e76a850f3004641c64c04ca1322472dc7c18ae1ef0f1835f231442c74b5dc607",
+  "reruns/gtalign_def_b07.tsv.gz": "48285721459bb08413380bed443c8882e7825038217a83fca8d783bc5b2173fb",
+  "reruns/gtalign_main_b07.tsv.gz": "e334e351d1a59d259ea71dca3488d235ac7d6b494c8fab6fe05f7fda55af98c2",
+  "reruns/gtalign_run_stability.tsv": "edf23eb681da90dd7c8400d261720285843d9be79469e6513601eeb46da196df",
+  "reruns/gtdef.ok": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "reruns/gtmain.ok": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "reruns/lol.createdb.txt": "70388b03b36c27ae924ae214c1c61498e2d55c1611f448a626fb5dc7e85fbe75",
+  "reruns/lol.m8.gz": "b9e71ba2ad34569d3de87bcb22d5fbafe388b0e79cc8d5de9e05c53b4cc625e8",
+  "reruns/lol.ok": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "reruns/reseek.ok": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "reruns/reseek.tsv.gz": "f5fa53aa7734a0878eb73c340c26f4224429e13c5f4cd23b7e5a5a45e1fbccbb",
+  "reruns/reseek_index_compare.txt": "068c6f9580b738c245c73cd58ec7cab3326def6461b739441537e92e4d8e0ed4",
+  "reruns/run.log": "3db7cf626d10e4fb0d1d94b3f9168b656bd0bb2d951e6e13c1b54c3bc9dc68bf",
+  "reruns/two_sizes.tsv": "652e8e0ff612043049b285966e2ef4801a6814e6636cc5f91e1d8a882ff80e4a",
+  "reruns/us.ok": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "reruns/us.tsv.gz": "f168d7fb56121fbb8899b629ac7c4903153e32a393bdb756be5cb697425a7c17",
+  "reruns/via.ok": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "reruns/via_exh.tsv.gz": "a726da9ca1ef1e05bfbf11ffde1fe14828c61067a74110753d055927891adc3b",
+  "reruns/via_index_compare.txt": "6c921fab2f3f3a5e743c852aeb5b8ededd9ade559e9636da58d7a1bdd05db0fc",
+  "reruns/via_search_compare.txt": "41b86df3c8fa90ac3da2729f9b0711371616c04a9bc224760b797dc0b4650289"
+ }
+}

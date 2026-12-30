@@ -1,0 +1,19 @@
+cutoff	group	pairs	dali_order	via_found	dali_found	via_share	dali_share	only_via	only_dali	mcnemar_p
+shared Z>=4	CP-engineered	45	one order (published)	42	42	0.933333	0.933333	0	0	1.000000
+shared Z>=4	CP-engineered	45	other order	42	41	0.933333	0.911111	1	0	1.000000
+shared Z>=4	CP-engineered	45	better of the two	42	42	0.933333	0.933333	0	0	1.000000
+shared Z>=4	CP-natural	47	one order (published)	34	41	0.723404	0.872340	0	7	0.015625
+shared Z>=4	CP-natural	47	other order	34	41	0.723404	0.872340	0	7	0.015625
+shared Z>=4	CP-natural	47	better of the two	34	41	0.723404	0.872340	0	7	0.015625
+shared Z>=4	control	37	one order (published)	37	37	1.000000	1.000000	0	0	1.000000
+shared Z>=4	control	37	other order	37	37	1.000000	1.000000	0	0	1.000000
+shared Z>=4	control	37	better of the two	37	37	1.000000	1.000000	0	0	1.000000
+1% FPR on Suite B	CP-engineered	45	one order (published)	42	42	0.933333	0.933333	0	0	1.000000
+1% FPR on Suite B	CP-engineered	45	other order	42	41	0.933333	0.911111	1	0	1.000000
+1% FPR on Suite B	CP-engineered	45	better of the two	42	42	0.933333	0.933333	0	0	1.000000
+1% FPR on Suite B	CP-natural	47	one order (published)	38	30	0.808511	0.638298	9	1	0.021484
+1% FPR on Suite B	CP-natural	47	other order	38	31	0.808511	0.659574	9	2	0.065430
+1% FPR on Suite B	CP-natural	47	better of the two	38	31	0.808511	0.659574	9	2	0.065430
+1% FPR on Suite B	control	37	one order (published)	37	36	1.000000	0.972973	1	0	1.000000
+1% FPR on Suite B	control	37	other order	37	37	1.000000	1.000000	0	0	1.000000
+1% FPR on Suite B	control	37	better of the two	37	37	1.000000	1.000000	0	0	1.000000

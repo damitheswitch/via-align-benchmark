@@ -1,0 +1,33 @@
+a	b	budget	measure	rule	recall_a	recall_b	lead_of_a	lo	hi
+via aligner (Z)	DaliLite (Z)	0.5% FPR	pooled	strict	34.8831	30.5702	4.3129	1.2780	7.1036
+via aligner (Z)	DaliLite (Z)	0.5% FPR	pooled	ties shared	34.8908	31.3770	3.5139	1.0188	6.7582
+via aligner (Z)	DaliLite (Z)	0.5% FPR	averaged	strict	55.3480	49.9569	5.3912	1.8899	8.1181
+via aligner (Z)	DaliLite (Z)	0.5% FPR	averaged	ties shared	55.3488	50.7358	4.6130	1.5671	7.6075
+via aligner (Z)	DaliLite (Z)	1% FPR	pooled	strict	43.4818	37.9971	5.4847	1.8333	8.3834
+via aligner (Z)	DaliLite (Z)	1% FPR	pooled	ties shared	43.6039	38.9917	4.6121	1.4249	7.8653
+via aligner (Z)	DaliLite (Z)	1% FPR	averaged	strict	60.7473	56.5001	4.2472	2.2573	7.4104
+via aligner (Z)	DaliLite (Z)	1% FPR	averaged	ties shared	61.0877	56.8499	4.2378	1.9926	6.9403
+via aligner (Z)	Foldseek (bits)	0.5% FPR	pooled	strict	34.8831	38.1164	-3.2333	-9.0167	2.5569
+via aligner (Z)	Foldseek (bits)	0.5% FPR	pooled	ties shared	34.8908	39.3712	-4.4804	-9.5659	1.9112
+via aligner (Z)	Foldseek (bits)	0.5% FPR	averaged	strict	55.3480	53.2622	2.0858	-3.8480	7.4597
+via aligner (Z)	Foldseek (bits)	0.5% FPR	averaged	ties shared	55.3488	53.8011	1.5477	-4.1203	7.0324
+via aligner (Z)	Foldseek (bits)	1% FPR	pooled	strict	43.4818	44.7513	-1.2695	-6.1786	4.0190
+via aligner (Z)	Foldseek (bits)	1% FPR	pooled	ties shared	43.6039	45.7254	-2.1215	-6.9871	3.2200
+via aligner (Z)	Foldseek (bits)	1% FPR	averaged	strict	60.7473	56.8551	3.8922	-1.0397	9.3843
+via aligner (Z)	Foldseek (bits)	1% FPR	averaged	ties shared	61.0877	57.7599	3.3278	-1.7222	8.8411
+via aligner (Z)	LoL-align mode 1 (bits)	0.5% FPR	pooled	strict	34.8831	45.0225	-10.1394	-16.0153	-2.6242
+via aligner (Z)	LoL-align mode 1 (bits)	0.5% FPR	pooled	ties shared	34.8908	45.0297	-10.1389	-15.9565	-2.5884
+via aligner (Z)	LoL-align mode 1 (bits)	0.5% FPR	averaged	strict	55.3480	59.0617	-3.7137	-7.6910	0.9084
+via aligner (Z)	LoL-align mode 1 (bits)	0.5% FPR	averaged	ties shared	55.3488	59.0619	-3.7131	-7.6375	0.9408
+via aligner (Z)	LoL-align mode 1 (bits)	1% FPR	pooled	strict	43.4818	52.7098	-9.2280	-14.1930	-2.5508
+via aligner (Z)	LoL-align mode 1 (bits)	1% FPR	pooled	ties shared	43.6039	52.7098	-9.1059	-14.0892	-2.5318
+via aligner (Z)	LoL-align mode 1 (bits)	1% FPR	averaged	strict	60.7473	64.0843	-3.3370	-6.9948	1.1573
+via aligner (Z)	LoL-align mode 1 (bits)	1% FPR	averaged	ties shared	61.0877	64.0843	-2.9966	-6.9541	1.2163
+Foldseek (bits)	DaliLite (Z)	0.5% FPR	pooled	strict	38.1164	30.5702	7.5462	0.2109	14.2119
+Foldseek (bits)	DaliLite (Z)	0.5% FPR	pooled	ties shared	39.3712	31.3770	7.9942	0.4745	14.4918
+Foldseek (bits)	DaliLite (Z)	0.5% FPR	averaged	strict	53.2622	49.9569	3.3054	-2.6225	8.4082
+Foldseek (bits)	DaliLite (Z)	0.5% FPR	averaged	ties shared	53.8011	50.7358	3.0653	-2.5703	8.3656
+Foldseek (bits)	DaliLite (Z)	1% FPR	pooled	strict	44.7513	37.9971	6.7542	-0.8555	12.7643
+Foldseek (bits)	DaliLite (Z)	1% FPR	pooled	ties shared	45.7254	38.9917	6.7337	-0.4960	12.8139
+Foldseek (bits)	DaliLite (Z)	1% FPR	averaged	strict	56.8551	56.5001	0.3551	-4.8073	6.1255
+Foldseek (bits)	DaliLite (Z)	1% FPR	averaged	ties shared	57.7599	56.8499	0.9100	-4.6378	6.3526

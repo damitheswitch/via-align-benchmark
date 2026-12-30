@@ -1,0 +1,7 @@
+tool	null	pairs	z_at_1pct	z_at_0p5pct	Z>=2	Z>=4	Z>=6	Z>=8
+via-align	SCOPe40, 30 queries	450223	3.9800	5.0389	46.7479	9.8773	2.7364	0.3643
+via-align	ECOD 2026 (max of 2 directions)	95558	3.6900	4.4221	47.3011	7.6079	1.3814	0.3558
+DaliLite	SCOPe40, 30 queries	451895	4.4000	5.4000	61.8130	14.2732	3.6314	0.5510
+DaliLite	ECOD 2026 (max of 2 directions)	95558	4.6000	5.3000	88.0512	16.6391	2.7313	0.5546
+via-align	helix vs helix, fwd	58668	4.9000	5.5400	180.1834	25.2608	3.1533	0.5795
+via-align	helix vs helix, rev	58668	4.8000	5.4400	167.0587	23.7779	2.6931	0.2045

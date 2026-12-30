@@ -1,0 +1,39 @@
+ERROR: ~/vabench/data/scope/dom/d1c53a_.ent: no chain with a full backbone (N, CA, C, O)
+ERROR: ~/vabench/data/scope/dom/d1qcrd2.ent: no chain with a full backbone (N, CA, C, O)
+ERROR: ~/vabench/data/scope/dom/d2dtra3.ent: no chain with a full backbone (N, CA, C, O)
+ERROR: ~/vabench/data/scope/dom/d2ilaa_.ent: no chain with a full backbone (N, CA, C, O)
+ERROR: ~/vabench/data/scope/dom/d2mysb_.ent: no chain with a full backbone (N, CA, C, O)
+10000 chains read
+ERROR: ~/vabench/data/scope/dom/d5o9zv_.ent: no chain with a full backbone (N, CA, C, O)
+ERROR: ~/vabench/data/scope/dom/d6a1ia1.ent: neither an mmCIF file (no data_ line) nor a PDB file (no ATOM record)
+note: 9 chains were left out, because fewer than 10 of their residues have N, CA, C and O (--min-length); --verbose names them
+note: 1307 files hold several models; the first of each was read; --verbose names them
+note: 8 chains have no side chains; their domains may be cut elsewhere, so Z under about 8 is less sure; --verbose names them
+note: 38 files may be predicted models (~/vabench/data/scope/dom/d3hzra_.ent ...); if the B column holds pLDDT, add --input-kind predicted
+~/vabench/db/scope40_via is ready, with 15220 chains; search it with: via-align query.pdb ~/vabench/db/scope40_via
+optional: "via-align createindex ~/vabench/db/scope40_via" speeds up searches with a few queries
+ERROR: 7 of the files, chains or pairs could not be used (see above); the output covers the rest
+Command exited with non-zero status 1
+	Command being timed: "via-align createdb ~/vabench/data/scope/dom ~/vabench/db/scope40_via"
+	User time (seconds): 1103.12
+	System time (seconds): 270.32
+	Percent of CPU this job got: 2052%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:06.90
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1371920
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2332
+	Minor (reclaiming a frame) page faults: 14040799
+	Voluntary context switches: 59494
+	Involuntary context switches: 60581
+	Swaps: 0
+	File system inputs: 240
+	File system outputs: 1312128
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1

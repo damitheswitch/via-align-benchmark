@@ -1,0 +1,28 @@
+search: 15220 queries against 15220 targets
+note: the search does a limited amount of work for chains with many relatives; this is normal, but some weak hits may be missing
+alignment of the hits
+the table is in ~/vabench/results/suiteA/via_allvsall_adjoff.tsv: 4445236 hits for 14916 queries
+note: no hits for 304 queries; --verbose names them
+	Command being timed: "via-align allvsall ~/vabench/db/scope40_via ~/vabench/results/suiteA/via_allvsall_adjoff.tsv --adjust off"
+	User time (seconds): 3869.90
+	System time (seconds): 131.03
+	Percent of CPU this job got: 1990%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:21.01
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1735256
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 52
+	Minor (reclaiming a frame) page faults: 1492444
+	Voluntary context switches: 27566
+	Involuntary context switches: 57359
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1596352
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

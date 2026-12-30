@@ -1,0 +1,11 @@
+test	tool	budget	allowed	above_threshold	tied_at_threshold	threshold	share_of_ties
+Test 2, all queries in one call	search	0.5% FPR	8218	8218	1	-0.6276	0.0000
+Test 2, all queries in one call	LoL-align	0.5% FPR	8218	8207	16	0.9432	0.6875
+Test 2, all queries in one call	Foldseek	0.5% FPR	8218	7991	1627	19.0000	0.1395
+Test 2, all queries in one call	US-align	0.5% FPR	8218	8216	3	0.4678	0.6667
+Test 2, all queries in one call	via aligner	0.5% FPR	8218	8202	64	4.6300	0.2500
+Test 2, one query per call	search	one false hit per query	800	800	1	6.4770	0.0000
+Test 2, one query per call	LoL-align	one false hit per query	800	792	20	0.9967	0.4000
+Test 2, one query per call	Foldseek	one false hit per query	800	751	96	35.0000	0.5104
+Test 2, one query per call	US-align	one false hit per query	800	800	2	0.5724	0.0000
+Test 2, one query per call	via aligner	one false hit per query	800	799	7	7.1000	0.1429

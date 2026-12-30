@@ -1,0 +1,1751 @@
+tool	name	direction	score	rep	recall	precision	recall4	n_al	set	f1
+via-align	idup_d19hca_	forward	5.97000	1	1.00000	0.79592	1.00000	98	malidup	0.88636
+via-align	idup_d1a4pa_	forward	3.73000	1	0.96774	0.76923	0.96774	39	malidup	0.85714
+via-align	idup_d1a4sa_	forward	7.24000	1	0.84783	0.74286	0.98913	105	malidup	0.79188
+via-align	idup_d1a6da1	forward	3.62000	1	0.92308	0.76923	0.98462	78	malidup	0.83916
+via-align	idup_d1a8l_1	forward	12.07000	1	0.87000	0.85294	0.97000	102	malidup	0.86139
+via-align	idup_d1af2a1	forward	9.63000	1	0.98901	0.84906	1.00000	106	malidup	0.91371
+via-align	idup_d1afwb1	forward	9.22000	1	0.74510	0.65517	0.92157	116	malidup	0.69725
+via-align	idup_d1ahja_	forward	2.59000	1	0.80000	0.78261	0.88889	46	malidup	0.79121
+via-align	idup_d1ahua1	forward	4.71000	1	0.93151	0.85000	1.00000	80	malidup	0.88889
+via-align	idup_d1ai3__	forward	2.73000	1	0.68687	0.54839	0.95960	124	malidup	0.60987
+via-align	idup_d1aj8a_	forward	6.29000	1	0.96629	0.78899	1.00000	109	malidup	0.86869
+via-align	idup_d1ako__	forward	4.92000	1	0.92958	0.73333	0.98592	90	malidup	0.81988
+via-align	idup_d1ala___1	forward	13.96000	1	1.00000	1.00000	1.00000	72	malidup	1.00000
+via-align	idup_d1ala___3	forward	8.99000	1	0.97143	0.97143	0.97143	70	malidup	0.97143
+via-align	idup_d1ala___4	forward	13.16000	1	1.00000	0.98630	1.00000	73	malidup	0.99310
+via-align	idup_d1anv_2	forward	3.09000	1	0.89831	0.75714	0.96610	70	malidup	0.82171
+via-align	idup_d1aoa_1	forward	10.43000	1	0.95402	0.83000	0.97701	100	malidup	0.88770
+via-align	idup_d1aora2	forward	8.13000	1	0.92593	0.84270	0.95062	89	malidup	0.88235
+via-align	idup_d1at0__	forward	7.00000	1	0.87097	0.85714	0.95161	63	malidup	0.86400
+via-align	idup_d1avk_2	forward	6.21000	1	0.92063	0.72500	0.98413	80	malidup	0.81119
+via-align	idup_d1b24a1	forward	4.53000	1	0.34328	0.30667	0.92537	75	malidup	0.32394
+via-align	idup_d1b3qa2	forward	3.44000	1	1.00000	0.91071	1.00000	56	malidup	0.95327
+via-align	idup_d1b65a_	forward	5.55000	1	0.98592	0.73684	0.98592	95	malidup	0.84337
+via-align	idup_d1b70b2	forward	7.47000	1	1.00000	0.96970	1.00000	66	malidup	0.98462
+via-align	idup_d1b77a1	forward	5.32000	1	0.83544	0.73333	0.97468	90	malidup	0.78107
+via-align	idup_d1ba3__	forward	8.59000	1	0.78947	0.69231	0.92982	130	malidup	0.73770
+via-align	idup_d1bj5_1_1	forward	16.18000	1	0.89222	0.79679	0.98802	187	malidup	0.84181
+via-align	idup_d1bj5_1_2	forward	16.22000	1	0.86127	0.80108	0.97688	186	malidup	0.83008
+via-align	idup_d1bj5_1_3	forward	13.92000	1	1.00000	0.85638	1.00000	188	malidup	0.92264
+via-align	idup_d1bmlc1	forward	9.01000	1	0.93258	0.82178	1.00000	101	malidup	0.87368
+via-align	idup_d1boy_1	forward	7.93000	1	0.92857	0.73034	0.97143	89	malidup	0.81761
+via-align	idup_d1bp1_1	forward	10.12000	1	0.89313	0.65363	0.97710	179	malidup	0.75484
+via-align	idup_d1bwza1	forward	10.84000	1	0.85000	0.82258	0.94167	124	malidup	0.83607
+via-align	idup_d1bxra3	forward	19.45000	1	0.96491	0.93220	0.97368	118	malidup	0.94828
+via-align	idup_d1bxra5	forward	35.08000	1	0.99614	0.99614	0.99614	259	malidup	0.99614
+via-align	idup_d1c3ga1	forward	8.56000	1	0.98649	0.98649	0.98649	74	malidup	0.98649
+via-align	idup_d1c3ma__3	forward	5.54000	1	1.00000	1.00000	1.00000	42	malidup	1.00000
+via-align	idup_d1c8ua1	forward	10.15000	1	0.97849	0.82727	0.97849	110	malidup	0.89655
+via-align	idup_d1c8vb_	forward	5.98000	1	0.68817	0.59259	0.97849	108	malidup	0.63682
+via-align	idup_d1c9ya1	forward	2.87000	1	0.72059	0.52688	0.97059	93	malidup	0.60870
+via-align	idup_d1cdwa1	forward	14.21000	1	0.98864	0.98864	1.00000	88	malidup	0.98864
+via-align	idup_d1ce8a1	forward	4.70000	1	0.95556	0.89583	1.00000	48	malidup	0.92473
+via-align	idup_d1ciy_2_1	forward	2.25000	1	0.80000	0.50000	1.00000	56	malidup	0.61538
+via-align	idup_d1ciy_2_2	forward	3.40000	1	0.95745	0.91837	0.97872	49	malidup	0.93750
+via-align	idup_d1ciy_2_3	forward	1.66000	1	1.00000	0.66000	1.00000	50	malidup	0.79518
+via-align	idup_d1cjda1	forward	11.36000	1	0.98291	0.87121	0.99145	132	malidup	0.92369
+via-align	idup_d1ck7a3	forward	10.44000	1	1.00000	1.00000	1.00000	56	malidup	1.00000
+via-align	idup_d1ckv__	forward	1.56000	1	1.00000	0.63889	1.00000	36	malidup	0.77966
+via-align	idup_d1cpo_1	forward	2.62000	1	0.58824	0.42857	0.96078	70	malidup	0.49587
+via-align	idup_d1cy8a__1	forward	8.89000	1	1.00000	0.88462	1.00000	78	malidup	0.93878
+via-align	idup_d1cy8a__2	forward	3.57000	1	1.00000	0.76000	1.00000	50	malidup	0.86364
+via-align	idup_d1d2oa1	forward	15.25000	1	1.00000	1.00000	1.00000	90	malidup	1.00000
+via-align	idup_d1d4va1	forward	3.86000	1	1.00000	0.71795	1.00000	39	malidup	0.83582
+via-align	idup_d1d5ya1	forward	5.27000	1	0.97917	0.97917	0.97917	48	malidup	0.97917
+via-align	idup_d1d8ha_	forward	2.48000	1	0.93103	0.84375	0.94828	64	malidup	0.88525
+via-align	idup_d1ddza1	forward	31.17000	1	1.00000	1.00000	1.00000	227	malidup	1.00000
+via-align	idup_d1df9c_	forward	1.34000	1	0.88462	0.85185	1.00000	27	malidup	0.86792
+via-align	idup_d1dfca1	forward	16.97000	1	0.94444	0.92727	0.99074	110	malidup	0.93578
+via-align	idup_d1dgsa1	forward	6.17000	1	0.98305	0.92063	0.98305	63	malidup	0.95082
+via-align	idup_d1dkrb1	forward	12.46000	1	0.98246	0.85496	0.99123	131	malidup	0.91429
+via-align	idup_d1dlpa1	forward	18.66000	1	0.98165	0.98165	0.99083	109	malidup	0.98165
+via-align	idup_d1dmr_2	forward	6.52000	1	0.91579	0.66923	0.98947	130	malidup	0.77333
+via-align	idup_d1doza_	forward	11.72000	1	0.92437	0.85938	1.00000	128	malidup	0.89069
+via-align	idup_d1e0ca1	forward	16.44000	1	0.97436	0.95000	0.99145	120	malidup	0.96203
+via-align	idup_d1e3pa3	forward	15.48000	1	0.99153	0.94355	0.99153	124	malidup	0.96694
+via-align	idup_d1e3pa6	forward	9.34000	1	0.98667	0.84091	0.98667	88	malidup	0.90798
+via-align	idup_d1e9hb1	forward	8.47000	1	0.98701	0.81720	0.98701	93	malidup	0.89412
+via-align	idup_d1eb7a1	forward	7.80000	1	0.96512	0.87368	0.97674	95	malidup	0.91713
+via-align	idup_d1efdn_	forward	2.93000	1	0.72093	0.68132	0.87209	91	malidup	0.70056
+via-align	idup_d1efud4	forward	6.86000	1	0.98462	0.98462	1.00000	65	malidup	0.98462
+via-align	idup_d1ei5a1	forward	10.31000	1	0.93421	0.91026	0.97368	78	malidup	0.92208
+via-align	idup_d1emn_1	forward	1.45000	1	0.87179	0.89474	0.97436	38	malidup	0.88312
+via-align	idup_d1erza_	forward	5.85000	1	1.00000	0.69643	1.00000	112	malidup	0.82105
+via-align	idup_d1exja2	forward	3.23000	1	0.79070	0.47887	0.95349	71	malidup	0.59649
+via-align	idup_d1f0ia1	forward	12.39000	1	0.91781	0.72043	0.98630	186	malidup	0.80723
+via-align	idup_d1f34b_	forward	2.89000	1	0.95745	0.81818	0.97872	55	malidup	0.88235
+via-align	idup_d1f52a2	forward	2.50000	1	0.26154	0.18681	0.96923	91	malidup	0.21795
+via-align	idup_d1f53a_	forward	1.61000	1	1.00000	0.80000	1.00000	35	malidup	0.88889
+via-align	idup_d1f9za_	forward	6.76000	1	0.94340	0.89286	0.96226	56	malidup	0.91743
+via-align	idup_d1feca1	forward	7.63000	1	0.78022	0.78022	0.86813	91	malidup	0.78022
+via-align	idup_d1fga___1	forward	5.73000	1	1.00000	1.00000	1.00000	38	malidup	1.00000
+via-align	idup_d1fga___2	forward	4.16000	1	1.00000	0.89474	1.00000	38	malidup	0.94444
+via-align	idup_d1fga___3	forward	4.68000	1	0.97059	0.86842	1.00000	38	malidup	0.91667
+via-align	idup_d1fjra_	forward	3.50000	1	0.81818	0.63158	0.93182	57	malidup	0.71287
+via-align	idup_d1fo4a5_1	forward	8.39000	1	0.96203	0.88372	0.98734	86	malidup	0.92121
+via-align	idup_d1fo4a5_2	forward	6.98000	1	0.72368	0.50926	0.97368	108	malidup	0.59783
+via-align	idup_d1foka1_1	forward	4.01000	1	0.92537	0.78481	0.97015	79	malidup	0.84932
+via-align	idup_d1foka1_2	forward	4.17000	1	0.90385	0.62667	1.00000	75	malidup	0.74016
+via-align	idup_d1foka1_3	forward	3.62000	1	0.91071	0.71831	1.00000	71	malidup	0.80315
+via-align	idup_d1ftra1	forward	10.37000	1	0.94565	0.73109	0.98913	119	malidup	0.82464
+via-align	idup_d1fwqa_	forward	0.84000	1	0.75000	0.70000	0.78571	30	malidup	0.72414
+via-align	idup_d1fx8a_	forward	11.17000	1	0.88889	0.85437	0.96970	103	malidup	0.87129
+via-align	idup_d1fyze_	forward	6.41000	1	0.98214	0.83333	1.00000	66	malidup	0.90164
+via-align	idup_d1g1ba_	forward	3.84000	1	0.75000	0.69643	0.92308	56	malidup	0.72222
+via-align	idup_d1g4ma1	forward	9.79000	1	0.98000	0.73684	1.00000	133	malidup	0.84120
+via-align	idup_d1g61a__1	forward	5.85000	1	1.00000	1.00000	1.00000	43	malidup	1.00000
+via-align	idup_d1g61a__2	forward	5.20000	1	0.95000	0.90476	1.00000	42	malidup	0.92683
+via-align	idup_d1ggua2	forward	9.62000	1	0.96591	0.90426	0.98864	94	malidup	0.93407
+via-align	idup_d1guwa_	forward	7.00000	1	0.98113	0.94545	0.98113	55	malidup	0.96296
+via-align	idup_d1h16a_	forward	1.43000	1	0.00000	0.00000	0.00000	123	malidup	0.00000
+via-align	idup_d1h5yb_	forward	14.41000	1	0.93333	0.87500	0.96190	112	malidup	0.90323
+via-align	idup_d1h6ga1	forward	14.01000	1	0.98077	0.87179	0.99038	117	malidup	0.92308
+via-align	idup_d1h6kc1	forward	6.29000	1	0.71277	0.65049	0.98936	103	malidup	0.68020
+via-align	idup_d1h99a1	forward	10.27000	1	0.93750	0.88235	1.00000	102	malidup	0.90909
+via-align	idup_d1h9ma1	forward	12.60000	1	1.00000	1.00000	1.00000	69	malidup	1.00000
+via-align	idup_d1hazb_	forward	2.03000	1	0.32759	0.25333	0.96552	75	malidup	0.28571
+via-align	idup_d1hg7a_	forward	1.22000	1	0.87500	0.95455	0.87500	22	malidup	0.91304
+via-align	idup_d1hh2p2	forward	7.54000	1	0.90323	0.87500	0.95161	64	malidup	0.88889
+via-align	idup_d1hr6a1	forward	13.51000	1	0.98582	0.76796	0.98582	181	malidup	0.86335
+via-align	idup_d1hs6a2	forward	3.65000	1	0.88710	0.73333	0.95161	75	malidup	0.80292
+via-align	idup_d1hsla_	forward	4.90000	1	0.81081	0.68182	0.97297	88	malidup	0.74074
+via-align	idup_d1hxpa1	forward	5.64000	1	0.98507	0.65347	0.98507	101	malidup	0.78571
+via-align	idup_d1i1qa__1	forward	3.04000	1	0.87692	0.73077	0.95385	78	malidup	0.79720
+via-align	idup_d1i1qa__2	forward	2.34000	1	0.72059	0.69014	0.94118	71	malidup	0.70504
+via-align	idup_d1i1qa__3	forward	4.66000	1	0.97531	0.86813	1.00000	91	malidup	0.91860
+via-align	idup_d1i1qa__4	forward	5.55000	1	0.82278	0.75581	0.96203	86	malidup	0.78788
+via-align	idup_d1i31a_	forward	4.52000	1	0.83824	0.66279	0.92647	86	malidup	0.74026
+via-align	idup_d1i50h_	forward	4.25000	1	0.92105	0.66038	0.97368	53	malidup	0.76923
+via-align	idup_d1i7oa1	forward	26.87000	1	0.98387	0.94330	1.00000	194	malidup	0.96316
+via-align	idup_d1i8da1	forward	14.61000	1	0.98876	0.94624	1.00000	93	malidup	0.96703
+via-align	idup_d1idua_	forward	6.06000	1	0.81633	0.63492	0.81633	126	malidup	0.71429
+via-align	idup_d1iica1	forward	9.50000	1	0.95614	0.68987	0.95614	158	malidup	0.80147
+via-align	idup_d1in0b1	forward	7.22000	1	0.72727	0.67606	1.00000	71	malidup	0.70073
+via-align	idup_d1is2a1	forward	6.53000	1	0.59596	0.48760	0.97980	121	malidup	0.53636
+via-align	idup_d1isva1_2	forward	6.47000	1	1.00000	0.92105	1.00000	38	malidup	0.95890
+via-align	idup_d1itbb1	forward	9.24000	1	0.96250	0.85556	0.96250	90	malidup	0.90588
+via-align	idup_d1itkb1	forward	24.11000	1	0.97235	0.81154	0.99078	260	malidup	0.88470
+via-align	idup_d1iwga1	forward	8.17000	1	0.76623	0.67045	0.93506	88	malidup	0.71515
+via-align	idup_d1iwga5	forward	7.13000	1	0.77778	0.68293	0.97222	82	malidup	0.72727
+via-align	idup_d1iwga7	forward	19.41000	1	0.96757	0.92268	1.00000	194	malidup	0.94459
+via-align	idup_d1j6za1	forward	3.31000	1	0.00000	0.00000	0.83117	106	malidup	0.00000
+via-align	idup_d1j7na1	forward	13.03000	1	0.87662	0.79412	0.95455	170	malidup	0.83333
+via-align	idup_d1jaw_2	forward	7.87000	1	0.98780	0.83505	0.98780	97	malidup	0.90503
+via-align	idup_d1jfla1	forward	10.43000	1	0.96471	0.79612	0.98824	103	malidup	0.87234
+via-align	idup_d1jh7a_	forward	4.23000	1	0.78125	0.68493	0.96875	73	malidup	0.72993
+via-align	idup_d1jlya1_1	forward	5.09000	1	1.00000	0.85106	1.00000	47	malidup	0.91954
+via-align	idup_d1jlya1_2	forward	4.46000	1	1.00000	0.90909	1.00000	44	malidup	0.95238
+via-align	idup_d1jlya1_3	forward	5.84000	1	0.97826	0.97826	1.00000	46	malidup	0.97826
+via-align	idup_d1jnxx1	forward	7.95000	1	0.86486	0.74419	0.97297	86	malidup	0.80000
+via-align	idup_d1jr2a_	forward	6.74000	1	0.90517	0.89744	0.95690	117	malidup	0.90129
+via-align	idup_d1jsg__	forward	5.13000	1	1.00000	0.81132	1.00000	53	malidup	0.89583
+via-align	idup_d1jtgb_	forward	9.27000	1	0.96970	0.90141	1.00000	71	malidup	0.93431
+via-align	idup_d1k28d1	forward	6.47000	1	0.96774	0.86957	0.98387	69	malidup	0.91603
+via-align	idup_d1k2yx1_1	forward	5.11000	1	0.95082	0.76316	0.96721	76	malidup	0.84672
+via-align	idup_d1k2yx1_2	forward	5.80000	1	0.96667	0.89231	1.00000	65	malidup	0.92800
+via-align	idup_d1k2yx1_3	forward	6.28000	1	0.84091	0.79570	1.00000	93	malidup	0.81768
+via-align	idup_d1k6ka_	forward	6.98000	1	0.79032	0.79032	0.93548	62	malidup	0.79032
+via-align	idup_d1k8kd1	forward	7.91000	1	0.72632	0.66346	0.95789	104	malidup	0.69347
+via-align	idup_d1kapp1	forward	3.22000	1	0.55556	0.54688	0.88889	64	malidup	0.55118
+via-align	idup_d1kg1a_	forward	0.91000	1	0.95455	0.91304	0.95455	23	malidup	0.93333
+via-align	idup_d1kiza_	forward	3.65000	1	0.75000	0.73256	0.92857	86	malidup	0.74118
+via-align	idup_d1knca_	forward	9.43000	1	1.00000	1.00000	1.00000	71	malidup	1.00000
+via-align	idup_d1kplb_	forward	17.48000	1	0.92614	0.83163	0.98864	196	malidup	0.87634
+via-align	idup_d1kt1a2	forward	12.42000	1	0.97802	0.97802	1.00000	91	malidup	0.97802
+via-align	idup_d1ky9b1	forward	7.80000	1	0.89706	0.87143	1.00000	70	malidup	0.88406
+via-align	idup_d1kzqa1	forward	15.57000	1	0.96154	0.87719	0.98077	114	malidup	0.91743
+via-align	idup_d1lara1	forward	37.49000	1	0.99590	0.98381	1.00000	247	malidup	0.98982
+via-align	idup_d1li1a1	forward	16.02000	1	0.99010	0.94340	0.99010	106	malidup	0.96618
+via-align	idup_d1lpba1	forward	1.33000	1	1.00000	0.77419	1.00000	31	malidup	0.87273
+via-align	idup_d1m98a1	forward	6.52000	1	1.00000	0.85294	1.00000	68	malidup	0.92063
+via-align	idup_d1m9na2	forward	13.58000	1	0.95413	0.89655	0.99083	116	malidup	0.92444
+via-align	idup_d1m9sa2	forward	9.21000	1	1.00000	0.91781	1.00000	73	malidup	0.95714
+via-align	idup_d1moq__	forward	14.72000	1	0.95000	0.80606	0.96429	165	malidup	0.87213
+via-align	idup_d1msva_	forward	8.81000	1	0.21569	0.16058	0.95098	137	malidup	0.18410
+via-align	idup_d1n0fg_	forward	5.75000	1	0.97917	0.81034	1.00000	58	malidup	0.88679
+via-align	idup_d1n2ma_	forward	3.36000	1	0.00000	0.00000	0.90000	61	malidup	0.00000
+via-align	idup_d1n81a_	forward	12.56000	1	0.98684	0.89286	0.98684	84	malidup	0.93750
+via-align	idup_d1nol_2	forward	2.26000	1	0.00000	0.00000	0.00000	65	malidup	0.00000
+via-align	idup_d1nu9c1	forward	7.68000	1	0.90361	0.88235	0.91566	85	malidup	0.89286
+via-align	idup_d1o70a1	forward	14.50000	1	0.83200	0.78195	0.98400	133	malidup	0.80620
+via-align	idup_d1o9sa2	forward	0.57000	1	0.86667	0.74286	0.96667	35	malidup	0.80000
+via-align	idup_d1ocka_	forward	5.61000	1	0.83696	0.72642	0.86957	106	malidup	0.77778
+via-align	idup_d1opma1	forward	9.53000	1	0.86869	0.75439	0.94949	114	malidup	0.80751
+via-align	idup_d1pg6a_	forward	5.64000	1	0.97917	0.82456	0.97917	57	malidup	0.89524
+via-align	idup_d1pgja1	forward	5.12000	1	0.88119	0.74167	0.99010	120	malidup	0.80543
+via-align	idup_d1pprm1	forward	23.25000	1	1.00000	1.00000	1.00000	149	malidup	1.00000
+via-align	idup_d1pv5a_	forward	4.15000	1	0.89831	0.66250	0.91525	80	malidup	0.76259
+via-align	idup_d1pv6a_	forward	14.66000	1	0.83721	0.74611	0.98837	193	malidup	0.78904
+via-align	idup_d1qd1b1	forward	4.97000	1	0.75258	0.71569	0.93814	102	malidup	0.73367
+via-align	idup_d1qhga1	forward	10.44000	1	0.97170	0.79231	0.98113	130	malidup	0.87288
+via-align	idup_d1qjsa1	forward	21.28000	1	0.99387	0.90503	0.99387	179	malidup	0.94737
+via-align	idup_d1qm4a1	forward	4.64000	1	0.79310	0.49462	0.96552	93	malidup	0.60927
+via-align	idup_d1qmea1	forward	8.07000	1	1.00000	0.96552	1.00000	58	malidup	0.98246
+via-align	idup_d1qmha2_1	forward	3.76000	1	0.40000	0.32432	0.96667	74	malidup	0.35821
+via-align	idup_d1qmha2_2	forward	4.64000	1	0.94737	0.80597	0.96491	67	malidup	0.87097
+via-align	idup_d1qqga1	forward	11.19000	1	1.00000	0.95294	1.00000	85	malidup	0.97590
+via-align	idup_d1qr0a1	forward	6.26000	1	0.72222	0.82278	0.80000	79	malidup	0.76923
+via-align	idup_d1qs1a1	forward	19.27000	1	0.99401	0.89730	1.00000	185	malidup	0.94318
+via-align	idup_d1qtqa1	forward	5.63000	1	1.00000	0.86567	1.00000	67	malidup	0.92800
+via-align	idup_d1qunb1	forward	5.67000	1	0.65116	0.54369	0.88372	103	malidup	0.59259
+via-align	idup_d1r56e2	forward	12.39000	1	1.00000	0.81679	1.00000	131	malidup	0.89916
+via-align	idup_d1rhza_	forward	6.33000	1	0.50000	0.43871	0.89706	155	malidup	0.46735
+via-align	idup_d1rl6a1	forward	7.63000	1	0.95385	0.93939	1.00000	66	malidup	0.94656
+via-align	idup_d1rwtj_	forward	3.96000	1	0.92593	0.58824	1.00000	85	malidup	0.71942
+via-align	idup_d1s3na_	forward	1.11000	1	0.87179	0.70833	0.92308	48	malidup	0.78161
+via-align	idup_d1skz_1	forward	4.58000	1	1.00000	0.97959	1.00000	49	malidup	0.98969
+via-align	idup_d1squa_	forward	4.72000	1	0.62963	0.55738	1.00000	61	malidup	0.59130
+via-align	idup_d1sr9b3	forward	7.66000	1	0.90566	0.88889	1.00000	54	malidup	0.89720
+via-align	idup_d1sumb_	forward	11.92000	1	0.94792	0.91919	0.95833	99	malidup	0.93333
+via-align	idup_d1t0ty_	forward	10.23000	1	0.95833	0.88462	0.96875	104	malidup	0.92000
+via-align	idup_d1t3ta3	forward	4.85000	1	0.98148	0.79104	0.98148	67	malidup	0.87603
+via-align	idup_d1tbrr1	forward	7.24000	1	0.95652	0.93617	1.00000	47	malidup	0.94624
+via-align	idup_d1tdj_2	forward	6.11000	1	0.93750	0.89552	0.98438	67	malidup	0.91603
+via-align	idup_d1tocr1	forward	2.79000	1	0.84444	0.73077	0.95556	52	malidup	0.78351
+via-align	idup_d1ttua3	forward	3.38000	1	1.00000	0.82609	1.00000	46	malidup	0.90476
+via-align	idup_d1utaa_	forward	2.37000	1	1.00000	1.00000	1.00000	36	malidup	1.00000
+via-align	idup_d1v9ma_	forward	8.20000	1	0.89024	0.82022	0.96341	89	malidup	0.85380
+via-align	idup_d1vjla_	forward	3.37000	1	1.00000	0.77778	1.00000	54	malidup	0.87500
+via-align	idup_d1vk6a1	forward	3.52000	1	0.64179	0.50000	0.95522	86	malidup	0.56209
+via-align	idup_d1vkwa_	forward	5.33000	1	0.52174	0.48000	0.97101	75	malidup	0.50000
+via-align	idup_d1vl4b_	forward	5.85000	1	0.93902	0.90588	1.00000	85	malidup	0.92216
+via-align	idup_d1vlba4	forward	9.28000	1	0.71250	0.54808	0.97500	208	malidup	0.61957
+via-align	idup_d1vlya2	forward	5.78000	1	0.81481	0.67692	1.00000	65	malidup	0.73950
+via-align	idup_d1vmoa__3	forward	5.71000	1	0.88235	0.90000	0.96078	50	malidup	0.89109
+via-align	idup_d1wba___1	forward	3.74000	1	0.89796	0.88000	0.91837	50	malidup	0.88889
+via-align	idup_d1wba___2	forward	2.47000	1	0.88889	0.90909	0.91111	44	malidup	0.89888
+via-align	idup_d1wba___3	forward	2.73000	1	1.00000	0.95349	1.00000	43	malidup	0.97619
+via-align	idup_d1ycqa_	forward	1.68000	1	0.70588	0.60000	1.00000	40	malidup	0.64865
+via-align	idup_d1yua_1	forward	0.19000	1	0.00000	0.00000	0.00000	46	malidup	0.00000
+via-align	idup_d2bmia_	forward	2.27000	1	0.00000	0.00000	0.89286	71	malidup	0.00000
+via-align	idup_d2bn2a_	forward	2.87000	1	0.92000	0.69697	0.96000	33	malidup	0.79310
+via-align	idup_d2bs2c1	forward	3.83000	1	0.96226	0.69863	1.00000	73	malidup	0.80952
+via-align	idup_d2dri__	forward	10.49000	1	0.93860	0.89916	0.97368	119	malidup	0.91845
+via-align	idup_d2g3pa1	forward	2.68000	1	0.93023	0.72727	0.93023	55	malidup	0.81633
+via-align	idup_d2gep_3	forward	9.25000	1	0.99038	0.79231	1.00000	130	malidup	0.88034
+via-align	idup_d2pspa1	forward	8.55000	1	1.00000	1.00000	1.00000	49	malidup	1.00000
+via-align	idup_d2up1a1	forward	14.50000	1	1.00000	0.98851	1.00000	87	malidup	0.99422
+via-align	idup_d3ezma_	forward	7.55000	1	0.98000	0.98000	1.00000	50	malidup	0.98000
+via-align	idup_d3pep__	forward	5.07000	1	0.83117	0.60377	0.94805	106	malidup	0.69945
+via-align	idup_d4csma_	forward	1.13000	1	0.62857	0.58667	0.84286	75	malidup	0.60690
+via-align	idup_d4proc1	forward	4.39000	1	0.94118	0.85714	0.96078	56	malidup	0.89720
+via-align	idup_d7acn_2	forward	9.22000	1	0.81720	0.67857	0.84946	112	malidup	0.74146
+via-align	idup_d8gep_1	forward	6.33000	1	0.76364	0.72414	0.94545	58	malidup	0.74336
+via-align	isam_d1a05a_d1rblm_	forward	3.14000	1	0.86957	0.85714	0.94203	70	malisam	0.86331
+via-align	isam_d1a2za_d1u9da_	forward	4.44000	1	0.64706	0.57895	0.97059	76	malisam	0.61111
+via-align	isam_d1a7j__d1kafa_	forward	4.29000	1	0.90741	0.85965	0.98148	57	malisam	0.88288
+via-align	isam_d1a7j__d2if1__	forward	5.43000	1	1.00000	0.93651	1.00000	63	malisam	0.96721
+via-align	isam_d1aa7a_d1qkra_	forward	2.88000	1	0.00000	0.00000	0.00000	76	malisam	0.00000
+via-align	isam_d1adja2d1drw_2	forward	3.97000	1	0.84507	0.75000	0.90141	80	malisam	0.79470
+via-align	isam_d1aora2d1dkza2	forward	0.78000	1	0.00000	0.00000	0.19672	51	malisam	0.00000
+via-align	isam_d1axn__d1sf9a_	forward	4.17000	1	1.00000	0.84000	1.00000	50	malisam	0.91304
+via-align	isam_d1b05a_d1lc0a2	forward	3.44000	1	0.97778	0.75862	0.97778	58	malisam	0.85437
+via-align	isam_d1b05a_d1nkia_	forward	5.93000	1	0.95652	0.84615	0.95652	52	malisam	0.89796
+via-align	isam_d1b0pa2d1k0da2	forward	3.09000	1	0.97917	0.82456	1.00000	57	malisam	0.89524
+via-align	isam_d1b3qa2d1bia_2	forward	1.45000	1	0.50000	0.45455	0.90000	44	malisam	0.47619
+via-align	isam_d1b62a2d1i6pa_	forward	3.20000	1	0.16071	0.14286	0.98214	63	malisam	0.15126
+via-align	isam_d1b6ra1d1k8kd1	forward	3.36000	1	0.93548	0.80556	0.98387	72	malisam	0.86567
+via-align	isam_d1b6ra1d1v97a4	forward	4.45000	1	0.70492	0.61429	0.98361	70	malisam	0.65649
+via-align	isam_d1ce8a6d1di2a_	forward	3.23000	1	0.97368	0.82222	1.00000	45	malisam	0.89157
+via-align	isam_d1chma1d1g62a_	forward	1.41000	1	0.54762	0.43396	1.00000	53	malisam	0.48421
+via-align	isam_d1cs1a_d1q8ia1	forward	5.89000	1	0.96364	0.85484	0.96364	62	malisam	0.90598
+via-align	isam_d1d7ba_d1svb_2	forward	1.07000	1	0.00000	0.00000	0.00000	37	malisam	0.00000
+via-align	isam_d1dc1a_d1nf2a_	forward	5.35000	1	0.92727	0.85000	1.00000	60	malisam	0.88696
+via-align	isam_d1dc1a_d1rblm_	forward	3.56000	1	0.78182	0.63235	0.96364	68	malisam	0.69919
+via-align	isam_d1dmza_d1hdha_	forward	3.33000	1	0.86275	0.78571	0.88235	56	malisam	0.82243
+via-align	isam_d1ds1a_d1tig__	forward	4.77000	1	0.69492	0.53247	0.98305	77	malisam	0.60294
+via-align	isam_d1dzka_d1qd1b2	forward	2.00000	1	0.61905	0.58209	0.95238	67	malisam	0.60000
+via-align	isam_d1dzta_d1kpf__	forward	2.76000	1	0.97872	0.73016	1.00000	63	malisam	0.83636
+via-align	isam_d1e3pa3d1tis__	forward	4.29000	1	0.80000	0.66667	0.96923	78	malisam	0.72727
+via-align	isam_d1ecfa2d1unnc_	forward	5.12000	1	0.89333	0.89333	1.00000	75	malisam	0.89333
+via-align	isam_d1efdn_d1d1ra_	forward	1.58000	1	0.67500	0.47368	1.00000	57	malisam	0.55670
+via-align	isam_d1efdn_d1r0va3	forward	2.39000	1	0.97368	0.72549	1.00000	51	malisam	0.83146
+via-align	isam_d1eg3a1d1paqa_	forward	3.99000	1	1.00000	0.92958	1.00000	71	malisam	0.96350
+via-align	isam_d1ert__d1jr3d2	forward	5.43000	1	0.98113	0.88136	0.98113	59	malisam	0.92857
+via-align	isam_d1fbxa_d1o08a_	forward	3.33000	1	0.92453	0.81667	0.98113	60	malisam	0.86726
+via-align	isam_d1fy2a_d1qmha1	forward	3.72000	1	0.00000	0.00000	1.00000	50	malisam	0.00000
+via-align	isam_d1g99a1d1izna_	forward	6.61000	1	0.98592	0.93333	0.98592	75	malisam	0.95890
+via-align	isam_d1gc5a_d1omha_	forward	2.28000	1	0.00000	0.00000	0.60606	78	malisam	0.00000
+via-align	isam_d1gx3a_d1epaa_	forward	3.58000	1	0.45455	0.41176	0.92208	85	malisam	0.43210
+via-align	isam_d1gx3a_d1pbya5	forward	4.81000	1	0.39024	0.36782	0.96341	87	malisam	0.37870
+via-align	isam_d1gxja_d1p5dx3	forward	3.70000	1	0.97826	0.86538	0.97826	52	malisam	0.91837
+via-align	isam_d1h0hb_d1hz6b_	forward	3.73000	1	0.68750	0.57895	1.00000	57	malisam	0.62857
+via-align	isam_d1h5wa_d2cbla2	forward	5.89000	1	0.82432	0.63542	0.97297	96	malisam	0.71765
+via-align	isam_d1h6da2d1kjka_	forward	2.67000	1	0.00000	0.00000	0.88571	43	malisam	0.00000
+via-align	isam_d1hbnb2d1aisb2	forward	2.71000	1	0.62963	0.55738	0.90741	61	malisam	0.59130
+via-align	isam_d1hi9a_d1rpua_	forward	4.54000	1	0.93548	0.84058	0.96774	69	malisam	0.88550
+via-align	isam_d1htjf_d1nhua_	forward	3.37000	1	0.24615	0.22857	0.84615	70	malisam	0.23704
+via-align	isam_d1i9ea_d1mzka_	forward	4.49000	1	1.00000	0.86765	1.00000	68	malisam	0.92913
+via-align	isam_d1i9ea_d1nppa1	forward	2.51000	1	0.00000	0.00000	0.81132	54	malisam	0.00000
+via-align	isam_d1ihoa_d1ep7a_	forward	4.07000	1	0.31250	0.27273	1.00000	55	malisam	0.29126
+via-align	isam_d1is8a_d1umwa1	forward	2.74000	1	0.62000	0.59615	0.96000	52	malisam	0.60784
+via-align	isam_d1izna_d1gkza1	forward	3.83000	1	0.00000	0.00000	0.71930	63	malisam	0.00000
+via-align	isam_d1izna_d1keka2	forward	3.74000	1	0.44444	0.43077	0.95238	65	malisam	0.43750
+via-align	isam_d1izna_d2gsca_	forward	3.75000	1	0.00000	0.00000	0.68254	67	malisam	0.00000
+via-align	isam_d1j22a_d1m2aa_	forward	4.16000	1	0.92857	0.86667	0.98214	60	malisam	0.89655
+via-align	isam_d1jdbc2d1r9ca_	forward	1.49000	1	0.56098	0.46000	0.95122	50	malisam	0.50549
+via-align	isam_d1jnwa_d1ew4a_	forward	2.95000	1	0.51724	0.41667	0.98276	72	malisam	0.46154
+via-align	isam_d1k2fa_d1svb_2	forward	3.56000	1	0.00000	0.00000	0.97222	82	malisam	0.00000
+via-align	isam_d1k9ka_d1abv__	forward	2.17000	1	0.00000	0.00000	0.85294	73	malisam	0.00000
+via-align	isam_d1knza_d1rp3a3	forward	5.89000	1	0.30986	0.28571	1.00000	77	malisam	0.29730
+via-align	isam_d1knza_d1vola1	forward	5.59000	1	1.00000	0.90541	1.00000	74	malisam	0.95035
+via-align	isam_d1l6ra_d1ir6a_	forward	4.40000	1	0.00000	0.00000	0.98077	58	malisam	0.00000
+via-align	isam_d1l6ra_d1nrva_	forward	3.52000	1	0.98039	0.86207	1.00000	58	malisam	0.91743
+via-align	isam_d1lci__d1lla_1	forward	3.73000	1	1.00000	0.86538	1.00000	52	malisam	0.92784
+via-align	isam_d1lq7a_d1gqea_	forward	6.94000	1	0.98361	0.93750	1.00000	64	malisam	0.96000
+via-align	isam_d1lwda_d1a5t_1	forward	5.30000	1	0.00000	0.00000	0.90278	78	malisam	0.00000
+via-align	isam_d1m9na2d1j27a_	forward	3.13000	1	0.41538	0.35065	0.98462	77	malisam	0.38028
+via-align	isam_d1miwa2d1gyfa_	forward	2.21000	1	0.80435	0.77083	0.97826	48	malisam	0.78723
+via-align	isam_d1mk5a_d1efub2	forward	5.48000	1	0.00000	0.00000	0.86957	76	malisam	0.00000
+via-align	isam_d1mw5a_d1bco_1	forward	2.10000	1	0.81633	0.80000	0.93878	50	malisam	0.80808
+via-align	isam_d1n00a_d1aa7a_	forward	2.85000	1	0.42593	0.37097	0.94444	62	malisam	0.39655
+via-align	isam_d1n7va_d1izna_	forward	3.29000	1	0.00000	0.00000	1.00000	64	malisam	0.00000
+via-align	isam_d1nf2a_d1ptma_	forward	4.39000	1	0.92308	0.87273	1.00000	55	malisam	0.89720
+via-align	isam_d1nkta3d1ldja1	forward	2.92000	1	0.62000	0.58491	0.94000	53	malisam	0.60194
+via-align	isam_d1o02a_d1ihna_	forward	3.29000	1	0.86441	0.86441	0.96610	59	malisam	0.86441
+via-align	isam_d1o17d2d1ir6a_	forward	5.08000	1	0.95161	0.89394	0.98387	66	malisam	0.92188
+via-align	isam_d1o17d2d1jyra_	forward	4.36000	1	0.79032	0.66216	0.98387	74	malisam	0.72059
+via-align	isam_d1ogqa_d1fjgc1	forward	1.95000	1	0.57447	0.39130	1.00000	69	malisam	0.46552
+via-align	isam_d1ogsa2d1dq3a4	forward	2.27000	1	0.00000	0.00000	0.90244	49	malisam	0.00000
+via-align	isam_d1ogsa2d1is1a_	forward	1.89000	1	0.70270	0.53061	0.97297	49	malisam	0.60465
+via-align	isam_d1oi2a_d1uw1a_	forward	2.21000	1	0.97143	0.69388	0.97143	49	malisam	0.80952
+via-align	isam_d1okra_d1v9da_	forward	1.57000	1	0.68519	0.66071	0.74074	56	malisam	0.67273
+via-align	isam_d1omoa_d1i7b.1	forward	5.33000	1	0.94030	0.81818	0.97015	77	malisam	0.87500
+via-align	isam_d1ovma1d1914_2	forward	3.68000	1	0.94231	0.84483	0.98077	58	malisam	0.89091
+via-align	isam_d1p5gx1d1xppa_	forward	4.33000	1	0.92063	0.79452	0.96825	73	malisam	0.85294
+via-align	isam_d1pdz_1d1b66a_	forward	3.51000	1	0.64179	0.50588	0.89552	85	malisam	0.56579
+via-align	isam_d1pdz_1d1irum_	forward	4.70000	1	0.00000	0.00000	0.88710	68	malisam	0.00000
+via-align	isam_d1piea1d1nxha_	forward	2.42000	1	0.26316	0.23438	0.77193	64	malisam	0.24793
+via-align	isam_d1piea1d1q0qa1	forward	5.73000	1	0.88679	0.72308	0.94340	65	malisam	0.79661
+via-align	isam_d1pqsa_d1i7la2	forward	3.60000	1	0.84314	0.75439	0.96078	57	malisam	0.79630
+via-align	isam_d1pqsa_d1poh__	forward	3.23000	1	0.92727	0.83607	0.92727	61	malisam	0.87931
+via-align	isam_d1ps6a_d1f9za_	forward	2.70000	1	0.80000	0.67925	0.97778	53	malisam	0.73469
+via-align	isam_d1qd1b1d1itwa_	forward	2.42000	1	0.85106	0.51948	1.00000	77	malisam	0.64516
+via-align	isam_d1qd1b1d1n62c2	forward	2.62000	1	0.95238	0.74074	0.95238	54	malisam	0.83333
+via-align	isam_d1qh4a2d1ekga_	forward	2.96000	1	0.00000	0.00000	0.91667	72	malisam	0.00000
+via-align	isam_d1qnia1d1k4za_	forward	1.29000	1	0.62500	0.51020	0.97500	49	malisam	0.56180
+via-align	isam_d1qo0d_d1hjp_1	forward	2.40000	1	0.50000	0.45000	0.94444	40	malisam	0.47368
+via-align	isam_d1qysa_d1i7b.1	forward	7.51000	1	0.97368	0.88095	0.97368	84	malisam	0.92500
+via-align	isam_d1r2ja2d1ecmb_	forward	2.76000	1	0.00000	0.00000	0.91045	72	malisam	0.00000
+via-align	isam_d1rwha2d1n67a2	forward	2.65000	1	0.00000	0.00000	0.88732	75	malisam	0.00000
+via-align	isam_d1slca_d1sq9a_	forward	2.27000	1	0.29577	0.29167	0.91549	72	malisam	0.29371
+via-align	isam_d1smta_d1b7ta4	forward	2.43000	1	0.92308	0.60000	0.94231	80	malisam	0.72727
+via-align	isam_d1st6a2d1jqna_	forward	8.03000	1	0.00000	0.00000	0.95789	106	malisam	0.00000
+via-align	isam_d1st6a8d1gvna_	forward	4.73000	1	0.91667	0.73333	0.98333	75	malisam	0.81481
+via-align	isam_d1st6a8d1r5id_	forward	4.99000	1	0.95588	0.69892	1.00000	93	malisam	0.80745
+via-align	isam_d1tv8a_d1t3ea3	forward	5.43000	1	0.93056	0.80723	0.97222	83	malisam	0.86452
+via-align	isam_d1ukfa_d1gsa_2	forward	2.95000	1	0.16667	0.14925	0.80000	67	malisam	0.15748
+via-align	isam_d1uoua1d1fs1b1	forward	3.44000	1	0.48276	0.43750	0.91379	64	malisam	0.45902
+via-align	isam_d1ur3m_d1k87a1	forward	2.77000	1	0.47368	0.40299	0.92982	67	malisam	0.43548
+via-align	isam_d1uw1a_d1q9ua_	forward	3.15000	1	0.76923	0.48387	1.00000	62	malisam	0.59406
+via-align	isam_d1uyra1d1vkka_	forward	7.43000	1	0.95294	0.82653	0.96471	98	malisam	0.88525
+via-align	isam_d1uyrb1d1a79a1	forward	4.27000	1	0.89855	0.75610	0.97101	82	malisam	0.82119
+via-align	isam_d1vaoa2d1no5a_	forward	3.19000	1	0.64912	0.60656	0.94737	61	malisam	0.62712
+via-align	isam_d1vk3a3d1lbu_2	forward	1.91000	1	0.73810	0.63265	0.97619	49	malisam	0.68132
+via-align	isam_d1vk3a3d1w2ia_	forward	2.77000	1	0.80769	0.77778	0.86538	54	malisam	0.79245
+via-align	isam_d2csta_d1j4wa1	forward	5.40000	1	0.88525	0.79412	1.00000	68	malisam	0.83721
+via-align	isam_d2gaw.1d1nppa1	forward	2.43000	1	0.61538	0.56140	0.98077	57	malisam	0.58716
+via-align	isam_d2onea1d1hz6b_	forward	2.95000	1	0.87500	0.76364	0.97917	55	malisam	0.81553
+via-align	isam_d3pmga1d1e8ca1	forward	4.17000	1	0.97674	0.84000	0.97674	50	malisam	0.90323
+via-align	isam_d6mhta_d1vm0b_	forward	4.61000	1	0.77143	0.64286	0.97143	84	malisam	0.70130
+Foldseek 3Di+AA	idup_d19hca_	forward	46.00000	1	0.60256	0.51087	0.70513	92	malidup	0.55294
+Foldseek 3Di+AA	idup_d1a4pa_	forward	16.00000	1	0.80645	0.75758	0.87097	33	malidup	0.78125
+Foldseek 3Di+AA	idup_d1a4sa_	forward	-3.00000	1	0.05435	0.10000	0.48913	50	malidup	0.07042
+Foldseek 3Di+AA	idup_d1a6da1	forward	19.00000	1	0.00000	0.00000	0.10769	70	malidup	0.00000
+Foldseek 3Di+AA	idup_d1a8l_1	swapped	169.00000	1	0.78000	0.78788	0.87000	99	malidup	0.78392
+Foldseek 3Di+AA	idup_d1af2a1	forward	131.00000	1	0.79121	0.76596	0.94505	94	malidup	0.77838
+Foldseek 3Di+AA	idup_d1afwb1	swapped	39.00000	1	0.38235	0.42857	0.69608	91	malidup	0.40415
+Foldseek 3Di+AA	idup_d1ahja_	forward	13.00000	1	0.48889	0.48889	0.91111	45	malidup	0.48889
+Foldseek 3Di+AA	idup_d1ahua1	swapped	27.00000	1	0.68493	0.52083	0.93151	96	malidup	0.59172
+Foldseek 3Di+AA	idup_d1ai3__	forward	18.00000	1	0.40404	0.32520	0.77778	123	malidup	0.36036
+Foldseek 3Di+AA	idup_d1aj8a_	swapped	20.00000	1	0.53933	0.75000	0.67416	64	malidup	0.62745
+Foldseek 3Di+AA	idup_d1ako__	forward	41.00000	1	0.59155	0.42857	0.87324	98	malidup	0.49704
+Foldseek 3Di+AA	idup_d1ala___1	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+Foldseek 3Di+AA	idup_d1ala___3	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+Foldseek 3Di+AA	idup_d1ala___4	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+Foldseek 3Di+AA	idup_d1anv_2	swapped	14.00000	1	0.62712	0.78723	0.66102	47	malidup	0.69811
+Foldseek 3Di+AA	idup_d1aoa_1	swapped	88.00000	1	0.81609	0.73196	0.85057	97	malidup	0.77174
+Foldseek 3Di+AA	idup_d1aora2	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+Foldseek 3Di+AA	idup_d1at0__	forward	74.00000	1	0.79032	0.83051	0.91935	59	malidup	0.80992
+Foldseek 3Di+AA	idup_d1avk_2	forward	74.00000	1	0.52381	0.41772	0.92063	79	malidup	0.46479
+Foldseek 3Di+AA	idup_d1b24a1	swapped	97.00000	1	0.64179	0.61429	0.88060	70	malidup	0.62774
+Foldseek 3Di+AA	idup_d1b3qa2	swapped	34.00000	1	0.62745	0.59259	0.92157	54	malidup	0.60952
+Foldseek 3Di+AA	idup_d1b65a_	forward	23.00000	1	0.36620	0.22807	0.88732	114	malidup	0.28108
+Foldseek 3Di+AA	idup_d1b70b2	forward	31.00000	1	0.81250	0.83871	0.90625	62	malidup	0.82540
+Foldseek 3Di+AA	idup_d1b77a1	forward	38.00000	1	0.55696	0.50575	0.92405	87	malidup	0.53012
+Foldseek 3Di+AA	idup_d1ba3__	swapped	83.00000	1	0.59649	0.59649	0.86842	114	malidup	0.59649
+Foldseek 3Di+AA	idup_d1bj5_1_1	forward	250.00000	1	0.86826	0.85799	0.87425	169	malidup	0.86310
+Foldseek 3Di+AA	idup_d1bj5_1_2	forward	230.00000	1	0.86127	0.80541	0.98266	185	malidup	0.83240
+Foldseek 3Di+AA	idup_d1bj5_1_3	forward	122.00000	1	0.81988	0.72131	0.97516	183	malidup	0.76744
+Foldseek 3Di+AA	idup_d1bmlc1	swapped	51.00000	1	0.42697	0.41758	0.71910	91	malidup	0.42222
+Foldseek 3Di+AA	idup_d1boy_1	swapped	83.00000	1	0.64286	0.55556	0.91429	81	malidup	0.59603
+Foldseek 3Di+AA	idup_d1bp1_1	forward	115.00000	1	0.48855	0.35556	0.73282	180	malidup	0.41158
+Foldseek 3Di+AA	idup_d1bwza1	forward	165.00000	1	0.75000	0.75000	0.89167	120	malidup	0.75000
+Foldseek 3Di+AA	idup_d1bxra3	swapped	442.00000	1	0.95614	0.93162	0.95614	117	malidup	0.94372
+Foldseek 3Di+AA	idup_d1bxra5	swapped	922.00000	1	0.97297	0.97297	0.97297	259	malidup	0.97297
+Foldseek 3Di+AA	idup_d1c3ga1	swapped	129.00000	1	0.63514	0.64384	0.87838	73	malidup	0.63946
+Foldseek 3Di+AA	idup_d1c3ma__3	swapped	56.00000	1	0.78571	0.89189	0.88095	37	malidup	0.83544
+Foldseek 3Di+AA	idup_d1c8ua1	forward	110.00000	1	0.56989	0.54639	0.86022	97	malidup	0.55789
+Foldseek 3Di+AA	idup_d1c8vb_	forward	35.00000	1	0.37634	0.33019	0.96774	106	malidup	0.35176
+Foldseek 3Di+AA	idup_d1c9ya1	forward	27.00000	1	0.52941	0.46753	0.67647	77	malidup	0.49655
+Foldseek 3Di+AA	idup_d1cdwa1	forward	278.00000	1	0.93182	0.96471	0.96591	85	malidup	0.94798
+Foldseek 3Di+AA	idup_d1ce8a1	forward	53.00000	1	0.91111	0.91111	0.93333	45	malidup	0.91111
+Foldseek 3Di+AA	idup_d1ciy_2_1	swapped	27.00000	1	0.65714	0.47917	0.68571	48	malidup	0.55422
+Foldseek 3Di+AA	idup_d1ciy_2_2	swapped	22.00000	1	0.61702	0.70732	0.72340	41	malidup	0.65909
+Foldseek 3Di+AA	idup_d1ciy_2_3	forward	13.00000	1	0.15152	0.14706	0.60606	34	malidup	0.14925
+Foldseek 3Di+AA	idup_d1cjda1	swapped	108.00000	1	0.59829	0.55118	0.83761	127	malidup	0.57377
+Foldseek 3Di+AA	idup_d1ck7a3	swapped	237.00000	1	0.92857	0.92857	0.96429	56	malidup	0.92857
+Foldseek 3Di+AA	idup_d1ckv__	swapped	16.00000	1	0.52174	0.32432	0.73913	37	malidup	0.40000
+Foldseek 3Di+AA	idup_d1cpo_1	forward	16.00000	1	0.54902	0.44444	0.78431	63	malidup	0.49123
+Foldseek 3Di+AA	idup_d1cy8a__1	swapped	48.00000	1	0.82609	0.79167	0.97101	72	malidup	0.80851
+Foldseek 3Di+AA	idup_d1cy8a__2	forward	57.00000	1	1.00000	0.70370	1.00000	54	malidup	0.82609
+Foldseek 3Di+AA	idup_d1d2oa1	forward	386.00000	1	0.97778	0.97778	0.98889	90	malidup	0.97778
+Foldseek 3Di+AA	idup_d1d4va1	swapped	43.00000	1	0.89286	0.96154	0.92857	26	malidup	0.92593
+Foldseek 3Di+AA	idup_d1d5ya1	swapped	35.00000	1	0.56250	0.55102	0.93750	49	malidup	0.55670
+Foldseek 3Di+AA	idup_d1d8ha_	swapped	19.00000	1	0.53448	0.70455	0.65517	44	malidup	0.60784
+Foldseek 3Di+AA	idup_d1ddza1	forward	1395.00000	1	1.00000	1.00000	1.00000	227	malidup	1.00000
+Foldseek 3Di+AA	idup_d1df9c_	swapped	60.00000	1	0.92308	0.92308	0.96154	26	malidup	0.92308
+Foldseek 3Di+AA	idup_d1dfca1	forward	227.00000	1	0.87037	0.85455	0.95370	110	malidup	0.86239
+Foldseek 3Di+AA	idup_d1dgsa1	swapped	33.00000	1	0.66102	0.69643	0.86441	56	malidup	0.67826
+Foldseek 3Di+AA	idup_d1dkrb1	forward	108.00000	1	0.76316	0.74359	0.85965	117	malidup	0.75325
+Foldseek 3Di+AA	idup_d1dlpa1	forward	512.00000	1	0.96330	0.97222	0.98165	108	malidup	0.96774
+Foldseek 3Di+AA	idup_d1dmr_2	forward	43.00000	1	0.40000	0.69091	0.52632	55	malidup	0.50667
+Foldseek 3Di+AA	idup_d1doza_	forward	107.00000	1	0.73950	0.69841	0.90756	126	malidup	0.71837
+Foldseek 3Di+AA	idup_d1e0ca1	swapped	182.00000	1	0.72650	0.74561	0.92308	114	malidup	0.73593
+Foldseek 3Di+AA	idup_d1e3pa3	swapped	244.00000	1	0.83898	0.79200	0.88983	125	malidup	0.81481
+Foldseek 3Di+AA	idup_d1e3pa6	swapped	92.00000	1	0.65333	0.56322	0.90667	87	malidup	0.60494
+Foldseek 3Di+AA	idup_d1e9hb1	forward	54.00000	1	0.57143	0.54321	0.84416	81	malidup	0.55696
+Foldseek 3Di+AA	idup_d1eb7a1	swapped	40.00000	1	0.74419	0.64646	0.81395	99	malidup	0.69189
+Foldseek 3Di+AA	idup_d1efdn_	forward	2.00000	1	0.19767	0.26154	0.48837	65	malidup	0.22517
+Foldseek 3Di+AA	idup_d1efud4	forward	21.00000	1	0.38462	0.33333	0.49231	75	malidup	0.35714
+Foldseek 3Di+AA	idup_d1ei5a1	forward	92.00000	1	0.88158	0.87013	0.93421	77	malidup	0.87582
+Foldseek 3Di+AA	idup_d1emn_1	forward	36.00000	1	0.89744	0.89744	1.00000	39	malidup	0.89744
+Foldseek 3Di+AA	idup_d1erza_	forward	43.00000	1	0.53846	0.43750	0.69231	96	malidup	0.48276
+Foldseek 3Di+AA	idup_d1exja2	swapped	28.00000	1	0.60465	0.37681	0.95349	69	malidup	0.46429
+Foldseek 3Di+AA	idup_d1f0ia1	forward	163.00000	1	0.56849	0.55705	0.69863	149	malidup	0.56271
+Foldseek 3Di+AA	idup_d1f34b_	swapped	34.00000	1	0.57447	0.51923	0.95745	52	malidup	0.54545
+Foldseek 3Di+AA	idup_d1f52a2	swapped	5.00000	1	0.18462	0.34286	0.21538	35	malidup	0.24000
+Foldseek 3Di+AA	idup_d1f53a_	swapped	4.00000	1	0.60714	0.54839	0.82143	31	malidup	0.57627
+Foldseek 3Di+AA	idup_d1f9za_	forward	74.00000	1	0.88679	0.83929	0.96226	56	malidup	0.86239
+Foldseek 3Di+AA	idup_d1feca1	swapped	64.00000	1	0.48352	0.41121	0.90110	107	malidup	0.44444
+Foldseek 3Di+AA	idup_d1fga___1	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+Foldseek 3Di+AA	idup_d1fga___2	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+Foldseek 3Di+AA	idup_d1fga___3	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+Foldseek 3Di+AA	idup_d1fjra_	swapped	37.00000	1	0.72727	0.72727	0.77273	44	malidup	0.72727
+Foldseek 3Di+AA	idup_d1fo4a5_1	forward	111.00000	1	0.79747	0.88732	0.81013	71	malidup	0.84000
+Foldseek 3Di+AA	idup_d1fo4a5_2	swapped	62.00000	1	0.22368	0.18085	0.84211	94	malidup	0.20000
+Foldseek 3Di+AA	idup_d1foka1_1	swapped	23.00000	1	0.50746	0.44156	0.65672	77	malidup	0.47222
+Foldseek 3Di+AA	idup_d1foka1_2	forward	12.00000	1	0.44231	0.41818	0.44231	55	malidup	0.42991
+Foldseek 3Di+AA	idup_d1foka1_3	swapped	12.00000	1	0.51786	0.96667	0.51786	30	malidup	0.67442
+Foldseek 3Di+AA	idup_d1ftra1	forward	89.00000	1	0.52174	0.43243	0.82609	111	malidup	0.47291
+Foldseek 3Di+AA	idup_d1fwqa_	swapped	9.00000	1	0.32143	0.64286	0.32143	14	malidup	0.42857
+Foldseek 3Di+AA	idup_d1fx8a_	swapped	118.00000	1	0.69697	0.68317	0.91919	101	malidup	0.69000
+Foldseek 3Di+AA	idup_d1fyze_	forward	63.00000	1	0.82143	0.64789	0.98214	71	malidup	0.72441
+Foldseek 3Di+AA	idup_d1g1ba_	swapped	46.00000	1	0.48077	0.40984	0.86538	61	malidup	0.44248
+Foldseek 3Di+AA	idup_d1g4ma1	swapped	105.00000	1	0.28000	0.23729	0.79000	118	malidup	0.25688
+Foldseek 3Di+AA	idup_d1g61a__1	forward	86.00000	1	0.97674	1.00000	0.97674	42	malidup	0.98824
+Foldseek 3Di+AA	idup_d1g61a__2	swapped	56.00000	1	0.55000	0.57895	0.95000	38	malidup	0.56410
+Foldseek 3Di+AA	idup_d1ggua2	swapped	158.00000	1	0.84091	0.79570	0.95455	93	malidup	0.81768
+Foldseek 3Di+AA	idup_d1guwa_	forward	100.00000	1	0.94340	0.90909	0.98113	55	malidup	0.92593
+Foldseek 3Di+AA	idup_d1h16a_	forward	4.00000	1	0.10811	0.14815	0.12838	108	malidup	0.12500
+Foldseek 3Di+AA	idup_d1h5yb_	forward	229.00000	1	0.91429	0.84211	0.95238	114	malidup	0.87671
+Foldseek 3Di+AA	idup_d1h6ga1	swapped	89.00000	1	0.94231	0.84483	0.95192	116	malidup	0.89091
+Foldseek 3Di+AA	idup_d1h6kc1	swapped	29.00000	1	0.20213	0.18269	0.20213	104	malidup	0.19192
+Foldseek 3Di+AA	idup_d1h99a1	forward	104.00000	1	0.88542	0.87629	0.97917	97	malidup	0.88083
+Foldseek 3Di+AA	idup_d1h9ma1	forward	301.00000	1	1.00000	1.00000	1.00000	69	malidup	1.00000
+Foldseek 3Di+AA	idup_d1hazb_	swapped	12.00000	1	0.25862	0.24590	0.74138	61	malidup	0.25210
+Foldseek 3Di+AA	idup_d1hg7a_	forward	40.00000	1	0.83333	1.00000	0.83333	20	malidup	0.90909
+Foldseek 3Di+AA	idup_d1hh2p2	swapped	85.00000	1	0.83871	0.81250	0.95161	64	malidup	0.82540
+Foldseek 3Di+AA	idup_d1hr6a1	swapped	123.00000	1	0.75887	0.60112	0.90780	178	malidup	0.67085
+Foldseek 3Di+AA	idup_d1hs6a2	forward	22.00000	1	0.30645	0.30159	0.67742	63	malidup	0.30400
+Foldseek 3Di+AA	idup_d1hsla_	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+Foldseek 3Di+AA	idup_d1hxpa1	swapped	41.00000	1	0.62687	0.56000	0.76119	75	malidup	0.59155
+Foldseek 3Di+AA	idup_d1i1qa__1	swapped	23.00000	1	0.27692	0.26866	0.44615	67	malidup	0.27273
+Foldseek 3Di+AA	idup_d1i1qa__2	forward	20.00000	1	0.45588	0.46269	0.45588	67	malidup	0.45926
+Foldseek 3Di+AA	idup_d1i1qa__3	swapped	19.00000	1	0.56790	0.54762	0.65432	84	malidup	0.55758
+Foldseek 3Di+AA	idup_d1i1qa__4	forward	16.00000	1	0.37975	0.37975	0.51899	79	malidup	0.37975
+Foldseek 3Di+AA	idup_d1i31a_	swapped	33.00000	1	0.25000	0.24638	0.75000	69	malidup	0.24818
+Foldseek 3Di+AA	idup_d1i50h_	swapped	43.00000	1	0.76316	0.58000	0.86842	50	malidup	0.65909
+Foldseek 3Di+AA	idup_d1i7oa1	swapped	771.00000	1	0.95699	0.94180	0.97312	189	malidup	0.94933
+Foldseek 3Di+AA	idup_d1i8da1	forward	282.00000	1	0.94382	0.98824	0.95506	85	malidup	0.96552
+Foldseek 3Di+AA	idup_d1idua_	forward	26.00000	1	0.35714	0.34653	0.55102	101	malidup	0.35176
+Foldseek 3Di+AA	idup_d1iica1	forward	63.00000	1	0.53509	0.44526	0.70175	137	malidup	0.48606
+Foldseek 3Di+AA	idup_d1in0b1	forward	33.00000	1	0.57576	0.61290	0.68182	62	malidup	0.59375
+Foldseek 3Di+AA	idup_d1is2a1	forward	18.00000	1	0.27273	0.22131	0.27273	122	malidup	0.24434
+Foldseek 3Di+AA	idup_d1isva1_2	forward	111.00000	1	1.00000	0.92105	1.00000	38	malidup	0.95890
+Foldseek 3Di+AA	idup_d1itbb1	swapped	115.00000	1	0.57500	0.52874	0.92500	87	malidup	0.55090
+Foldseek 3Di+AA	idup_d1itkb1	forward	312.00000	1	0.82028	0.67939	0.93088	262	malidup	0.74322
+Foldseek 3Di+AA	idup_d1iwga1	forward	64.00000	1	0.49351	0.45238	0.90909	84	malidup	0.47205
+Foldseek 3Di+AA	idup_d1iwga5	swapped	95.00000	1	0.95833	0.81176	0.97222	85	malidup	0.87898
+Foldseek 3Di+AA	idup_d1iwga7	swapped	260.00000	1	0.90811	0.90323	0.95676	186	malidup	0.90566
+Foldseek 3Di+AA	idup_d1j6za1	swapped	11.00000	1	0.20779	1.00000	0.20779	16	malidup	0.34409
+Foldseek 3Di+AA	idup_d1j7na1	swapped	138.00000	1	0.74675	0.66092	0.93506	174	malidup	0.70122
+Foldseek 3Di+AA	idup_d1jaw_2	forward	58.00000	1	0.68293	0.60215	0.85366	93	malidup	0.64000
+Foldseek 3Di+AA	idup_d1jfla1	forward	120.00000	1	0.81176	0.70408	0.91765	98	malidup	0.75410
+Foldseek 3Di+AA	idup_d1jh7a_	swapped	4.00000	1	0.57812	0.54412	0.93750	68	malidup	0.56061
+Foldseek 3Di+AA	idup_d1jlya1_1	forward	65.00000	1	0.90000	0.78261	0.95000	46	malidup	0.83721
+Foldseek 3Di+AA	idup_d1jlya1_2	swapped	54.00000	1	0.90000	0.81818	0.95000	44	malidup	0.85714
+Foldseek 3Di+AA	idup_d1jlya1_3	forward	89.00000	1	1.00000	1.00000	1.00000	46	malidup	1.00000
+Foldseek 3Di+AA	idup_d1jnxx1	swapped	78.00000	1	0.63514	0.62667	0.90541	75	malidup	0.63087
+Foldseek 3Di+AA	idup_d1jr2a_	swapped	51.00000	1	0.68966	0.70796	0.83621	113	malidup	0.69869
+Foldseek 3Di+AA	idup_d1jsg__	forward	82.00000	1	0.93023	0.80000	0.95349	50	malidup	0.86022
+Foldseek 3Di+AA	idup_d1jtgb_	forward	147.00000	1	0.90909	0.83333	0.98485	72	malidup	0.86957
+Foldseek 3Di+AA	idup_d1k28d1	swapped	68.00000	1	0.62903	0.75000	0.67742	52	malidup	0.68421
+Foldseek 3Di+AA	idup_d1k2yx1_1	swapped	28.00000	1	0.50820	0.46970	0.83607	66	malidup	0.48819
+Foldseek 3Di+AA	idup_d1k2yx1_2	forward	43.00000	1	0.58333	0.47945	0.75000	73	malidup	0.52632
+Foldseek 3Di+AA	idup_d1k2yx1_3	swapped	44.00000	1	0.39773	0.54688	0.62500	64	malidup	0.46053
+Foldseek 3Di+AA	idup_d1k6ka_	swapped	58.00000	1	0.93548	0.96667	0.95161	60	malidup	0.95082
+Foldseek 3Di+AA	idup_d1k8kd1	forward	83.00000	1	0.64211	0.57547	0.80000	106	malidup	0.60697
+Foldseek 3Di+AA	idup_d1kapp1	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+Foldseek 3Di+AA	idup_d1kg1a_	swapped	10.00000	1	0.63636	0.93333	0.63636	15	malidup	0.75676
+Foldseek 3Di+AA	idup_d1kiza_	forward	20.00000	1	0.38095	0.40506	0.65476	79	malidup	0.39264
+Foldseek 3Di+AA	idup_d1knca_	swapped	79.00000	1	0.95775	0.95775	1.00000	71	malidup	0.95775
+Foldseek 3Di+AA	idup_d1kplb_	swapped	214.00000	1	0.80682	0.73575	0.94886	193	malidup	0.76965
+Foldseek 3Di+AA	idup_d1kt1a2	forward	230.00000	1	0.95604	0.96667	0.97802	90	malidup	0.96133
+Foldseek 3Di+AA	idup_d1ky9b1	swapped	76.00000	1	0.82353	0.91803	0.89706	61	malidup	0.86822
+Foldseek 3Di+AA	idup_d1kzqa1	swapped	273.00000	1	0.88462	0.80702	0.97115	114	malidup	0.84404
+Foldseek 3Di+AA	idup_d1lara1	swapped	1187.00000	1	0.96311	0.99156	0.96311	237	malidup	0.97713
+Foldseek 3Di+AA	idup_d1li1a1	forward	445.00000	1	0.97030	0.92453	0.98020	106	malidup	0.94686
+Foldseek 3Di+AA	idup_d1lpba1	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+Foldseek 3Di+AA	idup_d1m98a1	forward	46.00000	1	0.67241	0.65000	0.86207	60	malidup	0.66102
+Foldseek 3Di+AA	idup_d1m9na2	swapped	49.00000	1	0.67890	0.54015	0.84404	137	malidup	0.60163
+Foldseek 3Di+AA	idup_d1m9sa2	forward	107.00000	1	0.85075	0.81429	0.91045	70	malidup	0.83212
+Foldseek 3Di+AA	idup_d1moq__	forward	196.00000	1	0.81429	0.73077	0.95714	156	malidup	0.77027
+Foldseek 3Di+AA	idup_d1msva_	forward	84.00000	1	0.17647	0.14173	0.75490	127	malidup	0.15721
+Foldseek 3Di+AA	idup_d1n0fg_	swapped	65.00000	1	0.89583	0.93478	0.93750	46	malidup	0.91489
+Foldseek 3Di+AA	idup_d1n2ma_	forward	27.00000	1	0.28000	0.25000	0.94000	56	malidup	0.26415
+Foldseek 3Di+AA	idup_d1n81a_	forward	77.00000	1	0.80263	0.81333	0.94737	75	malidup	0.80795
+Foldseek 3Di+AA	idup_d1nol_2	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+Foldseek 3Di+AA	idup_d1nu9c1	forward	37.00000	1	0.77108	0.80000	0.80723	80	malidup	0.78528
+Foldseek 3Di+AA	idup_d1o70a1	swapped	208.00000	1	0.71200	0.71200	0.92800	125	malidup	0.71200
+Foldseek 3Di+AA	idup_d1o9sa2	swapped	21.00000	1	0.96667	0.69048	1.00000	42	malidup	0.80556
+Foldseek 3Di+AA	idup_d1ocka_	swapped	40.00000	1	0.59783	0.45833	0.80435	120	malidup	0.51887
+Foldseek 3Di+AA	idup_d1opma1	swapped	90.00000	1	0.74747	0.71154	0.83838	104	malidup	0.72906
+Foldseek 3Di+AA	idup_d1pg6a_	forward	50.00000	1	0.75000	0.67925	0.89583	53	malidup	0.71287
+Foldseek 3Di+AA	idup_d1pgja1	forward	29.00000	1	0.29703	0.24390	0.71287	123	malidup	0.26786
+Foldseek 3Di+AA	idup_d1pprm1	swapped	655.00000	1	0.99329	0.99329	0.99329	149	malidup	0.99329
+Foldseek 3Di+AA	idup_d1pv5a_	forward	41.00000	1	0.44068	0.41935	0.67797	62	malidup	0.42975
+Foldseek 3Di+AA	idup_d1pv6a_	swapped	91.00000	1	0.52326	0.53254	0.92442	169	malidup	0.52786
+Foldseek 3Di+AA	idup_d1qd1b1	forward	42.00000	1	0.62887	0.63542	0.75258	96	malidup	0.63212
+Foldseek 3Di+AA	idup_d1qhga1	forward	63.00000	1	0.61321	0.61905	0.79245	105	malidup	0.61611
+Foldseek 3Di+AA	idup_d1qjsa1	forward	375.00000	1	0.85276	0.82738	0.90798	168	malidup	0.83988
+Foldseek 3Di+AA	idup_d1qm4a1	forward	30.00000	1	0.00000	0.00000	0.60345	87	malidup	0.00000
+Foldseek 3Di+AA	idup_d1qmea1	swapped	91.00000	1	0.98214	0.98214	0.98214	56	malidup	0.98214
+Foldseek 3Di+AA	idup_d1qmha2_1	swapped	30.00000	1	0.41667	0.33784	0.91667	74	malidup	0.37313
+Foldseek 3Di+AA	idup_d1qmha2_2	swapped	40.00000	1	0.59649	0.64151	0.75439	53	malidup	0.61818
+Foldseek 3Di+AA	idup_d1qqga1	forward	75.00000	1	0.80247	0.75581	0.95062	86	malidup	0.77844
+Foldseek 3Di+AA	idup_d1qr0a1	swapped	63.00000	1	0.77778	0.72165	0.95556	97	malidup	0.74866
+Foldseek 3Di+AA	idup_d1qs1a1	swapped	402.00000	1	0.90419	0.82065	0.96407	184	malidup	0.86040
+Foldseek 3Di+AA	idup_d1qtqa1	swapped	32.00000	1	0.56897	0.44000	0.81034	75	malidup	0.49624
+Foldseek 3Di+AA	idup_d1qunb1	forward	44.00000	1	0.39535	0.40000	0.70930	85	malidup	0.39766
+Foldseek 3Di+AA	idup_d1r56e2	forward	172.00000	1	0.96262	0.82400	0.97196	125	malidup	0.88793
+Foldseek 3Di+AA	idup_d1rhza_	forward	60.00000	1	0.39706	0.33962	0.81618	159	malidup	0.36610
+Foldseek 3Di+AA	idup_d1rl6a1	forward	80.00000	1	0.47692	0.49206	0.89231	63	malidup	0.48438
+Foldseek 3Di+AA	idup_d1rwtj_	swapped	58.00000	1	0.75926	0.82000	0.75926	50	malidup	0.78846
+Foldseek 3Di+AA	idup_d1s3na_	swapped	12.00000	1	0.43590	0.68000	0.53846	25	malidup	0.53125
+Foldseek 3Di+AA	idup_d1skz_1	swapped	112.00000	1	0.85417	0.89130	0.93750	46	malidup	0.87234
+Foldseek 3Di+AA	idup_d1squa_	forward	84.00000	1	0.83333	0.78947	0.90741	57	malidup	0.81081
+Foldseek 3Di+AA	idup_d1sr9b3	forward	62.00000	1	0.52830	0.54902	0.96226	51	malidup	0.53846
+Foldseek 3Di+AA	idup_d1sumb_	forward	86.00000	1	0.79167	0.82609	0.83333	92	malidup	0.80851
+Foldseek 3Di+AA	idup_d1t0ty_	swapped	105.00000	1	0.77083	0.79570	0.94792	93	malidup	0.78307
+Foldseek 3Di+AA	idup_d1t3ta3	forward	51.00000	1	0.79630	0.74138	0.96296	58	malidup	0.76786
+Foldseek 3Di+AA	idup_d1tbrr1	swapped	142.00000	1	0.91304	0.93333	0.97826	45	malidup	0.92308
+Foldseek 3Di+AA	idup_d1tdj_2	swapped	76.00000	1	0.71875	0.82143	0.71875	56	malidup	0.76667
+Foldseek 3Di+AA	idup_d1tocr1	swapped	44.00000	1	0.84444	0.69091	0.95556	55	malidup	0.76000
+Foldseek 3Di+AA	idup_d1ttua3	forward	46.00000	1	0.76316	0.63043	0.84211	46	malidup	0.69048
+Foldseek 3Di+AA	idup_d1utaa_	forward	36.00000	1	0.97222	1.00000	0.97222	35	malidup	0.98592
+Foldseek 3Di+AA	idup_d1v9ma_	swapped	48.00000	1	0.74390	0.73494	0.89024	83	malidup	0.73939
+Foldseek 3Di+AA	idup_d1vjla_	forward	28.00000	1	0.78571	0.76744	0.90476	43	malidup	0.77647
+Foldseek 3Di+AA	idup_d1vk6a1	forward	17.00000	1	0.19403	0.21667	0.56716	60	malidup	0.20472
+Foldseek 3Di+AA	idup_d1vkwa_	swapped	39.00000	1	0.47826	0.38824	0.86957	85	malidup	0.42857
+Foldseek 3Di+AA	idup_d1vl4b_	forward	96.00000	1	0.57317	0.58750	0.93902	80	malidup	0.58025
+Foldseek 3Di+AA	idup_d1vlba4	forward	153.00000	1	0.37500	0.32086	0.85000	187	malidup	0.34582
+Foldseek 3Di+AA	idup_d1vlya2	forward	23.00000	1	0.37037	0.32258	0.96296	62	malidup	0.34483
+Foldseek 3Di+AA	idup_d1vmoa__3	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+Foldseek 3Di+AA	idup_d1wba___1	swapped	28.00000	1	0.75510	0.75510	0.87755	49	malidup	0.75510
+Foldseek 3Di+AA	idup_d1wba___2	swapped	24.00000	1	0.64444	0.69048	0.86667	42	malidup	0.66667
+Foldseek 3Di+AA	idup_d1wba___3	forward	8.00000	1	0.48780	0.52632	0.80488	38	malidup	0.50633
+Foldseek 3Di+AA	idup_d1ycqa_	swapped	29.00000	1	0.55882	0.51351	0.94118	37	malidup	0.53521
+Foldseek 3Di+AA	idup_d1yua_1	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+Foldseek 3Di+AA	idup_d2bmia_	swapped	7.00000	1	0.25000	0.17073	0.80357	82	malidup	0.20290
+Foldseek 3Di+AA	idup_d2bn2a_	forward	35.00000	1	0.92000	0.88462	0.92000	26	malidup	0.90196
+Foldseek 3Di+AA	idup_d2bs2c1	swapped	14.00000	1	0.43396	0.29114	0.43396	79	malidup	0.34848
+Foldseek 3Di+AA	idup_d2dri__	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+Foldseek 3Di+AA	idup_d2g3pa1	swapped	62.00000	1	0.86047	0.57812	0.97674	64	malidup	0.69159
+Foldseek 3Di+AA	idup_d2gep_3	forward	45.00000	1	0.52885	0.47826	0.75962	115	malidup	0.50228
+Foldseek 3Di+AA	idup_d2pspa1	forward	166.00000	1	0.93878	1.00000	0.93878	46	malidup	0.96842
+Foldseek 3Di+AA	idup_d2up1a1	swapped	293.00000	1	0.96512	1.00000	0.96512	83	malidup	0.98225
+Foldseek 3Di+AA	idup_d3ezma_	forward	191.00000	1	0.94000	0.94000	1.00000	50	malidup	0.94000
+Foldseek 3Di+AA	idup_d3pep__	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+Foldseek 3Di+AA	idup_d4csma_	forward	8.00000	1	0.41429	0.65909	0.50000	44	malidup	0.50877
+Foldseek 3Di+AA	idup_d4proc1	forward	16.00000	1	0.47059	0.48000	0.80392	50	malidup	0.47525
+Foldseek 3Di+AA	idup_d7acn_2	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+Foldseek 3Di+AA	idup_d8gep_1	forward	53.00000	1	0.69091	0.66667	0.94545	57	malidup	0.67857
+Foldseek 3Di+AA	isam_d1a05a_d1rblm_	forward	18.00000	1	0.15942	0.16667	0.86957	66	malisam	0.16296
+Foldseek 3Di+AA	isam_d1a2za_d1u9da_	forward	51.00000	1	0.33824	0.29487	0.88235	78	malisam	0.31507
+Foldseek 3Di+AA	isam_d1a7j__d1kafa_	swapped	15.00000	1	0.38889	0.42857	0.79630	49	malisam	0.40777
+Foldseek 3Di+AA	isam_d1a7j__d2if1__	swapped	15.00000	1	0.44068	0.52000	0.54237	50	malisam	0.47706
+Foldseek 3Di+AA	isam_d1aa7a_d1qkra_	forward	14.00000	1	0.00000	0.00000	0.00000	47	malisam	0.00000
+Foldseek 3Di+AA	isam_d1adja2d1drw_2	forward	14.00000	1	0.14085	0.11905	0.87324	84	malisam	0.12903
+Foldseek 3Di+AA	isam_d1aora2d1dkza2	forward	1.00000	1	0.11475	0.12281	0.29508	57	malisam	0.11864
+Foldseek 3Di+AA	isam_d1axn__d1sf9a_	forward	0.00000	1	0.28571	0.27907	0.61905	43	malisam	0.28235
+Foldseek 3Di+AA	isam_d1b05a_d1lc0a2	forward	20.00000	1	0.46667	0.37500	0.88889	56	malisam	0.41584
+Foldseek 3Di+AA	isam_d1b05a_d1nkia_	forward	41.00000	1	0.50000	0.48936	0.80435	47	malisam	0.49462
+Foldseek 3Di+AA	isam_d1b0pa2d1k0da2	forward	33.00000	1	0.91667	0.77193	0.91667	57	malisam	0.83810
+Foldseek 3Di+AA	isam_d1b3qa2d1bia_2	swapped	15.00000	1	0.27500	0.26829	0.82500	41	malisam	0.27160
+Foldseek 3Di+AA	isam_d1b62a2d1i6pa_	forward	17.00000	1	0.44643	0.40323	0.96429	62	malisam	0.42373
+Foldseek 3Di+AA	isam_d1b6ra1d1k8kd1	swapped	20.00000	1	0.14516	0.13235	0.79032	68	malisam	0.13846
+Foldseek 3Di+AA	isam_d1b6ra1d1v97a4	swapped	23.00000	1	0.37705	0.33824	0.83607	68	malisam	0.35659
+Foldseek 3Di+AA	isam_d1ce8a6d1di2a_	forward	15.00000	1	0.50000	0.44186	0.86842	43	malisam	0.46914
+Foldseek 3Di+AA	isam_d1chma1d1g62a_	forward	1.00000	1	0.14286	0.30000	0.14286	20	malisam	0.19355
+Foldseek 3Di+AA	isam_d1cs1a_d1q8ia1	forward	22.00000	1	0.36364	0.34483	0.92727	58	malisam	0.35398
+Foldseek 3Di+AA	isam_d1d7ba_d1svb_2	forward	7.00000	1	0.35088	0.28571	0.38596	70	malisam	0.31496
+Foldseek 3Di+AA	isam_d1dc1a_d1nf2a_	forward	37.00000	1	0.67273	0.77083	0.74545	48	malisam	0.71845
+Foldseek 3Di+AA	isam_d1dc1a_d1rblm_	swapped	23.00000	1	0.47273	0.47273	0.80000	55	malisam	0.47273
+Foldseek 3Di+AA	isam_d1dmza_d1hdha_	forward	0.00000	1	0.00000	0.00000	0.00000	38	malisam	0.00000
+Foldseek 3Di+AA	isam_d1ds1a_d1tig__	forward	36.00000	1	0.37288	0.30137	0.93220	73	malisam	0.33333
+Foldseek 3Di+AA	isam_d1dzka_d1qd1b2	swapped	9.00000	1	0.28571	0.40909	0.65079	44	malisam	0.33645
+Foldseek 3Di+AA	isam_d1dzta_d1kpf__	forward	15.00000	1	0.46809	0.43137	0.51064	51	malisam	0.44898
+Foldseek 3Di+AA	isam_d1e3pa3d1tis__	forward	6.00000	1	0.03077	0.04000	0.49231	50	malisam	0.03478
+Foldseek 3Di+AA	isam_d1ecfa2d1unnc_	forward	54.00000	1	0.46667	0.47297	0.86667	74	malisam	0.46980
+Foldseek 3Di+AA	isam_d1efdn_d1d1ra_	swapped	18.00000	1	0.70000	0.43077	0.82500	65	malisam	0.53333
+Foldseek 3Di+AA	isam_d1efdn_d1r0va3	forward	39.00000	1	0.57895	0.44898	0.81579	49	malisam	0.50575
+Foldseek 3Di+AA	isam_d1eg3a1d1paqa_	swapped	9.00000	1	0.21212	0.26415	0.45455	53	malisam	0.23529
+Foldseek 3Di+AA	isam_d1ert__d1jr3d2	forward	12.00000	1	0.20755	0.19643	0.62264	56	malisam	0.20183
+Foldseek 3Di+AA	isam_d1fbxa_d1o08a_	forward	15.00000	1	0.43396	0.35385	0.66038	65	malisam	0.38983
+Foldseek 3Di+AA	isam_d1fy2a_d1qmha1	forward	14.00000	1	0.00000	0.00000	0.88372	49	malisam	0.00000
+Foldseek 3Di+AA	isam_d1g99a1d1izna_	forward	13.00000	1	0.25352	0.26087	0.49296	69	malisam	0.25714
+Foldseek 3Di+AA	isam_d1gc5a_d1omha_	forward	6.00000	1	0.12121	0.12698	0.33333	63	malisam	0.12403
+Foldseek 3Di+AA	isam_d1gx3a_d1epaa_	forward	33.00000	1	0.24675	0.22619	0.71429	84	malisam	0.23602
+Foldseek 3Di+AA	isam_d1gx3a_d1pbya5	forward	23.00000	1	0.12195	0.13889	0.41463	72	malisam	0.12987
+Foldseek 3Di+AA	isam_d1gxja_d1p5dx3	forward	11.00000	1	0.45652	0.44681	0.58696	47	malisam	0.45161
+Foldseek 3Di+AA	isam_d1h0hb_d1hz6b_	swapped	48.00000	1	0.81250	0.69643	0.91667	56	malisam	0.75000
+Foldseek 3Di+AA	isam_d1h5wa_d2cbla2	forward	15.00000	1	0.18919	0.13084	0.50000	107	malisam	0.15470
+Foldseek 3Di+AA	isam_d1h6da2d1kjka_	swapped	4.00000	1	0.40000	0.38889	0.48571	36	malisam	0.39437
+Foldseek 3Di+AA	isam_d1hbnb2d1aisb2	forward	13.00000	1	0.00000	0.00000	0.37037	59	malisam	0.00000
+Foldseek 3Di+AA	isam_d1hi9a_d1rpua_	swapped	32.00000	1	0.53226	0.46479	0.85484	71	malisam	0.49624
+Foldseek 3Di+AA	isam_d1htjf_d1nhua_	swapped	13.00000	1	0.24615	0.24242	0.43077	66	malisam	0.24427
+Foldseek 3Di+AA	isam_d1i9ea_d1mzka_	forward	11.00000	1	0.44068	0.55319	0.50847	47	malisam	0.49057
+Foldseek 3Di+AA	isam_d1i9ea_d1nppa1	swapped	11.00000	1	0.11321	0.10909	0.16981	55	malisam	0.11111
+Foldseek 3Di+AA	isam_d1ihoa_d1ep7a_	swapped	23.00000	1	0.31250	0.28302	0.95833	53	malisam	0.29703
+Foldseek 3Di+AA	isam_d1is8a_d1umwa1	forward	23.00000	1	0.26000	0.20312	0.56000	64	malisam	0.22807
+Foldseek 3Di+AA	isam_d1izna_d1gkza1	forward	11.00000	1	0.22807	0.21667	0.43860	60	malisam	0.22222
+Foldseek 3Di+AA	isam_d1izna_d1keka2	swapped	15.00000	1	0.17460	0.26190	0.63492	42	malisam	0.20952
+Foldseek 3Di+AA	isam_d1izna_d2gsca_	forward	16.00000	1	0.14286	0.14516	0.38095	62	malisam	0.14400
+Foldseek 3Di+AA	isam_d1j22a_d1m2aa_	swapped	21.00000	1	0.50000	0.46667	0.85714	60	malisam	0.48276
+Foldseek 3Di+AA	isam_d1jdbc2d1r9ca_	forward	23.00000	1	0.24390	0.19608	0.97561	51	malisam	0.21739
+Foldseek 3Di+AA	isam_d1jnwa_d1ew4a_	swapped	15.00000	1	0.36207	0.36207	0.50000	58	malisam	0.36207
+Foldseek 3Di+AA	isam_d1k2fa_d1svb_2	forward	26.00000	1	0.29167	0.28767	0.41667	73	malisam	0.28966
+Foldseek 3Di+AA	isam_d1k9ka_d1abv__	forward	20.00000	1	0.00000	0.00000	0.55882	83	malisam	0.00000
+Foldseek 3Di+AA	isam_d1knza_d1rp3a3	swapped	25.00000	1	0.29577	0.27632	0.83099	76	malisam	0.28571
+Foldseek 3Di+AA	isam_d1knza_d1vola1	swapped	37.00000	1	0.41791	0.36364	0.71642	77	malisam	0.38889
+Foldseek 3Di+AA	isam_d1l6ra_d1ir6a_	forward	12.00000	1	0.09615	0.13889	0.55769	36	malisam	0.11364
+Foldseek 3Di+AA	isam_d1l6ra_d1nrva_	forward	2.00000	1	0.00000	0.00000	0.01961	23	malisam	0.00000
+Foldseek 3Di+AA	isam_d1lci__d1lla_1	swapped	10.00000	1	0.26667	0.27907	0.28889	43	malisam	0.27273
+Foldseek 3Di+AA	isam_d1lq7a_d1gqea_	forward	14.00000	1	0.26230	0.29091	0.26230	55	malisam	0.27586
+Foldseek 3Di+AA	isam_d1lwda_d1a5t_1	swapped	16.00000	1	0.26389	0.29231	0.65278	65	malisam	0.27737
+Foldseek 3Di+AA	isam_d1m9na2d1j27a_	swapped	31.00000	1	0.33846	0.36066	0.73846	61	malisam	0.34921
+Foldseek 3Di+AA	isam_d1miwa2d1gyfa_	swapped	9.00000	1	0.00000	0.00000	0.69565	44	malisam	0.00000
+Foldseek 3Di+AA	isam_d1mk5a_d1efub2	forward	42.00000	1	0.31884	0.29333	0.79710	75	malisam	0.30556
+Foldseek 3Di+AA	isam_d1mw5a_d1bco_1	forward	16.00000	1	0.55102	0.57447	0.73469	47	malisam	0.56250
+Foldseek 3Di+AA	isam_d1n00a_d1aa7a_	swapped	-3.00000	1	0.25926	0.35000	0.70370	40	malisam	0.29787
+Foldseek 3Di+AA	isam_d1n7va_d1izna_	forward	17.00000	1	0.29310	0.28814	0.60345	59	malisam	0.29060
+Foldseek 3Di+AA	isam_d1nf2a_d1ptma_	forward	15.00000	1	0.26923	0.28571	0.71154	49	malisam	0.27723
+Foldseek 3Di+AA	isam_d1nkta3d1ldja1	forward	6.00000	1	0.82000	0.89130	0.82000	46	malisam	0.85417
+Foldseek 3Di+AA	isam_d1o02a_d1ihna_	forward	6.00000	1	0.38983	0.71875	0.38983	32	malisam	0.50549
+Foldseek 3Di+AA	isam_d1o17d2d1ir6a_	forward	26.00000	1	0.35484	0.30556	0.93548	72	malisam	0.32836
+Foldseek 3Di+AA	isam_d1o17d2d1jyra_	forward	26.00000	1	0.27419	0.35417	0.62903	48	malisam	0.30909
+Foldseek 3Di+AA	isam_d1ogqa_d1fjgc1	swapped	1.00000	1	0.14894	0.09859	0.38298	71	malisam	0.11864
+Foldseek 3Di+AA	isam_d1ogsa2d1dq3a4	forward	3.00000	1	0.17073	0.18421	0.78049	38	malisam	0.17722
+Foldseek 3Di+AA	isam_d1ogsa2d1is1a_	forward	4.00000	1	0.35135	0.29545	0.86486	44	malisam	0.32099
+Foldseek 3Di+AA	isam_d1oi2a_d1uw1a_	forward	1.00000	1	0.14286	0.20833	0.68571	24	malisam	0.16949
+Foldseek 3Di+AA	isam_d1okra_d1v9da_	swapped	4.00000	1	0.00000	0.00000	0.00000	59	malisam	0.00000
+Foldseek 3Di+AA	isam_d1omoa_d1i7b.1	swapped	57.00000	1	0.73134	0.67123	0.94030	73	malisam	0.70000
+Foldseek 3Di+AA	isam_d1ovma1d1914_2	swapped	14.00000	1	0.28846	0.28846	0.84615	52	malisam	0.28846
+Foldseek 3Di+AA	isam_d1p5gx1d1xppa_	forward	29.00000	1	0.41270	0.37681	0.87302	69	malisam	0.39394
+Foldseek 3Di+AA	isam_d1pdz_1d1b66a_	forward	12.00000	1	0.32836	0.33846	0.52239	65	malisam	0.33333
+Foldseek 3Di+AA	isam_d1pdz_1d1irum_	forward	20.00000	1	0.12903	0.12698	0.80645	63	malisam	0.12800
+Foldseek 3Di+AA	isam_d1piea1d1nxha_	forward	3.00000	1	0.00000	0.00000	0.00000	55	malisam	0.00000
+Foldseek 3Di+AA	isam_d1piea1d1q0qa1	forward	13.00000	1	0.58491	0.51667	0.88679	60	malisam	0.54867
+Foldseek 3Di+AA	isam_d1pqsa_d1i7la2	swapped	45.00000	1	0.60784	0.86111	0.68627	36	malisam	0.71264
+Foldseek 3Di+AA	isam_d1pqsa_d1poh__	forward	18.00000	1	0.49091	0.46552	0.49091	58	malisam	0.47788
+Foldseek 3Di+AA	isam_d1ps6a_d1f9za_	forward	36.00000	1	0.46667	0.42000	0.88889	50	malisam	0.44211
+Foldseek 3Di+AA	isam_d1qd1b1d1itwa_	swapped	6.00000	1	0.51064	0.46154	0.55319	52	malisam	0.48485
+Foldseek 3Di+AA	isam_d1qd1b1d1n62c2	forward	-8.00000	1	0.00000	0.00000	0.09524	5	malisam	0.00000
+Foldseek 3Di+AA	isam_d1qh4a2d1ekga_	forward	12.00000	1	0.00000	0.00000	0.33333	55	malisam	0.00000
+Foldseek 3Di+AA	isam_d1qnia1d1k4za_	forward	24.00000	1	0.37500	0.39474	0.67500	38	malisam	0.38462
+Foldseek 3Di+AA	isam_d1qo0d_d1hjp_1	swapped	0.00000	1	0.16667	0.17143	0.77778	35	malisam	0.16901
+Foldseek 3Di+AA	isam_d1qysa_d1i7b.1	swapped	71.00000	1	0.36842	0.31461	0.98684	89	malisam	0.33939
+Foldseek 3Di+AA	isam_d1r2ja2d1ecmb_	forward	3.00000	1	0.56716	0.56716	0.59701	67	malisam	0.56716
+Foldseek 3Di+AA	isam_d1rwha2d1n67a2	forward	6.00000	1	0.00000	0.00000	0.00000	38	malisam	0.00000
+Foldseek 3Di+AA	isam_d1slca_d1sq9a_	swapped	10.00000	1	0.00000	0.00000	0.00000	34	malisam	0.00000
+Foldseek 3Di+AA	isam_d1smta_d1b7ta4	forward	3.00000	1	0.11538	0.11538	0.11538	52	malisam	0.11538
+Foldseek 3Di+AA	isam_d1st6a2d1jqna_	forward	15.00000	1	0.00000	0.00000	0.00000	60	malisam	0.00000
+Foldseek 3Di+AA	isam_d1st6a8d1gvna_	forward	11.00000	1	0.00000	0.00000	0.31667	66	malisam	0.00000
+Foldseek 3Di+AA	isam_d1st6a8d1r5id_	forward	8.00000	1	0.42647	0.47541	0.42647	61	malisam	0.44961
+Foldseek 3Di+AA	isam_d1tv8a_d1t3ea3	swapped	49.00000	1	0.72222	0.78788	0.80556	66	malisam	0.75362
+Foldseek 3Di+AA	isam_d1ukfa_d1gsa_2	swapped	22.00000	1	0.31667	0.31667	0.58333	60	malisam	0.31667
+Foldseek 3Di+AA	isam_d1uoua1d1fs1b1	forward	2.00000	1	0.00000	0.00000	0.00000	43	malisam	0.00000
+Foldseek 3Di+AA	isam_d1ur3m_d1k87a1	forward	17.00000	1	0.36842	0.36842	0.45614	57	malisam	0.36842
+Foldseek 3Di+AA	isam_d1uw1a_d1q9ua_	forward	1.00000	1	0.12821	0.27778	0.12821	18	malisam	0.17544
+Foldseek 3Di+AA	isam_d1uyra1d1vkka_	forward	71.00000	1	0.63529	0.54000	0.90588	100	malisam	0.58378
+Foldseek 3Di+AA	isam_d1uyrb1d1a79a1	forward	14.00000	1	0.53623	0.80435	0.53623	46	malisam	0.64348
+Foldseek 3Di+AA	isam_d1vaoa2d1no5a_	forward	26.00000	1	0.08772	0.08772	0.91228	57	malisam	0.08772
+Foldseek 3Di+AA	isam_d1vk3a3d1lbu_2	forward	13.00000	1	0.38095	0.48485	0.59524	33	malisam	0.42667
+Foldseek 3Di+AA	isam_d1vk3a3d1w2ia_	swapped	12.00000	1	0.63462	0.75000	0.73077	44	malisam	0.68750
+Foldseek 3Di+AA	isam_d2csta_d1j4wa1	swapped	25.00000	1	0.52459	0.50000	0.93443	64	malisam	0.51200
+Foldseek 3Di+AA	isam_d2gaw.1d1nppa1	swapped	14.00000	1	0.00000	0.00000	0.00000	60	malisam	0.00000
+Foldseek 3Di+AA	isam_d2onea1d1hz6b_	swapped	16.00000	1	0.12500	0.10714	0.66667	56	malisam	0.11538
+Foldseek 3Di+AA	isam_d3pmga1d1e8ca1	forward	49.00000	1	0.74419	0.61538	0.88372	52	malisam	0.67368
+Foldseek 3Di+AA	isam_d6mhta_d1vm0b_	swapped	45.00000	1	0.48571	0.47887	0.84286	71	malisam	0.48227
+Foldseek TM	idup_d19hca_	swapped	58.00000	1	0.97436	0.80000	0.98718	95	malidup	0.87861
+Foldseek TM	idup_d1a4pa_	forward	54.00000	1	0.96774	0.88235	0.96774	34	malidup	0.92308
+Foldseek TM	idup_d1a4sa_	forward	66.00000	1	0.73913	0.65385	0.90217	104	malidup	0.69388
+Foldseek TM	idup_d1a6da1	forward	45.00000	1	0.00000	0.00000	0.92308	79	malidup	0.00000
+Foldseek TM	idup_d1a8l_1	swapped	76.00000	1	0.77000	0.76238	0.93000	101	malidup	0.76617
+Foldseek TM	idup_d1af2a1	swapped	59.00000	1	0.95604	0.82075	0.98901	106	malidup	0.88325
+Foldseek TM	idup_d1afwb1	swapped	71.00000	1	0.71569	0.63478	0.90196	115	malidup	0.67281
+Foldseek TM	idup_d1ahja_	swapped	38.00000	1	0.91111	0.74545	0.97778	55	malidup	0.82000
+Foldseek TM	idup_d1ahua1	swapped	43.00000	1	0.47945	0.42683	0.97260	82	malidup	0.45161
+Foldseek TM	idup_d1ai3__	swapped	46.00000	1	0.75758	0.60484	0.95960	124	malidup	0.67265
+Foldseek TM	idup_d1aj8a_	forward	59.00000	1	0.96629	0.82692	1.00000	104	malidup	0.89119
+Foldseek TM	idup_d1ako__	forward	61.00000	1	0.64789	0.47423	0.98592	97	malidup	0.54762
+Foldseek TM	idup_d1ala___1	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+Foldseek TM	idup_d1ala___3	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+Foldseek TM	idup_d1ala___4	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+Foldseek TM	idup_d1anv_2	forward	43.00000	1	0.83051	0.75385	0.96610	65	malidup	0.79032
+Foldseek TM	idup_d1aoa_1	swapped	69.00000	1	0.94253	0.83673	0.95402	98	malidup	0.88649
+Foldseek TM	idup_d1aora2	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+Foldseek TM	idup_d1at0__	forward	71.00000	1	0.83871	0.82540	0.91935	63	malidup	0.83200
+Foldseek TM	idup_d1avk_2	forward	59.00000	1	0.92063	0.75325	0.96825	77	malidup	0.82857
+Foldseek TM	idup_d1b24a1	swapped	67.00000	1	0.91045	0.88406	0.92537	69	malidup	0.89706
+Foldseek TM	idup_d1b3qa2	forward	54.00000	1	0.78431	0.72727	0.98039	55	malidup	0.75472
+Foldseek TM	idup_d1b65a_	swapped	41.00000	1	0.97183	0.71134	0.98592	97	malidup	0.82143
+Foldseek TM	idup_d1b70b2	swapped	63.00000	1	0.98438	0.94030	1.00000	67	malidup	0.96183
+Foldseek TM	idup_d1b77a1	forward	58.00000	1	0.77215	0.67033	0.96203	91	malidup	0.71765
+Foldseek TM	idup_d1ba3__	swapped	64.00000	1	0.80702	0.68657	0.98246	134	malidup	0.74194
+Foldseek TM	idup_d1bj5_1_1	forward	74.00000	1	0.76647	0.69945	0.94611	183	malidup	0.73143
+Foldseek TM	idup_d1bj5_1_2	forward	76.00000	1	0.76879	0.73481	0.95954	181	malidup	0.75141
+Foldseek TM	idup_d1bj5_1_3	forward	67.00000	1	0.72671	0.64641	0.96273	181	malidup	0.68421
+Foldseek TM	idup_d1bmlc1	forward	68.00000	1	0.93258	0.82178	1.00000	101	malidup	0.87368
+Foldseek TM	idup_d1boy_1	forward	65.00000	1	0.90000	0.71591	0.97143	88	malidup	0.79747
+Foldseek TM	idup_d1bp1_1	swapped	64.00000	1	0.84733	0.59358	0.97710	187	malidup	0.69811
+Foldseek TM	idup_d1bwza1	swapped	73.00000	1	0.85000	0.84298	0.92500	121	malidup	0.84647
+Foldseek TM	idup_d1bxra3	swapped	88.00000	1	0.97368	0.96522	0.97368	115	malidup	0.96943
+Foldseek TM	idup_d1bxra5	swapped	95.00000	1	0.99228	0.99228	0.99228	259	malidup	0.99228
+Foldseek TM	idup_d1c3ga1	swapped	74.00000	1	0.98649	0.98649	0.98649	74	malidup	0.98649
+Foldseek TM	idup_d1c3ma__3	forward	62.00000	1	0.97619	1.00000	0.97619	41	malidup	0.98795
+Foldseek TM	idup_d1c8ua1	forward	76.00000	1	0.95699	0.86408	0.95699	103	malidup	0.90816
+Foldseek TM	idup_d1c8vb_	forward	67.00000	1	0.54839	0.46364	0.97849	110	malidup	0.50246
+Foldseek TM	idup_d1c9ya1	forward	41.00000	1	0.63235	0.43000	0.69118	100	malidup	0.51190
+Foldseek TM	idup_d1cdwa1	forward	86.00000	1	0.94318	0.95402	0.98864	87	malidup	0.94857
+Foldseek TM	idup_d1ce8a1	forward	57.00000	1	0.86667	0.82979	0.95556	47	malidup	0.84783
+Foldseek TM	idup_d1ciy_2_1	swapped	44.00000	1	0.71429	0.56818	0.97143	44	malidup	0.63291
+Foldseek TM	idup_d1ciy_2_2	forward	54.00000	1	0.74468	0.70000	0.93617	50	malidup	0.72165
+Foldseek TM	idup_d1ciy_2_3	swapped	38.00000	1	0.00000	0.00000	0.84848	45	malidup	0.00000
+Foldseek TM	idup_d1cjda1	swapped	70.00000	1	0.93162	0.82576	0.99145	132	malidup	0.87550
+Foldseek TM	idup_d1ck7a3	swapped	89.00000	1	1.00000	1.00000	1.00000	56	malidup	1.00000
+Foldseek TM	idup_d1ckv__	swapped	40.00000	1	1.00000	0.60526	1.00000	38	malidup	0.75410
+Foldseek TM	idup_d1cpo_1	forward	53.00000	1	0.60784	0.44286	0.96078	70	malidup	0.51240
+Foldseek TM	idup_d1cy8a__1	swapped	70.00000	1	0.98551	0.87179	0.98551	78	malidup	0.92517
+Foldseek TM	idup_d1cy8a__2	forward	54.00000	1	0.94737	0.73469	0.97368	49	malidup	0.82759
+Foldseek TM	idup_d1d2oa1	forward	92.00000	1	1.00000	1.00000	1.00000	90	malidup	1.00000
+Foldseek TM	idup_d1d4va1	forward	55.00000	1	1.00000	0.80000	1.00000	35	malidup	0.88889
+Foldseek TM	idup_d1d5ya1	forward	63.00000	1	0.91667	0.91667	0.97917	48	malidup	0.91667
+Foldseek TM	idup_d1d8ha_	swapped	48.00000	1	0.56897	0.55000	0.93103	60	malidup	0.55932
+Foldseek TM	idup_d1ddza1	forward	98.00000	1	1.00000	1.00000	1.00000	227	malidup	1.00000
+Foldseek TM	idup_d1df9c_	swapped	51.00000	1	0.88462	0.85185	1.00000	27	malidup	0.86792
+Foldseek TM	idup_d1dfca1	forward	83.00000	1	0.93519	0.91818	0.99074	110	malidup	0.92661
+Foldseek TM	idup_d1dgsa1	forward	59.00000	1	0.94915	0.88889	0.96610	63	malidup	0.91803
+Foldseek TM	idup_d1dkrb1	swapped	74.00000	1	0.83333	0.71970	0.97368	132	malidup	0.77236
+Foldseek TM	idup_d1dlpa1	swapped	91.00000	1	0.98165	0.98165	0.99083	109	malidup	0.98165
+Foldseek TM	idup_d1dmr_2	forward	50.00000	1	0.93684	0.70635	0.98947	126	malidup	0.80543
+Foldseek TM	idup_d1doza_	swapped	74.00000	1	0.94958	0.88281	0.96639	128	malidup	0.91498
+Foldseek TM	idup_d1e0ca1	forward	79.00000	1	0.96581	0.95763	0.98291	118	malidup	0.96170
+Foldseek TM	idup_d1e3pa3	swapped	78.00000	1	0.96610	0.91200	0.97458	125	malidup	0.93827
+Foldseek TM	idup_d1e3pa6	swapped	70.00000	1	0.92000	0.81176	0.97333	85	malidup	0.86250
+Foldseek TM	idup_d1e9hb1	swapped	59.00000	1	0.72727	0.59574	0.96104	94	malidup	0.65497
+Foldseek TM	idup_d1eb7a1	swapped	65.00000	1	0.96512	0.83000	0.96512	100	malidup	0.89247
+Foldseek TM	idup_d1efdn_	forward	45.00000	1	0.72093	0.68132	0.88372	91	malidup	0.70056
+Foldseek TM	idup_d1efud4	forward	60.00000	1	0.95385	0.93939	0.96923	66	malidup	0.94656
+Foldseek TM	idup_d1ei5a1	forward	74.00000	1	0.85526	0.84416	0.97368	77	malidup	0.84967
+Foldseek TM	idup_d1emn_1	forward	33.00000	1	0.53846	0.60000	0.89744	35	malidup	0.56757
+Foldseek TM	idup_d1erza_	swapped	60.00000	1	0.88462	0.69000	0.94872	100	malidup	0.77528
+Foldseek TM	idup_d1exja2	swapped	48.00000	1	1.00000	0.66154	1.00000	65	malidup	0.79630
+Foldseek TM	idup_d1f0ia1	forward	60.00000	1	0.81507	0.66111	0.93836	180	malidup	0.73006
+Foldseek TM	idup_d1f34b_	swapped	44.00000	1	0.80851	0.79167	0.89362	48	malidup	0.80000
+Foldseek TM	idup_d1f52a2	swapped	45.00000	1	0.26154	0.19540	0.90769	87	malidup	0.22368
+Foldseek TM	idup_d1f53a_	swapped	49.00000	1	1.00000	0.82353	1.00000	34	malidup	0.90323
+Foldseek TM	idup_d1f9za_	swapped	65.00000	1	0.98113	0.96296	1.00000	54	malidup	0.97196
+Foldseek TM	idup_d1feca1	swapped	47.00000	1	0.82418	0.76531	0.90110	98	malidup	0.79365
+Foldseek TM	idup_d1fga___1	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+Foldseek TM	idup_d1fga___2	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+Foldseek TM	idup_d1fga___3	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+Foldseek TM	idup_d1fjra_	forward	51.00000	1	0.45455	0.38462	1.00000	52	malidup	0.41667
+Foldseek TM	idup_d1fo4a5_1	forward	76.00000	1	0.94937	0.87209	0.98734	86	malidup	0.90909
+Foldseek TM	idup_d1fo4a5_2	forward	62.00000	1	0.69737	0.50476	0.97368	105	malidup	0.58564
+Foldseek TM	idup_d1foka1_1	swapped	45.00000	1	0.89552	0.76923	0.92537	78	malidup	0.82759
+Foldseek TM	idup_d1foka1_2	swapped	56.00000	1	0.88462	0.62162	1.00000	74	malidup	0.73016
+Foldseek TM	idup_d1foka1_3	swapped	51.00000	1	0.66071	0.52113	0.94643	71	malidup	0.58268
+Foldseek TM	idup_d1ftra1	forward	66.00000	1	0.89130	0.77358	0.94565	106	malidup	0.82828
+Foldseek TM	idup_d1fwqa_	swapped	46.00000	1	0.78571	0.70968	0.85714	31	malidup	0.74576
+Foldseek TM	idup_d1fx8a_	swapped	72.00000	1	0.89899	0.86408	0.97980	103	malidup	0.88119
+Foldseek TM	idup_d1fyze_	forward	61.00000	1	0.92857	0.83871	1.00000	62	malidup	0.88136
+Foldseek TM	idup_d1g1ba_	swapped	58.00000	1	0.67308	0.60345	0.94231	58	malidup	0.63636
+Foldseek TM	idup_d1g4ma1	forward	59.00000	1	0.89000	0.67424	1.00000	132	malidup	0.76724
+Foldseek TM	idup_d1g61a__1	swapped	65.00000	1	1.00000	1.00000	1.00000	43	malidup	1.00000
+Foldseek TM	idup_d1g61a__2	swapped	69.00000	1	0.97500	0.92857	1.00000	42	malidup	0.95122
+Foldseek TM	idup_d1ggua2	swapped	76.00000	1	0.95455	0.89362	0.97727	94	malidup	0.92308
+Foldseek TM	idup_d1guwa_	swapped	70.00000	1	0.94340	0.90909	0.94340	55	malidup	0.92593
+Foldseek TM	idup_d1h16a_	forward	47.00000	1	0.60811	0.48128	0.87838	187	malidup	0.53731
+Foldseek TM	idup_d1h5yb_	forward	77.00000	1	0.90476	0.83333	0.94286	114	malidup	0.86758
+Foldseek TM	idup_d1h6ga1	swapped	77.00000	1	0.96154	0.84746	0.99038	118	malidup	0.90090
+Foldseek TM	idup_d1h6kc1	forward	54.00000	1	0.35106	0.32353	0.93617	102	malidup	0.33673
+Foldseek TM	idup_d1h99a1	swapped	66.00000	1	0.76042	0.73737	0.97917	99	malidup	0.74872
+Foldseek TM	idup_d1h9ma1	swapped	94.00000	1	1.00000	1.00000	1.00000	69	malidup	1.00000
+Foldseek TM	idup_d1hazb_	forward	42.00000	1	0.41379	0.30380	0.94828	79	malidup	0.35036
+Foldseek TM	idup_d1hg7a_	swapped	53.00000	1	0.87500	0.91304	0.87500	23	malidup	0.89362
+Foldseek TM	idup_d1hh2p2	swapped	75.00000	1	0.91935	0.89062	0.96774	64	malidup	0.90476
+Foldseek TM	idup_d1hr6a1	forward	69.00000	1	0.97872	0.72632	0.98582	190	malidup	0.83384
+Foldseek TM	idup_d1hs6a2	swapped	48.00000	1	0.40323	0.31250	0.98387	80	malidup	0.35211
+Foldseek TM	idup_d1hsla_	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+Foldseek TM	idup_d1hxpa1	forward	55.00000	1	1.00000	0.68367	1.00000	98	malidup	0.81212
+Foldseek TM	idup_d1i1qa__1	forward	46.00000	1	0.43077	0.36842	0.89231	76	malidup	0.39716
+Foldseek TM	idup_d1i1qa__2	swapped	43.00000	1	0.72059	0.67123	0.94118	73	malidup	0.69504
+Foldseek TM	idup_d1i1qa__3	forward	53.00000	1	0.87654	0.78022	0.96296	91	malidup	0.82558
+Foldseek TM	idup_d1i1qa__4	forward	61.00000	1	0.84810	0.77011	0.98734	87	malidup	0.80723
+Foldseek TM	idup_d1i31a_	swapped	59.00000	1	0.69118	0.50538	0.97059	93	malidup	0.58385
+Foldseek TM	idup_d1i50h_	forward	57.00000	1	0.92105	0.66038	0.97368	53	malidup	0.76923
+Foldseek TM	idup_d1i7oa1	swapped	87.00000	1	0.98925	0.94845	1.00000	194	malidup	0.96842
+Foldseek TM	idup_d1i8da1	forward	88.00000	1	1.00000	0.96739	1.00000	92	malidup	0.98343
+Foldseek TM	idup_d1idua_	forward	42.00000	1	0.00000	0.00000	0.79592	138	malidup	0.00000
+Foldseek TM	idup_d1iica1	forward	60.00000	1	0.92982	0.68387	0.97368	155	malidup	0.78810
+Foldseek TM	idup_d1in0b1	forward	69.00000	1	0.71212	0.66197	1.00000	71	malidup	0.68613
+Foldseek TM	idup_d1is2a1	swapped	69.00000	1	0.91919	0.75833	0.95960	120	malidup	0.83105
+Foldseek TM	idup_d1isva1_2	swapped	80.00000	1	1.00000	0.92105	1.00000	38	malidup	0.95890
+Foldseek TM	idup_d1itbb1	forward	73.00000	1	0.86250	0.77528	0.93750	89	malidup	0.81657
+Foldseek TM	idup_d1itkb1	swapped	80.00000	1	0.97696	0.79699	0.99539	266	malidup	0.87785
+Foldseek TM	idup_d1iwga1	forward	65.00000	1	0.83117	0.72727	0.94805	88	malidup	0.77576
+Foldseek TM	idup_d1iwga5	swapped	57.00000	1	0.81944	0.86765	0.87500	68	malidup	0.84286
+Foldseek TM	idup_d1iwga7	forward	85.00000	1	0.95135	0.91192	0.99459	193	malidup	0.93122
+Foldseek TM	idup_d1j6za1	forward	52.00000	1	0.70130	0.53465	0.94805	101	malidup	0.60674
+Foldseek TM	idup_d1j7na1	swapped	63.00000	1	0.70779	0.65269	0.95455	167	malidup	0.67913
+Foldseek TM	idup_d1jaw_2	forward	70.00000	1	0.97561	0.80808	0.98780	99	malidup	0.88398
+Foldseek TM	idup_d1jfla1	swapped	72.00000	1	0.90588	0.75490	0.98824	102	malidup	0.82353
+Foldseek TM	idup_d1jh7a_	forward	57.00000	1	0.93750	0.82192	0.98438	73	malidup	0.87591
+Foldseek TM	idup_d1jlya1_1	forward	64.00000	1	1.00000	0.85106	1.00000	47	malidup	0.91954
+Foldseek TM	idup_d1jlya1_2	swapped	65.00000	1	0.95000	0.86364	0.97500	44	malidup	0.90476
+Foldseek TM	idup_d1jlya1_3	swapped	75.00000	1	0.95652	0.97778	0.97826	45	malidup	0.96703
+Foldseek TM	idup_d1jnxx1	swapped	64.00000	1	0.75676	0.66667	0.95946	84	malidup	0.70886
+Foldseek TM	idup_d1jr2a_	swapped	62.00000	1	0.72414	0.70000	0.93103	120	malidup	0.71186
+Foldseek TM	idup_d1jsg__	forward	65.00000	1	1.00000	0.95556	1.00000	45	malidup	0.97727
+Foldseek TM	idup_d1jtgb_	forward	73.00000	1	0.96970	0.92754	0.98485	69	malidup	0.94815
+Foldseek TM	idup_d1k28d1	forward	65.00000	1	0.95161	0.85507	0.96774	69	malidup	0.90076
+Foldseek TM	idup_d1k2yx1_1	swapped	54.00000	1	0.98361	0.72289	0.98361	83	malidup	0.83333
+Foldseek TM	idup_d1k2yx1_2	forward	50.00000	1	0.93333	0.81159	0.96667	69	malidup	0.86822
+Foldseek TM	idup_d1k2yx1_3	swapped	60.00000	1	0.65909	0.61053	0.93182	95	malidup	0.63388
+Foldseek TM	idup_d1k6ka_	swapped	70.00000	1	0.93548	0.93548	0.96774	62	malidup	0.93548
+Foldseek TM	idup_d1k8kd1	forward	63.00000	1	0.73684	0.69307	0.91579	101	malidup	0.71429
+Foldseek TM	idup_d1kapp1	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+Foldseek TM	idup_d1kg1a_	forward	34.00000	1	0.81818	0.78261	0.95455	23	malidup	0.80000
+Foldseek TM	idup_d1kiza_	forward	49.00000	1	0.35714	0.32967	0.90476	91	malidup	0.34286
+Foldseek TM	idup_d1knca_	forward	75.00000	1	1.00000	1.00000	1.00000	71	malidup	1.00000
+Foldseek TM	idup_d1kplb_	swapped	72.00000	1	0.94318	0.84694	0.98864	196	malidup	0.89247
+Foldseek TM	idup_d1kt1a2	forward	85.00000	1	0.90110	0.91111	0.98901	90	malidup	0.90608
+Foldseek TM	idup_d1ky9b1	swapped	69.00000	1	0.83824	0.83824	0.98529	68	malidup	0.83824
+Foldseek TM	idup_d1kzqa1	swapped	83.00000	1	0.94231	0.85965	0.98077	114	malidup	0.89908
+Foldseek TM	idup_d1lara1	swapped	95.00000	1	0.99590	0.98381	1.00000	247	malidup	0.98982
+Foldseek TM	idup_d1li1a1	forward	86.00000	1	1.00000	0.95283	1.00000	106	malidup	0.97585
+Foldseek TM	idup_d1lpba1	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+Foldseek TM	idup_d1m98a1	swapped	58.00000	1	0.98276	0.85075	1.00000	67	malidup	0.91200
+Foldseek TM	idup_d1m9na2	forward	53.00000	1	0.83486	0.72800	0.99083	125	malidup	0.77778
+Foldseek TM	idup_d1m9sa2	forward	74.00000	1	0.98507	0.91667	1.00000	72	malidup	0.94964
+Foldseek TM	idup_d1moq__	swapped	75.00000	1	0.95714	0.82209	0.96429	163	malidup	0.88449
+Foldseek TM	idup_d1msva_	forward	63.00000	1	0.19608	0.14706	0.95098	136	malidup	0.16807
+Foldseek TM	idup_d1n0fg_	swapped	67.00000	1	0.97917	0.90385	1.00000	52	malidup	0.94000
+Foldseek TM	idup_d1n2ma_	swapped	54.00000	1	0.22000	0.18966	0.94000	58	malidup	0.20370
+Foldseek TM	idup_d1n81a_	forward	74.00000	1	1.00000	0.91566	1.00000	83	malidup	0.95597
+Foldseek TM	idup_d1nol_2	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+Foldseek TM	idup_d1nu9c1	swapped	54.00000	1	0.91566	0.89412	0.92771	85	malidup	0.90476
+Foldseek TM	idup_d1o70a1	forward	78.00000	1	0.80000	0.75188	0.97600	133	malidup	0.77519
+Foldseek TM	idup_d1o9sa2	swapped	36.00000	1	0.90000	0.65854	0.96667	41	malidup	0.76056
+Foldseek TM	idup_d1ocka_	forward	51.00000	1	0.82609	0.70370	0.92391	108	malidup	0.76000
+Foldseek TM	idup_d1opma1	swapped	60.00000	1	0.95960	0.82609	0.98990	115	malidup	0.88785
+Foldseek TM	idup_d1pg6a_	swapped	68.00000	1	0.95833	0.83636	0.95833	55	malidup	0.89320
+Foldseek TM	idup_d1pgja1	forward	63.00000	1	0.65347	0.55932	0.96040	118	malidup	0.60274
+Foldseek TM	idup_d1pprm1	forward	92.00000	1	1.00000	1.00000	1.00000	149	malidup	1.00000
+Foldseek TM	idup_d1pv5a_	swapped	53.00000	1	0.94915	0.66667	0.96610	84	malidup	0.78322
+Foldseek TM	idup_d1pv6a_	swapped	71.00000	1	0.86628	0.78836	0.98256	189	malidup	0.82548
+Foldseek TM	idup_d1qd1b1	swapped	51.00000	1	0.30928	0.27027	0.90722	111	malidup	0.28846
+Foldseek TM	idup_d1qhga1	swapped	60.00000	1	0.83962	0.67424	0.97170	132	malidup	0.74790
+Foldseek TM	idup_d1qjsa1	forward	81.00000	1	0.98773	0.89444	0.99387	180	malidup	0.93878
+Foldseek TM	idup_d1qm4a1	forward	61.00000	1	1.00000	0.65169	1.00000	89	malidup	0.78912
+Foldseek TM	idup_d1qmea1	swapped	73.00000	1	0.94643	0.92982	0.98214	57	malidup	0.93805
+Foldseek TM	idup_d1qmha2_1	forward	57.00000	1	0.85000	0.68000	0.95000	75	malidup	0.75556
+Foldseek TM	idup_d1qmha2_2	forward	58.00000	1	0.94737	0.81818	0.96491	66	malidup	0.87805
+Foldseek TM	idup_d1qqga1	forward	70.00000	1	0.98765	0.94118	0.98765	85	malidup	0.96386
+Foldseek TM	idup_d1qr0a1	forward	58.00000	1	0.74444	0.83750	0.81111	80	malidup	0.78824
+Foldseek TM	idup_d1qs1a1	swapped	80.00000	1	0.97006	0.86631	1.00000	187	malidup	0.91525
+Foldseek TM	idup_d1qtqa1	swapped	50.00000	1	1.00000	0.89231	1.00000	65	malidup	0.94309
+Foldseek TM	idup_d1qunb1	swapped	62.00000	1	0.58140	0.47170	0.89535	106	malidup	0.52083
+Foldseek TM	idup_d1r56e2	forward	79.00000	1	1.00000	0.83594	1.00000	128	malidup	0.91064
+Foldseek TM	idup_d1rhza_	forward	55.00000	1	0.73529	0.64103	0.86029	156	malidup	0.68493
+Foldseek TM	idup_d1rl6a1	forward	71.00000	1	0.92308	0.90909	0.98462	66	malidup	0.91603
+Foldseek TM	idup_d1rwtj_	swapped	62.00000	1	0.92593	0.60976	1.00000	82	malidup	0.73529
+Foldseek TM	idup_d1s3na_	swapped	45.00000	1	0.56410	0.46809	0.87179	47	malidup	0.51163
+Foldseek TM	idup_d1skz_1	swapped	54.00000	1	0.75000	0.87805	0.83333	41	malidup	0.80899
+Foldseek TM	idup_d1squa_	forward	63.00000	1	0.96296	0.86667	1.00000	60	malidup	0.91228
+Foldseek TM	idup_d1sr9b3	forward	76.00000	1	0.94340	0.92593	1.00000	54	malidup	0.93458
+Foldseek TM	idup_d1sumb_	forward	73.00000	1	0.95833	0.94845	0.95833	97	malidup	0.95337
+Foldseek TM	idup_d1t0ty_	swapped	67.00000	1	0.96875	0.93000	0.97917	100	malidup	0.94898
+Foldseek TM	idup_d1t3ta3	forward	62.00000	1	0.94444	0.77273	0.96296	66	malidup	0.85000
+Foldseek TM	idup_d1tbrr1	swapped	78.00000	1	0.86957	0.88889	0.95652	45	malidup	0.87912
+Foldseek TM	idup_d1tdj_2	swapped	64.00000	1	0.85938	0.85938	0.95312	64	malidup	0.85938
+Foldseek TM	idup_d1tocr1	forward	50.00000	1	0.66667	0.63830	0.91111	47	malidup	0.65217
+Foldseek TM	idup_d1ttua3	swapped	58.00000	1	0.97368	0.86047	1.00000	43	malidup	0.91358
+Foldseek TM	idup_d1utaa_	swapped	49.00000	1	0.88889	0.91429	0.94444	35	malidup	0.90141
+Foldseek TM	idup_d1v9ma_	swapped	66.00000	1	0.65854	0.62791	0.91463	86	malidup	0.64286
+Foldseek TM	idup_d1vjla_	forward	48.00000	1	1.00000	0.93333	1.00000	45	malidup	0.96552
+Foldseek TM	idup_d1vk6a1	forward	49.00000	1	0.85075	0.67857	0.95522	84	malidup	0.75497
+Foldseek TM	idup_d1vkwa_	swapped	63.00000	1	0.84058	0.79452	0.98551	73	malidup	0.81690
+Foldseek TM	idup_d1vl4b_	forward	68.00000	1	0.86585	0.85542	0.97561	83	malidup	0.86061
+Foldseek TM	idup_d1vlba4	forward	58.00000	1	0.32500	0.24299	0.97500	214	malidup	0.27807
+Foldseek TM	idup_d1vlya2	forward	59.00000	1	0.75926	0.58571	0.98148	70	malidup	0.66129
+Foldseek TM	idup_d1vmoa__3	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+Foldseek TM	idup_d1wba___1	swapped	51.00000	1	0.81633	0.80000	0.93878	50	malidup	0.80808
+Foldseek TM	idup_d1wba___2	swapped	57.00000	1	0.91111	0.91111	0.93333	45	malidup	0.91111
+Foldseek TM	idup_d1wba___3	swapped	52.00000	1	0.92683	0.90476	0.97561	42	malidup	0.91566
+Foldseek TM	idup_d1ycqa_	swapped	48.00000	1	0.94118	0.88889	1.00000	36	malidup	0.91429
+Foldseek TM	idup_d1yua_1	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+Foldseek TM	idup_d2bmia_	forward	42.00000	1	0.69643	0.54930	0.92857	71	malidup	0.61417
+Foldseek TM	idup_d2bn2a_	swapped	58.00000	1	0.92000	0.76667	0.92000	30	malidup	0.83636
+Foldseek TM	idup_d2bs2c1	forward	43.00000	1	0.00000	0.00000	0.00000	58	malidup	0.00000
+Foldseek TM	idup_d2dri__	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+Foldseek TM	idup_d2g3pa1	forward	47.00000	1	0.93023	0.70175	0.93023	57	malidup	0.80000
+Foldseek TM	idup_d2gep_3	swapped	69.00000	1	0.95192	0.76154	0.99038	130	malidup	0.84615
+Foldseek TM	idup_d2pspa1	swapped	77.00000	1	0.95918	0.97917	0.95918	48	malidup	0.96907
+Foldseek TM	idup_d2up1a1	swapped	86.00000	1	1.00000	0.98851	1.00000	87	malidup	0.99422
+Foldseek TM	idup_d3ezma_	forward	86.00000	1	0.98000	0.98000	1.00000	50	malidup	0.98000
+Foldseek TM	idup_d3pep__	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+Foldseek TM	idup_d4csma_	forward	40.00000	1	0.65714	0.63014	0.92857	73	malidup	0.64336
+Foldseek TM	idup_d4proc1	forward	54.00000	1	0.86275	0.77193	0.96078	57	malidup	0.81481
+Foldseek TM	idup_d7acn_2	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+Foldseek TM	idup_d8gep_1	forward	69.00000	1	0.98182	0.98182	1.00000	55	malidup	0.98182
+Foldseek TM	isam_d1a05a_d1rblm_	forward	52.00000	1	0.89855	0.86111	1.00000	72	malisam	0.87943
+Foldseek TM	isam_d1a2za_d1u9da_	forward	49.00000	1	0.42647	0.36250	0.98529	80	malisam	0.39189
+Foldseek TM	isam_d1a7j__d1kafa_	forward	56.00000	1	0.90741	0.85965	0.96296	57	malisam	0.88288
+Foldseek TM	isam_d1a7j__d2if1__	forward	60.00000	1	0.96610	0.90476	1.00000	63	malisam	0.93443
+Foldseek TM	isam_d1aa7a_d1qkra_	forward	47.00000	1	0.18667	0.17722	0.81333	79	malisam	0.18182
+Foldseek TM	isam_d1adja2d1drw_2	forward	53.00000	1	0.77465	0.69620	0.88732	79	malisam	0.73333
+Foldseek TM	isam_d1aora2d1dkza2	forward	35.00000	1	0.31148	0.38000	0.49180	50	malisam	0.34234
+Foldseek TM	isam_d1axn__d1sf9a_	forward	65.00000	1	0.92857	0.81250	0.95238	48	malisam	0.86667
+Foldseek TM	isam_d1b05a_d1lc0a2	forward	56.00000	1	0.84444	0.69091	0.91111	55	malisam	0.76000
+Foldseek TM	isam_d1b05a_d1nkia_	swapped	64.00000	1	0.82609	0.74510	0.89130	51	malisam	0.78351
+Foldseek TM	isam_d1b0pa2d1k0da2	forward	45.00000	1	0.89583	0.81132	0.95833	53	malisam	0.85149
+Foldseek TM	isam_d1b3qa2d1bia_2	swapped	50.00000	1	0.50000	0.51282	0.85000	39	malisam	0.50633
+Foldseek TM	isam_d1b62a2d1i6pa_	forward	58.00000	1	0.94643	0.86885	0.96429	61	malisam	0.90598
+Foldseek TM	isam_d1b6ra1d1k8kd1	forward	50.00000	1	0.00000	0.00000	0.93548	66	malisam	0.00000
+Foldseek TM	isam_d1b6ra1d1v97a4	forward	57.00000	1	0.00000	0.00000	0.85246	71	malisam	0.00000
+Foldseek TM	isam_d1ce8a6d1di2a_	forward	52.00000	1	0.97368	0.90244	0.97368	41	malisam	0.93671
+Foldseek TM	isam_d1chma1d1g62a_	forward	46.00000	1	0.59524	0.50000	0.80952	50	malisam	0.54348
+Foldseek TM	isam_d1cs1a_d1q8ia1	forward	60.00000	1	0.96364	0.89831	0.96364	59	malisam	0.92982
+Foldseek TM	isam_d1d7ba_d1svb_2	forward	31.00000	1	0.00000	0.00000	0.00000	51	malisam	0.00000
+Foldseek TM	isam_d1dc1a_d1nf2a_	forward	63.00000	1	0.83636	0.74194	0.94545	62	malisam	0.78632
+Foldseek TM	isam_d1dc1a_d1rblm_	forward	51.00000	1	0.70909	0.62903	0.96364	62	malisam	0.66667
+Foldseek TM	isam_d1dmza_d1hdha_	swapped	42.00000	1	0.47059	0.42857	0.96078	56	malisam	0.44860
+Foldseek TM	isam_d1ds1a_d1tig__	swapped	52.00000	1	0.71186	0.57534	0.98305	73	malisam	0.63636
+Foldseek TM	isam_d1dzka_d1qd1b2	forward	46.00000	1	0.63492	0.61538	0.92063	65	malisam	0.62500
+Foldseek TM	isam_d1dzta_d1kpf__	forward	45.00000	1	0.46809	0.34921	0.95745	63	malisam	0.40000
+Foldseek TM	isam_d1e3pa3d1tis__	forward	53.00000	1	0.84615	0.70513	0.96923	78	malisam	0.76923
+Foldseek TM	isam_d1ecfa2d1unnc_	forward	62.00000	1	0.74667	0.76712	0.96000	73	malisam	0.75676
+Foldseek TM	isam_d1efdn_d1d1ra_	forward	42.00000	1	0.50000	0.37037	0.95000	54	malisam	0.42553
+Foldseek TM	isam_d1efdn_d1r0va3	forward	44.00000	1	0.81579	0.63265	0.94737	49	malisam	0.71264
+Foldseek TM	isam_d1eg3a1d1paqa_	forward	47.00000	1	0.00000	0.00000	0.78788	60	malisam	0.00000
+Foldseek TM	isam_d1ert__d1jr3d2	forward	71.00000	1	0.98113	0.89655	0.98113	58	malisam	0.93694
+Foldseek TM	isam_d1fbxa_d1o08a_	forward	47.00000	1	0.75472	0.72727	0.96226	55	malisam	0.74074
+Foldseek TM	isam_d1fy2a_d1qmha1	forward	59.00000	1	0.97674	0.85714	1.00000	49	malisam	0.91304
+Foldseek TM	isam_d1g99a1d1izna_	forward	68.00000	1	0.91549	0.84416	0.97183	77	malisam	0.87838
+Foldseek TM	isam_d1gc5a_d1omha_	forward	56.00000	1	0.00000	0.00000	0.63636	74	malisam	0.00000
+Foldseek TM	isam_d1gx3a_d1epaa_	forward	54.00000	1	0.45455	0.41176	0.90909	85	malisam	0.43210
+Foldseek TM	isam_d1gx3a_d1pbya5	forward	55.00000	1	0.39024	0.37647	0.90244	85	malisam	0.38323
+Foldseek TM	isam_d1gxja_d1p5dx3	forward	58.00000	1	0.80435	0.75510	0.93478	49	malisam	0.77895
+Foldseek TM	isam_d1h0hb_d1hz6b_	swapped	51.00000	1	0.70833	0.61818	1.00000	55	malisam	0.66019
+Foldseek TM	isam_d1h5wa_d2cbla2	forward	55.00000	1	0.79730	0.62766	0.97297	94	malisam	0.70238
+Foldseek TM	isam_d1h6da2d1kjka_	swapped	51.00000	1	0.00000	0.00000	0.85714	40	malisam	0.00000
+Foldseek TM	isam_d1hbnb2d1aisb2	forward	49.00000	1	0.85185	0.74194	0.92593	62	malisam	0.79310
+Foldseek TM	isam_d1hi9a_d1rpua_	forward	58.00000	1	0.95161	0.85507	0.98387	69	malisam	0.90076
+Foldseek TM	isam_d1htjf_d1nhua_	forward	52.00000	1	0.67692	0.61111	0.92308	72	malisam	0.64234
+Foldseek TM	isam_d1i9ea_d1mzka_	forward	58.00000	1	0.86441	0.75000	1.00000	68	malisam	0.80315
+Foldseek TM	isam_d1i9ea_d1nppa1	forward	46.00000	1	0.00000	0.00000	0.86792	55	malisam	0.00000
+Foldseek TM	isam_d1ihoa_d1ep7a_	forward	60.00000	1	0.31250	0.27273	0.97917	55	malisam	0.29126
+Foldseek TM	isam_d1is8a_d1umwa1	forward	43.00000	1	0.62000	0.58491	0.96000	53	malisam	0.60194
+Foldseek TM	isam_d1izna_d1gkza1	forward	53.00000	1	0.14035	0.12903	0.89474	62	malisam	0.13445
+Foldseek TM	isam_d1izna_d1keka2	forward	50.00000	1	0.53968	0.51515	0.98413	66	malisam	0.52713
+Foldseek TM	isam_d1izna_d2gsca_	forward	58.00000	1	0.00000	0.00000	0.93651	64	malisam	0.00000
+Foldseek TM	isam_d1j22a_d1m2aa_	forward	62.00000	1	0.92857	0.85246	0.98214	61	malisam	0.88889
+Foldseek TM	isam_d1jdbc2d1r9ca_	forward	43.00000	1	0.56098	0.51111	0.87805	45	malisam	0.53488
+Foldseek TM	isam_d1jnwa_d1ew4a_	forward	48.00000	1	0.65517	0.57576	0.94828	66	malisam	0.61290
+Foldseek TM	isam_d1k2fa_d1svb_2	forward	62.00000	1	0.86111	0.72941	0.98611	85	malisam	0.78981
+Foldseek TM	isam_d1k9ka_d1abv__	forward	47.00000	1	0.82353	0.75676	0.94118	74	malisam	0.78873
+Foldseek TM	isam_d1knza_d1rp3a3	swapped	56.00000	1	0.59155	0.57534	0.95775	73	malisam	0.58333
+Foldseek TM	isam_d1knza_d1vola1	swapped	47.00000	1	0.01493	0.01471	0.59701	68	malisam	0.01481
+Foldseek TM	isam_d1l6ra_d1ir6a_	forward	61.00000	1	0.00000	0.00000	0.96154	58	malisam	0.00000
+Foldseek TM	isam_d1l6ra_d1nrva_	forward	58.00000	1	0.66667	0.57627	0.96078	59	malisam	0.61818
+Foldseek TM	isam_d1lci__d1lla_1	forward	48.00000	1	0.84444	0.80851	0.93333	47	malisam	0.82609
+Foldseek TM	isam_d1lq7a_d1gqea_	forward	71.00000	1	0.00000	0.00000	0.95082	67	malisam	0.00000
+Foldseek TM	isam_d1lwda_d1a5t_1	forward	50.00000	1	0.38889	0.35000	0.91667	80	malisam	0.36842
+Foldseek TM	isam_d1m9na2d1j27a_	forward	57.00000	1	0.32308	0.27273	0.96923	77	malisam	0.29577
+Foldseek TM	isam_d1miwa2d1gyfa_	forward	46.00000	1	0.80435	0.77083	0.97826	48	malisam	0.78723
+Foldseek TM	isam_d1mk5a_d1efub2	swapped	54.00000	1	0.88406	0.79221	1.00000	77	malisam	0.83562
+Foldseek TM	isam_d1mw5a_d1bco_1	forward	45.00000	1	0.79592	0.81250	0.91837	48	malisam	0.80412
+Foldseek TM	isam_d1n00a_d1aa7a_	forward	51.00000	1	0.81481	0.73333	0.90741	60	malisam	0.77193
+Foldseek TM	isam_d1n7va_d1izna_	forward	49.00000	1	0.55172	0.51613	0.96552	62	malisam	0.53333
+Foldseek TM	isam_d1nf2a_d1ptma_	forward	62.00000	1	0.75000	0.73585	0.96154	53	malisam	0.74286
+Foldseek TM	isam_d1nkta3d1ldja1	forward	55.00000	1	0.86000	0.81132	0.96000	53	malisam	0.83495
+Foldseek TM	isam_d1o02a_d1ihna_	forward	49.00000	1	0.28814	0.26984	0.79661	63	malisam	0.27869
+Foldseek TM	isam_d1o17d2d1ir6a_	forward	54.00000	1	0.87097	0.83077	0.95161	65	malisam	0.85039
+Foldseek TM	isam_d1o17d2d1jyra_	forward	51.00000	1	0.77419	0.72727	0.93548	66	malisam	0.75000
+Foldseek TM	isam_d1ogqa_d1fjgc1	forward	44.00000	1	0.68085	0.49231	0.93617	65	malisam	0.57143
+Foldseek TM	isam_d1ogsa2d1dq3a4	forward	49.00000	1	0.00000	0.00000	0.87805	48	malisam	0.00000
+Foldseek TM	isam_d1ogsa2d1is1a_	forward	55.00000	1	0.97297	0.80000	0.97297	45	malisam	0.87805
+Foldseek TM	isam_d1oi2a_d1uw1a_	forward	45.00000	1	0.77143	0.56250	0.97143	48	malisam	0.65060
+Foldseek TM	isam_d1okra_d1v9da_	forward	46.00000	1	0.64815	0.57377	0.96296	61	malisam	0.60870
+Foldseek TM	isam_d1omoa_d1i7b.1	forward	57.00000	1	0.86567	0.75325	0.97015	77	malisam	0.80556
+Foldseek TM	isam_d1ovma1d1914_2	forward	55.00000	1	0.00000	0.00000	0.86538	54	malisam	0.00000
+Foldseek TM	isam_d1p5gx1d1xppa_	forward	54.00000	1	0.90476	0.79167	0.96825	72	malisam	0.84444
+Foldseek TM	isam_d1pdz_1d1b66a_	forward	49.00000	1	0.41791	0.34146	0.65672	82	malisam	0.37584
+Foldseek TM	isam_d1pdz_1d1irum_	swapped	51.00000	1	0.69355	0.59722	0.93548	72	malisam	0.64179
+Foldseek TM	isam_d1piea1d1nxha_	forward	54.00000	1	0.73684	0.67742	0.91228	62	malisam	0.70588
+Foldseek TM	isam_d1piea1d1q0qa1	forward	58.00000	1	0.90566	0.80000	0.94340	60	malisam	0.84956
+Foldseek TM	isam_d1pqsa_d1i7la2	swapped	56.00000	1	0.64706	0.56897	0.98039	58	malisam	0.60550
+Foldseek TM	isam_d1pqsa_d1poh__	forward	51.00000	1	0.76364	0.70000	0.89091	60	malisam	0.73043
+Foldseek TM	isam_d1ps6a_d1f9za_	forward	53.00000	1	0.93333	0.85714	0.93333	49	malisam	0.89362
+Foldseek TM	isam_d1qd1b1d1itwa_	forward	52.00000	1	0.78723	0.46835	1.00000	79	malisam	0.58730
+Foldseek TM	isam_d1qd1b1d1n62c2	swapped	55.00000	1	0.92857	0.72222	0.95238	54	malisam	0.81250
+Foldseek TM	isam_d1qh4a2d1ekga_	forward	47.00000	1	0.89583	0.55128	0.95833	78	malisam	0.68254
+Foldseek TM	isam_d1qnia1d1k4za_	forward	45.00000	1	0.55000	0.44898	0.92500	49	malisam	0.49438
+Foldseek TM	isam_d1qo0d_d1hjp_1	forward	40.00000	1	0.66667	0.66667	0.94444	36	malisam	0.66667
+Foldseek TM	isam_d1qysa_d1i7b.1	forward	66.00000	1	0.94737	0.86747	0.97368	83	malisam	0.90566
+Foldseek TM	isam_d1r2ja2d1ecmb_	forward	56.00000	1	0.32836	0.32353	0.91045	68	malisam	0.32593
+Foldseek TM	isam_d1rwha2d1n67a2	forward	37.00000	1	0.09859	0.08235	0.39437	85	malisam	0.08974
+Foldseek TM	isam_d1slca_d1sq9a_	forward	50.00000	1	0.70423	0.73529	0.88732	68	malisam	0.71942
+Foldseek TM	isam_d1smta_d1b7ta4	forward	47.00000	1	0.78846	0.50617	0.96154	81	malisam	0.61654
+Foldseek TM	isam_d1st6a2d1jqna_	forward	57.00000	1	0.48421	0.42991	1.00000	107	malisam	0.45545
+Foldseek TM	isam_d1st6a8d1gvna_	swapped	51.00000	1	0.00000	0.00000	0.01667	63	malisam	0.00000
+Foldseek TM	isam_d1st6a8d1r5id_	forward	47.00000	1	0.00000	0.00000	0.00000	91	malisam	0.00000
+Foldseek TM	isam_d1tv8a_d1t3ea3	forward	55.00000	1	0.93056	0.85897	0.97222	78	malisam	0.89333
+Foldseek TM	isam_d1ukfa_d1gsa_2	swapped	50.00000	1	0.40000	0.36923	0.91667	65	malisam	0.38400
+Foldseek TM	isam_d1uoua1d1fs1b1	forward	49.00000	1	0.43103	0.40323	0.91379	62	malisam	0.41667
+Foldseek TM	isam_d1ur3m_d1k87a1	forward	51.00000	1	0.80702	0.74194	0.96491	62	malisam	0.77311
+Foldseek TM	isam_d1uw1a_d1q9ua_	forward	44.00000	1	0.51282	0.36364	0.94872	55	malisam	0.42553
+Foldseek TM	isam_d1uyra1d1vkka_	forward	57.00000	1	0.94118	0.80808	0.95294	99	malisam	0.86957
+Foldseek TM	isam_d1uyrb1d1a79a1	swapped	55.00000	1	0.63768	0.57143	0.92754	77	malisam	0.60274
+Foldseek TM	isam_d1vaoa2d1no5a_	forward	53.00000	1	0.40351	0.39655	0.87719	58	malisam	0.40000
+Foldseek TM	isam_d1vk3a3d1lbu_2	swapped	45.00000	1	0.26190	0.23404	0.83333	47	malisam	0.24719
+Foldseek TM	isam_d1vk3a3d1w2ia_	forward	49.00000	1	0.75000	0.70909	0.88462	55	malisam	0.72897
+Foldseek TM	isam_d2csta_d1j4wa1	swapped	64.00000	1	0.83607	0.76119	0.96721	67	malisam	0.79688
+Foldseek TM	isam_d2gaw.1d1nppa1	swapped	43.00000	1	0.40385	0.30882	0.44231	68	malisam	0.35000
+Foldseek TM	isam_d2onea1d1hz6b_	swapped	55.00000	1	0.91667	0.81481	0.95833	54	malisam	0.86275
+Foldseek TM	isam_d3pmga1d1e8ca1	forward	63.00000	1	0.90698	0.78000	0.97674	50	malisam	0.83871
+Foldseek TM	isam_d6mhta_d1vm0b_	forward	49.00000	1	0.41429	0.37179	0.97143	78	malisam	0.39189
+US-align	idup_d19hca_	forward	0.54199	1	0.96154	0.79787	0.97436	94	malidup	0.87209
+US-align	idup_d1a4pa_	forward	0.53045	1	0.96774	0.88235	0.96774	34	malidup	0.92308
+US-align	idup_d1a4sa_	forward	0.42858	1	0.72826	0.63208	0.90217	106	malidup	0.67677
+US-align	idup_d1a6da1	forward	0.39725	1	0.90769	0.75641	0.96923	78	malidup	0.82517
+US-align	idup_d1a8l_1	forward	0.70527	1	0.98000	0.96078	0.98000	102	malidup	0.97030
+US-align	idup_d1af2a1	forward	0.57092	1	0.95604	0.82075	0.98901	106	malidup	0.88325
+US-align	idup_d1afwb1	forward	0.36520	1	0.81373	0.72174	0.91176	115	malidup	0.76498
+US-align	idup_d1ahja_	forward	0.32365	1	0.88889	0.75472	0.95556	53	malidup	0.81633
+US-align	idup_d1ahua1	forward	0.41962	1	0.47945	0.42683	0.97260	82	malidup	0.45161
+US-align	idup_d1ai3__	forward	0.43206	1	0.77778	0.60156	0.96970	128	malidup	0.67841
+US-align	idup_d1aj8a_	forward	0.39847	1	0.96629	0.81905	1.00000	105	malidup	0.88660
+US-align	idup_d1ako__	forward	0.43138	1	0.91549	0.68421	1.00000	95	malidup	0.78313
+US-align	idup_d1ala___1	forward	0.80314	1	1.00000	1.00000	1.00000	72	malidup	1.00000
+US-align	idup_d1ala___3	forward	0.65460	1	0.91429	0.91429	0.94286	70	malidup	0.91429
+US-align	idup_d1ala___4	forward	0.78329	1	1.00000	0.98630	1.00000	73	malidup	0.99310
+US-align	idup_d1anv_2	forward	0.33592	1	0.88136	0.78788	0.96610	66	malidup	0.83200
+US-align	idup_d1aoa_1	forward	0.62420	1	0.94253	0.83673	0.95402	98	malidup	0.88649
+US-align	idup_d1aora2	forward	0.57066	1	0.86420	0.79545	0.96296	88	malidup	0.82840
+US-align	idup_d1at0__	forward	0.62197	1	0.83871	0.82540	0.91935	63	malidup	0.83200
+US-align	idup_d1avk_2	forward	0.48449	1	0.90476	0.75000	0.96825	76	malidup	0.82014
+US-align	idup_d1b24a1	forward	0.51855	1	0.32836	0.30137	0.89552	73	malidup	0.31429
+US-align	idup_d1b3qa2	forward	0.48871	1	0.78431	0.72727	0.98039	55	malidup	0.75472
+US-align	idup_d1b65a_	forward	0.39861	1	0.95775	0.70103	0.98592	97	malidup	0.80952
+US-align	idup_d1b70b2	forward	0.62683	1	0.98438	0.94030	1.00000	67	malidup	0.96183
+US-align	idup_d1b77a1	forward	0.51841	1	0.77215	0.67033	0.96203	91	malidup	0.71765
+US-align	idup_d1ba3__	forward	0.58481	1	0.80702	0.68657	0.98246	134	malidup	0.74194
+US-align	idup_d1bj5_1_1	forward	0.74198	1	0.76647	0.69945	0.94611	183	malidup	0.73143
+US-align	idup_d1bj5_1_2	forward	0.75173	1	0.76879	0.73481	0.95954	181	malidup	0.75141
+US-align	idup_d1bj5_1_3	forward	0.66871	1	0.72671	0.64641	0.96273	181	malidup	0.68421
+US-align	idup_d1bmlc1	forward	0.65949	1	0.93258	0.82178	1.00000	101	malidup	0.87368
+US-align	idup_d1boy_1	forward	0.63236	1	0.90000	0.71591	0.97143	88	malidup	0.79747
+US-align	idup_d1bp1_1	forward	0.59433	1	0.84733	0.59358	0.97710	187	malidup	0.69811
+US-align	idup_d1bwza1	forward	0.67229	1	0.85000	0.84298	0.92500	121	malidup	0.84647
+US-align	idup_d1bxra3	forward	0.84430	1	0.97368	0.96522	0.97368	115	malidup	0.96943
+US-align	idup_d1bxra5	forward	0.90398	1	0.99228	0.99228	0.99228	259	malidup	0.99228
+US-align	idup_d1c3ga1	forward	0.69367	1	0.98649	0.98649	0.98649	74	malidup	0.98649
+US-align	idup_d1c3ma__3	forward	0.60936	1	0.97619	1.00000	0.97619	41	malidup	0.98795
+US-align	idup_d1c8ua1	forward	0.53228	1	0.95699	0.86408	0.95699	103	malidup	0.90816
+US-align	idup_d1c8vb_	forward	0.43521	1	0.86022	0.74766	0.98925	107	malidup	0.80000
+US-align	idup_d1c9ya1	forward	0.38848	1	0.63235	0.43000	0.69118	100	malidup	0.51190
+US-align	idup_d1cdwa1	forward	0.84092	1	0.94318	0.95402	0.98864	87	malidup	0.94857
+US-align	idup_d1ce8a1	forward	0.57731	1	0.68889	0.65957	0.93333	47	malidup	0.67391
+US-align	idup_d1ciy_2_1	forward	0.36524	1	0.34286	0.25000	0.94286	48	malidup	0.28916
+US-align	idup_d1ciy_2_2	forward	0.42933	1	0.00000	0.00000	0.85106	48	malidup	0.00000
+US-align	idup_d1ciy_2_3	forward	0.37817	1	0.00000	0.00000	0.84848	45	malidup	0.00000
+US-align	idup_d1cjda1	forward	0.46403	1	0.89744	0.79545	0.97436	132	malidup	0.84337
+US-align	idup_d1ck7a3	forward	0.82053	1	1.00000	1.00000	1.00000	56	malidup	1.00000
+US-align	idup_d1ckv__	forward	0.31972	1	1.00000	0.60526	1.00000	38	malidup	0.75410
+US-align	idup_d1cpo_1	forward	0.49900	1	0.56863	0.41429	0.96078	70	malidup	0.47934
+US-align	idup_d1cy8a__1	forward	0.67376	1	0.98551	0.87179	0.98551	78	malidup	0.92517
+US-align	idup_d1cy8a__2	forward	0.52515	1	0.94737	0.73469	0.97368	49	malidup	0.82759
+US-align	idup_d1d2oa1	forward	0.86579	1	1.00000	1.00000	1.00000	90	malidup	1.00000
+US-align	idup_d1d4va1	forward	0.54779	1	1.00000	0.80000	1.00000	35	malidup	0.88889
+US-align	idup_d1d5ya1	forward	0.55808	1	0.91667	0.91667	0.97917	48	malidup	0.91667
+US-align	idup_d1d8ha_	forward	0.35195	1	0.22414	0.22034	0.93103	59	malidup	0.22222
+US-align	idup_d1ddza1	forward	0.98462	1	1.00000	1.00000	1.00000	227	malidup	1.00000
+US-align	idup_d1df9c_	forward	0.48383	1	0.88462	0.85185	1.00000	27	malidup	0.86792
+US-align	idup_d1dfca1	forward	0.82626	1	0.93519	0.91818	0.99074	110	malidup	0.92661
+US-align	idup_d1dgsa1	forward	0.59628	1	0.94915	0.88889	0.96610	63	malidup	0.91803
+US-align	idup_d1dkrb1	forward	0.66258	1	0.83333	0.72519	0.97368	131	malidup	0.77551
+US-align	idup_d1dlpa1	forward	0.86723	1	0.98165	0.98165	0.99083	109	malidup	0.98165
+US-align	idup_d1dmr_2	forward	0.42475	1	0.93684	0.70635	0.98947	126	malidup	0.80543
+US-align	idup_d1doza_	forward	0.63242	1	0.94958	0.88281	0.96639	128	malidup	0.91498
+US-align	idup_d1e0ca1	forward	0.78831	1	0.96581	0.95763	0.98291	118	malidup	0.96170
+US-align	idup_d1e3pa3	forward	0.72750	1	0.96610	0.91200	0.97458	125	malidup	0.93827
+US-align	idup_d1e3pa6	forward	0.62038	1	0.92000	0.81176	0.97333	85	malidup	0.86250
+US-align	idup_d1e9hb1	forward	0.55103	1	0.72727	0.59574	0.96104	94	malidup	0.65497
+US-align	idup_d1eb7a1	forward	0.56215	1	0.96512	0.83000	0.96512	100	malidup	0.89247
+US-align	idup_d1efdn_	forward	0.44666	1	0.72093	0.66667	0.88372	93	malidup	0.69274
+US-align	idup_d1efud4	forward	0.39457	1	0.95385	0.93939	0.96923	66	malidup	0.94656
+US-align	idup_d1ei5a1	forward	0.62822	1	0.85526	0.84416	0.97368	77	malidup	0.84967
+US-align	idup_d1emn_1	forward	0.33005	1	0.61538	0.66667	0.92308	36	malidup	0.64000
+US-align	idup_d1erza_	forward	0.45498	1	0.97436	0.75248	0.98718	101	malidup	0.84916
+US-align	idup_d1exja2	forward	0.46746	1	1.00000	0.64179	1.00000	67	malidup	0.78182
+US-align	idup_d1f0ia1	forward	0.59465	1	0.77397	0.61413	0.94521	184	malidup	0.68485
+US-align	idup_d1f34b_	forward	0.40895	1	0.80851	0.79167	0.89362	48	malidup	0.80000
+US-align	idup_d1f52a2	forward	0.40560	1	0.84615	0.62500	0.98462	88	malidup	0.71895
+US-align	idup_d1f53a_	forward	0.44941	1	1.00000	0.82353	1.00000	34	malidup	0.90323
+US-align	idup_d1f9za_	forward	0.62330	1	0.98113	0.94545	1.00000	55	malidup	0.96296
+US-align	idup_d1feca1	forward	0.43844	1	0.81319	0.75510	0.89011	98	malidup	0.78307
+US-align	idup_d1fga___1	forward	0.70027	1	1.00000	1.00000	1.00000	38	malidup	1.00000
+US-align	idup_d1fga___2	forward	0.64755	1	0.94118	0.84211	0.94118	38	malidup	0.88889
+US-align	idup_d1fga___3	forward	0.66375	1	0.97059	0.89189	0.97059	37	malidup	0.92958
+US-align	idup_d1fjra_	forward	0.49268	1	0.81818	0.70588	0.97727	51	malidup	0.75789
+US-align	idup_d1fo4a5_1	forward	0.47072	1	0.94937	0.87209	0.98734	86	malidup	0.90909
+US-align	idup_d1fo4a5_2	forward	0.53021	1	0.51316	0.36449	0.98684	107	malidup	0.42623
+US-align	idup_d1foka1_1	forward	0.43797	1	0.89552	0.76923	0.92537	78	malidup	0.82759
+US-align	idup_d1foka1_2	forward	0.44439	1	0.88462	0.61333	1.00000	75	malidup	0.72441
+US-align	idup_d1foka1_3	forward	0.39059	1	0.76786	0.62319	0.92857	69	malidup	0.68800
+US-align	idup_d1ftra1	forward	0.55460	1	0.89130	0.77358	0.94565	106	malidup	0.82828
+US-align	idup_d1fwqa_	forward	0.29103	1	0.78571	0.70968	0.85714	31	malidup	0.74576
+US-align	idup_d1fx8a_	forward	0.68726	1	0.89899	0.86408	0.97980	103	malidup	0.88119
+US-align	idup_d1fyze_	forward	0.53995	1	0.92857	0.83871	1.00000	62	malidup	0.88136
+US-align	idup_d1g1ba_	forward	0.43401	1	0.67308	0.60345	0.94231	58	malidup	0.63636
+US-align	idup_d1g4ma1	forward	0.58406	1	0.89000	0.67424	1.00000	132	malidup	0.76724
+US-align	idup_d1g61a__1	forward	0.64256	1	1.00000	1.00000	1.00000	43	malidup	1.00000
+US-align	idup_d1g61a__2	forward	0.66545	1	0.97500	0.92857	1.00000	42	malidup	0.95122
+US-align	idup_d1ggua2	forward	0.67046	1	0.95455	0.89362	0.97727	94	malidup	0.92308
+US-align	idup_d1guwa_	forward	0.66585	1	0.94340	0.90909	0.94340	55	malidup	0.92593
+US-align	idup_d1h16a_	forward	0.41437	1	0.71622	0.55497	0.87838	191	malidup	0.62537
+US-align	idup_d1h5yb_	forward	0.77384	1	0.90476	0.83333	0.94286	114	malidup	0.86758
+US-align	idup_d1h6ga1	forward	0.74355	1	0.96154	0.84746	0.99038	118	malidup	0.90090
+US-align	idup_d1h6kc1	forward	0.53025	1	0.61702	0.59184	0.94681	98	malidup	0.60417
+US-align	idup_d1h99a1	forward	0.62282	1	0.76042	0.73737	0.97917	99	malidup	0.74872
+US-align	idup_d1h9ma1	forward	0.90663	1	1.00000	1.00000	1.00000	69	malidup	1.00000
+US-align	idup_d1hazb_	forward	0.40582	1	0.39655	0.29114	0.98276	79	malidup	0.33577
+US-align	idup_d1hg7a_	forward	0.45886	1	0.87500	0.91304	0.87500	23	malidup	0.89362
+US-align	idup_d1hh2p2	forward	0.65233	1	0.91935	0.89062	0.96774	64	malidup	0.90476
+US-align	idup_d1hr6a1	forward	0.65988	1	0.97872	0.72632	0.98582	190	malidup	0.83384
+US-align	idup_d1hs6a2	forward	0.44112	1	0.88710	0.72368	0.98387	76	malidup	0.79710
+US-align	idup_d1hsla_	forward	0.46211	1	0.63514	0.55952	0.85135	84	malidup	0.59494
+US-align	idup_d1hxpa1	forward	0.45410	1	1.00000	0.68367	1.00000	98	malidup	0.81212
+US-align	idup_d1i1qa__1	forward	0.44027	1	0.87692	0.73077	0.95385	78	malidup	0.79720
+US-align	idup_d1i1qa__2	forward	0.30669	1	0.00000	0.00000	0.63235	68	malidup	0.00000
+US-align	idup_d1i1qa__3	forward	0.40621	1	0.88889	0.78261	0.97531	92	malidup	0.83237
+US-align	idup_d1i1qa__4	forward	0.44101	1	0.84810	0.77011	0.98734	87	malidup	0.80723
+US-align	idup_d1i31a_	forward	0.46156	1	0.95588	0.69892	0.98529	93	malidup	0.80745
+US-align	idup_d1i50h_	forward	0.52634	1	0.92105	0.66038	0.97368	53	malidup	0.76923
+US-align	idup_d1i7oa1	forward	0.82056	1	0.98925	0.94845	1.00000	194	malidup	0.96842
+US-align	idup_d1i8da1	forward	0.73924	1	1.00000	0.96739	1.00000	92	malidup	0.98343
+US-align	idup_d1idua_	forward	0.31716	1	0.00000	0.00000	0.77551	138	malidup	0.00000
+US-align	idup_d1iica1	forward	0.52850	1	0.92982	0.68387	0.97368	155	malidup	0.78810
+US-align	idup_d1in0b1	forward	0.57668	1	0.71212	0.66197	1.00000	71	malidup	0.68613
+US-align	idup_d1is2a1	forward	0.55246	1	0.91919	0.75833	0.95960	120	malidup	0.83105
+US-align	idup_d1isva1_2	forward	0.78716	1	1.00000	0.92105	1.00000	38	malidup	0.95890
+US-align	idup_d1itbb1	forward	0.68416	1	0.77500	0.68889	0.95000	90	malidup	0.72941
+US-align	idup_d1itkb1	forward	0.63096	1	0.97696	0.79699	0.99539	266	malidup	0.87785
+US-align	idup_d1iwga1	forward	0.60499	1	0.83117	0.72727	0.94805	88	malidup	0.77576
+US-align	idup_d1iwga5	forward	0.55134	1	0.81944	0.86765	0.87500	68	malidup	0.84286
+US-align	idup_d1iwga7	forward	0.77111	1	0.95135	0.91192	0.99459	193	malidup	0.93122
+US-align	idup_d1j6za1	forward	0.36252	1	0.03896	0.02885	0.81818	104	malidup	0.03315
+US-align	idup_d1j7na1	forward	0.59261	1	0.70779	0.65269	0.95455	167	malidup	0.67913
+US-align	idup_d1jaw_2	forward	0.50321	1	0.97561	0.80808	0.98780	99	malidup	0.88398
+US-align	idup_d1jfla1	forward	0.71706	1	0.90588	0.75490	0.98824	102	malidup	0.82353
+US-align	idup_d1jh7a_	forward	0.52291	1	0.85938	0.76389	0.96875	72	malidup	0.80882
+US-align	idup_d1jlya1_1	forward	0.64076	1	1.00000	0.85106	1.00000	47	malidup	0.91954
+US-align	idup_d1jlya1_2	forward	0.59813	1	0.95000	0.86364	0.97500	44	malidup	0.90476
+US-align	idup_d1jlya1_3	forward	0.69213	1	0.95652	0.97778	0.97826	45	malidup	0.96703
+US-align	idup_d1jnxx1	forward	0.60031	1	0.74324	0.64706	0.94595	85	malidup	0.69182
+US-align	idup_d1jr2a_	forward	0.58737	1	0.60345	0.57377	0.93966	122	malidup	0.58824
+US-align	idup_d1jsg__	forward	0.62361	1	1.00000	0.95556	1.00000	45	malidup	0.97727
+US-align	idup_d1jtgb_	forward	0.68172	1	0.96970	0.92754	0.98485	69	malidup	0.94815
+US-align	idup_d1k28d1	forward	0.43252	1	0.93548	0.82857	0.96774	70	malidup	0.87879
+US-align	idup_d1k2yx1_1	forward	0.41543	1	0.98361	0.73171	0.98361	82	malidup	0.83916
+US-align	idup_d1k2yx1_2	forward	0.49521	1	0.93333	0.81159	0.96667	69	malidup	0.86822
+US-align	idup_d1k2yx1_3	forward	0.47353	1	0.47727	0.43750	0.93182	96	malidup	0.45652
+US-align	idup_d1k6ka_	forward	0.67651	1	0.93548	0.93548	0.96774	62	malidup	0.93548
+US-align	idup_d1k8kd1	forward	0.56754	1	0.72632	0.67647	0.91579	102	malidup	0.70051
+US-align	idup_d1kapp1	forward	0.46164	1	0.55556	0.52239	0.93651	67	malidup	0.53846
+US-align	idup_d1kg1a_	forward	0.28863	1	0.00000	0.00000	0.81818	21	malidup	0.00000
+US-align	idup_d1kiza_	forward	0.43459	1	0.38095	0.35556	0.90476	90	malidup	0.36782
+US-align	idup_d1knca_	forward	0.74576	1	1.00000	1.00000	1.00000	71	malidup	1.00000
+US-align	idup_d1kplb_	forward	0.70457	1	0.93750	0.84184	0.98295	196	malidup	0.88710
+US-align	idup_d1kt1a2	forward	0.69319	1	0.90110	0.91111	0.98901	90	malidup	0.90608
+US-align	idup_d1ky9b1	forward	0.62799	1	0.83824	0.83824	0.98529	68	malidup	0.83824
+US-align	idup_d1kzqa1	forward	0.77927	1	0.94231	0.85965	0.98077	114	malidup	0.89908
+US-align	idup_d1lara1	forward	0.75784	1	0.99590	0.98381	1.00000	247	malidup	0.98982
+US-align	idup_d1li1a1	forward	0.83292	1	1.00000	0.95283	1.00000	106	malidup	0.97585
+US-align	idup_d1lpba1	forward	0.40648	1	1.00000	0.85714	1.00000	28	malidup	0.92308
+US-align	idup_d1m98a1	forward	0.56650	1	0.96552	0.83582	1.00000	67	malidup	0.89600
+US-align	idup_d1m9na2	forward	0.53579	1	0.93578	0.83607	0.98165	122	malidup	0.88312
+US-align	idup_d1m9sa2	forward	0.66976	1	0.98507	0.91667	1.00000	72	malidup	0.94964
+US-align	idup_d1moq__	forward	0.71558	1	0.95714	0.82209	0.96429	163	malidup	0.88449
+US-align	idup_d1msva_	forward	0.62580	1	0.19608	0.14599	0.94118	137	malidup	0.16736
+US-align	idup_d1n0fg_	forward	0.54105	1	0.95833	0.88462	0.97917	52	malidup	0.92000
+US-align	idup_d1n2ma_	forward	0.43488	1	0.16000	0.13559	0.94000	59	malidup	0.14679
+US-align	idup_d1n81a_	forward	0.74540	1	1.00000	0.91566	1.00000	83	malidup	0.95597
+US-align	idup_d1nol_2	forward	0.33078	1	0.00000	0.00000	0.00000	65	malidup	0.00000
+US-align	idup_d1nu9c1	forward	0.51213	1	0.91566	0.89412	0.92771	85	malidup	0.90476
+US-align	idup_d1o70a1	forward	0.71576	1	0.80000	0.75188	0.97600	133	malidup	0.77519
+US-align	idup_d1o9sa2	forward	0.31164	1	0.90000	0.65854	0.96667	41	malidup	0.76056
+US-align	idup_d1ocka_	forward	0.43490	1	0.82609	0.69725	0.92391	109	malidup	0.75622
+US-align	idup_d1opma1	forward	0.60137	1	0.95960	0.82609	0.98990	115	malidup	0.88785
+US-align	idup_d1pg6a_	forward	0.50862	1	0.95833	0.83636	0.95833	55	malidup	0.89320
+US-align	idup_d1pgja1	forward	0.60238	1	0.65347	0.55932	0.96040	118	malidup	0.60274
+US-align	idup_d1pprm1	forward	0.92446	1	1.00000	1.00000	1.00000	149	malidup	1.00000
+US-align	idup_d1pv5a_	forward	0.45586	1	0.94915	0.66667	0.96610	84	malidup	0.78322
+US-align	idup_d1pv6a_	forward	0.68517	1	0.86628	0.78836	0.98256	189	malidup	0.82548
+US-align	idup_d1qd1b1	forward	0.45473	1	0.30928	0.26549	0.90722	113	malidup	0.28571
+US-align	idup_d1qhga1	forward	0.49102	1	0.97170	0.79845	0.98113	129	malidup	0.87660
+US-align	idup_d1qjsa1	forward	0.75206	1	0.98773	0.89444	0.99387	180	malidup	0.93878
+US-align	idup_d1qm4a1	forward	0.51610	1	0.94828	0.61798	1.00000	89	malidup	0.74830
+US-align	idup_d1qmea1	forward	0.70603	1	0.94643	0.92982	0.98214	57	malidup	0.93805
+US-align	idup_d1qmha2_1	forward	0.52088	1	0.85000	0.68000	0.95000	75	malidup	0.75556
+US-align	idup_d1qmha2_2	forward	0.33714	1	0.94737	0.81818	0.96491	66	malidup	0.87805
+US-align	idup_d1qqga1	forward	0.69626	1	0.98765	0.94118	0.98765	85	malidup	0.96386
+US-align	idup_d1qr0a1	forward	0.56283	1	0.74444	0.83750	0.81111	80	malidup	0.78824
+US-align	idup_d1qs1a1	forward	0.79164	1	0.97006	0.86631	1.00000	187	malidup	0.91525
+US-align	idup_d1qtqa1	forward	0.47127	1	1.00000	0.89231	1.00000	65	malidup	0.94309
+US-align	idup_d1qunb1	forward	0.51428	1	0.59302	0.48113	0.90698	106	malidup	0.53125
+US-align	idup_d1r56e2	forward	0.68912	1	1.00000	0.82946	1.00000	129	malidup	0.90678
+US-align	idup_d1rhza_	forward	0.50478	1	0.76471	0.66242	0.86765	157	malidup	0.70990
+US-align	idup_d1rl6a1	forward	0.58068	1	0.92308	0.90909	0.98462	66	malidup	0.91603
+US-align	idup_d1rwtj_	forward	0.52269	1	0.92593	0.60976	1.00000	82	malidup	0.73529
+US-align	idup_d1s3na_	forward	0.37558	1	0.35897	0.28000	0.87179	50	malidup	0.31461
+US-align	idup_d1skz_1	forward	0.51409	1	0.87500	0.97674	0.87500	43	malidup	0.92308
+US-align	idup_d1squa_	forward	0.50174	1	0.96296	0.86667	1.00000	60	malidup	0.91228
+US-align	idup_d1sr9b3	forward	0.71513	1	0.94340	0.92593	1.00000	54	malidup	0.93458
+US-align	idup_d1sumb_	forward	0.73431	1	0.95833	0.94845	0.95833	97	malidup	0.95337
+US-align	idup_d1t0ty_	forward	0.61521	1	0.96875	0.93000	0.97917	100	malidup	0.94898
+US-align	idup_d1t3ta3	forward	0.55726	1	0.94444	0.77273	0.96296	66	malidup	0.85000
+US-align	idup_d1tbrr1	forward	0.69767	1	0.86957	0.88889	0.95652	45	malidup	0.87912
+US-align	idup_d1tdj_2	forward	0.57372	1	0.85938	0.85938	0.95312	64	malidup	0.85938
+US-align	idup_d1tocr1	forward	0.50321	1	0.75556	0.69388	0.95556	49	malidup	0.72340
+US-align	idup_d1ttua3	forward	0.57319	1	0.97368	0.86047	1.00000	43	malidup	0.91358
+US-align	idup_d1utaa_	forward	0.48318	1	0.88889	0.91429	0.94444	35	malidup	0.90141
+US-align	idup_d1v9ma_	forward	0.63342	1	0.63415	0.60465	0.91463	86	malidup	0.61905
+US-align	idup_d1vjla_	forward	0.44795	1	1.00000	0.93333	1.00000	45	malidup	0.96552
+US-align	idup_d1vk6a1	forward	0.47663	1	0.85075	0.67857	0.95522	84	malidup	0.75497
+US-align	idup_d1vkwa_	forward	0.53816	1	0.84058	0.79452	0.98551	73	malidup	0.81690
+US-align	idup_d1vl4b_	forward	0.51636	1	0.86585	0.85542	0.97561	83	malidup	0.86061
+US-align	idup_d1vlba4	forward	0.52458	1	0.32500	0.24299	0.97500	214	malidup	0.27807
+US-align	idup_d1vlya2	forward	0.55906	1	0.96296	0.74286	0.98148	70	malidup	0.83871
+US-align	idup_d1vmoa__3	forward	0.65747	1	0.86275	0.89796	0.94118	49	malidup	0.88000
+US-align	idup_d1wba___1	forward	0.49085	1	0.79592	0.79592	0.91837	49	malidup	0.79592
+US-align	idup_d1wba___2	forward	0.49432	1	0.91111	0.91111	0.93333	45	malidup	0.91111
+US-align	idup_d1wba___3	forward	0.44168	1	0.92683	0.90476	0.97561	42	malidup	0.91566
+US-align	idup_d1ycqa_	forward	0.41826	1	0.55882	0.52778	1.00000	36	malidup	0.54286
+US-align	idup_d1yua_1	forward	0.38597	1	0.77778	0.68293	0.94444	41	malidup	0.72727
+US-align	idup_d2bmia_	forward	0.40929	1	0.60714	0.47222	0.92857	72	malidup	0.53125
+US-align	idup_d2bn2a_	forward	0.45442	1	0.92000	0.76667	0.92000	30	malidup	0.83636
+US-align	idup_d2bs2c1	forward	0.30700	1	0.00000	0.00000	0.00000	59	malidup	0.00000
+US-align	idup_d2dri__	forward	0.65223	1	0.93860	0.89916	0.99123	119	malidup	0.91845
+US-align	idup_d2g3pa1	forward	0.36333	1	0.90698	0.67241	0.90698	58	malidup	0.77228
+US-align	idup_d2gep_3	forward	0.57370	1	0.95192	0.76154	0.99038	130	malidup	0.84615
+US-align	idup_d2pspa1	forward	0.76443	1	0.95918	0.97917	0.95918	48	malidup	0.96907
+US-align	idup_d2up1a1	forward	0.79184	1	1.00000	0.98851	1.00000	87	malidup	0.99422
+US-align	idup_d3ezma_	forward	0.84724	1	0.98000	0.98000	1.00000	50	malidup	0.98000
+US-align	idup_d3pep__	forward	0.49204	1	0.35065	0.22881	0.96104	118	malidup	0.27692
+US-align	idup_d4csma_	forward	0.38459	1	0.64286	0.61644	0.90000	73	malidup	0.62937
+US-align	idup_d4proc1	forward	0.54784	1	0.86275	0.77193	0.96078	57	malidup	0.81481
+US-align	idup_d7acn_2	forward	0.65584	1	0.78495	0.64602	0.84946	113	malidup	0.70874
+US-align	idup_d8gep_1	forward	0.55026	1	0.74545	0.70690	0.96364	58	malidup	0.72566
+US-align	isam_d1a05a_d1rblm_	forward	0.43256	1	0.89855	0.86111	1.00000	72	malisam	0.87943
+US-align	isam_d1a2za_d1u9da_	forward	0.49436	1	0.27941	0.23750	0.97059	80	malisam	0.25676
+US-align	isam_d1a7j__d1kafa_	forward	0.43304	1	0.88889	0.84211	0.96296	57	malisam	0.86486
+US-align	isam_d1a7j__d2if1__	forward	0.40947	1	0.96610	0.90476	1.00000	63	malisam	0.93443
+US-align	isam_d1aa7a_d1qkra_	forward	0.36806	1	0.00000	0.00000	0.93333	91	malisam	0.00000
+US-align	isam_d1adja2d1drw_2	forward	0.48747	1	0.77465	0.69620	0.88732	79	malisam	0.73333
+US-align	isam_d1aora2d1dkza2	forward	0.37121	1	0.80328	0.75385	0.93443	65	malisam	0.77778
+US-align	isam_d1axn__d1sf9a_	forward	0.51032	1	0.92857	0.81250	0.95238	48	malisam	0.86667
+US-align	isam_d1b05a_d1lc0a2	forward	0.35174	1	0.88889	0.71429	0.93333	56	malisam	0.79208
+US-align	isam_d1b05a_d1nkia_	forward	0.60311	1	0.82609	0.74510	0.89130	51	malisam	0.78351
+US-align	isam_d1b0pa2d1k0da2	forward	0.37917	1	0.89583	0.81132	0.95833	53	malisam	0.85149
+US-align	isam_d1b3qa2d1bia_2	forward	0.36880	1	0.15000	0.14634	0.82500	41	malisam	0.14815
+US-align	isam_d1b62a2d1i6pa_	forward	0.35242	1	0.01786	0.01562	0.96429	64	malisam	0.01667
+US-align	isam_d1b6ra1d1k8kd1	forward	0.38342	1	0.00000	0.00000	0.90323	65	malisam	0.00000
+US-align	isam_d1b6ra1d1v97a4	forward	0.43700	1	0.14754	0.12500	0.96721	72	malisam	0.13534
+US-align	isam_d1ce8a6d1di2a_	forward	0.48866	1	0.97368	0.90244	0.97368	41	malisam	0.93671
+US-align	isam_d1chma1d1g62a_	forward	0.35135	1	0.59524	0.50000	0.80952	50	malisam	0.54348
+US-align	isam_d1cs1a_d1q8ia1	forward	0.57414	1	0.96364	0.89831	0.96364	59	malisam	0.92982
+US-align	isam_d1d7ba_d1svb_2	forward	0.21985	1	0.38596	0.27160	0.94737	81	malisam	0.31884
+US-align	isam_d1dc1a_d1nf2a_	forward	0.45345	1	0.83636	0.74194	0.94545	62	malisam	0.78632
+US-align	isam_d1dc1a_d1rblm_	forward	0.38037	1	0.30909	0.26154	0.96364	65	malisam	0.28333
+US-align	isam_d1dmza_d1hdha_	forward	0.41619	1	0.58824	0.54545	0.94118	55	malisam	0.56604
+US-align	isam_d1ds1a_d1tig__	forward	0.50289	1	0.86441	0.68919	0.98305	74	malisam	0.76692
+US-align	isam_d1dzka_d1qd1b2	forward	0.30621	1	0.69841	0.67692	0.93651	65	malisam	0.68750
+US-align	isam_d1dzta_d1kpf__	forward	0.37595	1	0.93617	0.68750	1.00000	64	malisam	0.79279
+US-align	isam_d1e3pa3d1tis__	forward	0.48388	1	0.00000	0.00000	0.78462	83	malisam	0.00000
+US-align	isam_d1ecfa2d1unnc_	forward	0.47917	1	0.74667	0.76712	0.96000	73	malisam	0.75676
+US-align	isam_d1efdn_d1d1ra_	forward	0.38181	1	0.50000	0.36364	0.95000	55	malisam	0.42105
+US-align	isam_d1efdn_d1r0va3	forward	0.43359	1	0.94737	0.75000	1.00000	48	malisam	0.83721
+US-align	isam_d1eg3a1d1paqa_	forward	0.29371	1	0.00000	0.00000	0.00000	68	malisam	0.00000
+US-align	isam_d1ert__d1jr3d2	forward	0.47519	1	0.98113	0.89655	0.98113	58	malisam	0.93694
+US-align	isam_d1fbxa_d1o08a_	forward	0.45283	1	0.75472	0.72727	0.96226	55	malisam	0.74074
+US-align	isam_d1fy2a_d1qmha1	forward	0.40262	1	0.97674	0.85714	1.00000	49	malisam	0.91304
+US-align	isam_d1g99a1d1izna_	forward	0.38116	1	0.91549	0.84416	0.97183	77	malisam	0.87838
+US-align	isam_d1gc5a_d1omha_	forward	0.24249	1	0.34848	0.28395	0.98485	81	malisam	0.31293
+US-align	isam_d1gx3a_d1epaa_	forward	0.39193	1	0.46753	0.41379	0.93506	87	malisam	0.43902
+US-align	isam_d1gx3a_d1pbya5	forward	0.52205	1	0.39024	0.36782	0.93902	87	malisam	0.37870
+US-align	isam_d1gxja_d1p5dx3	forward	0.38838	1	0.80435	0.75510	0.93478	49	malisam	0.77895
+US-align	isam_d1h0hb_d1hz6b_	forward	0.47507	1	0.70833	0.61818	1.00000	55	malisam	0.66019
+US-align	isam_d1h5wa_d2cbla2	forward	0.53063	1	0.79730	0.62766	0.97297	94	malisam	0.70238
+US-align	isam_d1h6da2d1kjka_	forward	0.49879	1	0.00000	0.00000	0.85714	40	malisam	0.00000
+US-align	isam_d1hbnb2d1aisb2	forward	0.44747	1	0.00000	0.00000	0.79630	57	malisam	0.00000
+US-align	isam_d1hi9a_d1rpua_	forward	0.47832	1	0.95161	0.85507	0.98387	69	malisam	0.90076
+US-align	isam_d1htjf_d1nhua_	forward	0.30504	1	0.83077	0.76056	0.92308	71	malisam	0.79412
+US-align	isam_d1i9ea_d1mzka_	forward	0.39825	1	0.86441	0.75000	1.00000	68	malisam	0.80315
+US-align	isam_d1i9ea_d1nppa1	forward	0.42413	1	0.79245	0.72414	0.94340	58	malisam	0.75676
+US-align	isam_d1ihoa_d1ep7a_	forward	0.37239	1	0.31250	0.27273	0.97917	55	malisam	0.29126
+US-align	isam_d1is8a_d1umwa1	forward	0.35020	1	0.00000	0.00000	0.28000	47	malisam	0.00000
+US-align	isam_d1izna_d1gkza1	forward	0.47081	1	0.77193	0.69841	0.96491	63	malisam	0.73333
+US-align	isam_d1izna_d1keka2	forward	0.46977	1	0.90476	0.85075	0.98413	67	malisam	0.87692
+US-align	isam_d1izna_d2gsca_	forward	0.41330	1	0.00000	0.00000	0.93651	64	malisam	0.00000
+US-align	isam_d1j22a_d1m2aa_	forward	0.44740	1	0.92857	0.85246	0.98214	61	malisam	0.88889
+US-align	isam_d1jdbc2d1r9ca_	forward	0.40174	1	0.36585	0.32609	0.87805	46	malisam	0.34483
+US-align	isam_d1jnwa_d1ew4a_	forward	0.41920	1	0.46552	0.38571	0.98276	70	malisam	0.42188
+US-align	isam_d1k2fa_d1svb_2	forward	0.22556	1	0.40278	0.34118	0.98611	85	malisam	0.36943
+US-align	isam_d1k9ka_d1abv__	forward	0.42126	1	0.20588	0.18667	0.80882	75	malisam	0.19580
+US-align	isam_d1knza_d1rp3a3	forward	0.49261	1	0.59155	0.57534	0.95775	73	malisam	0.58333
+US-align	isam_d1knza_d1vola1	forward	0.45573	1	0.01493	0.01449	0.77612	69	malisam	0.01471
+US-align	isam_d1l6ra_d1ir6a_	forward	0.43132	1	0.00000	0.00000	0.96154	58	malisam	0.00000
+US-align	isam_d1l6ra_d1nrva_	forward	0.42283	1	0.66667	0.57627	0.96078	59	malisam	0.61818
+US-align	isam_d1lci__d1lla_1	forward	0.41606	1	0.88889	0.85106	0.95556	47	malisam	0.86957
+US-align	isam_d1lq7a_d1gqea_	forward	0.47881	1	0.00000	0.00000	0.95082	67	malisam	0.00000
+US-align	isam_d1lwda_d1a5t_1	forward	0.44659	1	0.00000	0.00000	0.90278	77	malisam	0.00000
+US-align	isam_d1m9na2d1j27a_	forward	0.51467	1	0.30769	0.25974	0.96923	77	malisam	0.28169
+US-align	isam_d1miwa2d1gyfa_	forward	0.43134	1	0.80435	0.77083	0.97826	48	malisam	0.78723
+US-align	isam_d1mk5a_d1efub2	forward	0.52680	1	0.88406	0.79221	1.00000	77	malisam	0.83562
+US-align	isam_d1mw5a_d1bco_1	forward	0.40260	1	0.81633	0.80000	0.95918	50	malisam	0.80808
+US-align	isam_d1n00a_d1aa7a_	forward	0.48329	1	0.70370	0.65517	0.87037	58	malisam	0.67857
+US-align	isam_d1n7va_d1izna_	forward	0.28615	1	0.00000	0.00000	0.91379	61	malisam	0.00000
+US-align	isam_d1nf2a_d1ptma_	forward	0.44035	1	0.84615	0.83019	0.96154	53	malisam	0.83810
+US-align	isam_d1nkta3d1ldja1	forward	0.41830	1	0.86000	0.81132	0.96000	53	malisam	0.83495
+US-align	isam_d1o02a_d1ihna_	forward	0.37036	1	0.33898	0.31746	0.88136	63	malisam	0.32787
+US-align	isam_d1o17d2d1ir6a_	forward	0.48753	1	0.87097	0.83077	0.95161	65	malisam	0.85039
+US-align	isam_d1o17d2d1jyra_	forward	0.49281	1	0.77419	0.71642	0.93548	67	malisam	0.74419
+US-align	isam_d1ogqa_d1fjgc1	forward	0.39168	1	0.68085	0.49231	0.93617	65	malisam	0.57143
+US-align	isam_d1ogsa2d1dq3a4	forward	0.32913	1	0.63415	0.53061	0.90244	49	malisam	0.57778
+US-align	isam_d1ogsa2d1is1a_	forward	0.41209	1	0.70270	0.53061	0.97297	49	malisam	0.60465
+US-align	isam_d1oi2a_d1uw1a_	forward	0.45314	1	0.74286	0.54167	0.97143	48	malisam	0.62651
+US-align	isam_d1okra_d1v9da_	forward	0.31028	1	0.64815	0.57377	0.96296	61	malisam	0.60870
+US-align	isam_d1omoa_d1i7b.1	forward	0.54715	1	0.86567	0.75325	0.97015	77	malisam	0.80556
+US-align	isam_d1ovma1d1914_2	forward	0.46032	1	0.90385	0.82456	1.00000	57	malisam	0.86239
+US-align	isam_d1p5gx1d1xppa_	forward	0.48298	1	0.88889	0.78873	0.95238	71	malisam	0.83582
+US-align	isam_d1pdz_1d1b66a_	forward	0.42227	1	0.50746	0.40476	0.89552	84	malisam	0.45033
+US-align	isam_d1pdz_1d1irum_	forward	0.44630	1	0.58065	0.50000	0.93548	72	malisam	0.53731
+US-align	isam_d1piea1d1nxha_	forward	0.37504	1	0.73684	0.66667	0.89474	63	malisam	0.70000
+US-align	isam_d1piea1d1q0qa1	forward	0.46878	1	0.90566	0.80000	0.94340	60	malisam	0.84956
+US-align	isam_d1pqsa_d1i7la2	forward	0.51314	1	0.64706	0.56897	0.98039	58	malisam	0.60550
+US-align	isam_d1pqsa_d1poh__	forward	0.47806	1	0.76364	0.70000	0.89091	60	malisam	0.73043
+US-align	isam_d1ps6a_d1f9za_	forward	0.46911	1	0.93333	0.85714	0.93333	49	malisam	0.89362
+US-align	isam_d1qd1b1d1itwa_	forward	0.28814	1	0.85106	0.50000	1.00000	80	malisam	0.62992
+US-align	isam_d1qd1b1d1n62c2	forward	0.40505	1	0.92857	0.72222	0.95238	54	malisam	0.81250
+US-align	isam_d1qh4a2d1ekga_	forward	0.43165	1	0.00000	0.00000	0.91667	76	malisam	0.00000
+US-align	isam_d1qnia1d1k4za_	forward	0.24131	1	0.40000	0.32000	0.95000	50	malisam	0.35556
+US-align	isam_d1qo0d_d1hjp_1	forward	0.35956	1	0.25000	0.24324	0.86111	37	malisam	0.24658
+US-align	isam_d1qysa_d1i7b.1	forward	0.55572	1	0.81579	0.74699	0.96053	83	malisam	0.77987
+US-align	isam_d1r2ja2d1ecmb_	forward	0.52140	1	0.32836	0.32836	0.89552	67	malisam	0.32836
+US-align	isam_d1rwha2d1n67a2	forward	0.27753	1	0.76056	0.67500	0.81690	80	malisam	0.71523
+US-align	isam_d1slca_d1sq9a_	forward	0.44204	1	0.69014	0.73134	0.87324	67	malisam	0.71014
+US-align	isam_d1smta_d1b7ta4	forward	0.36070	1	0.78846	0.50000	0.96154	82	malisam	0.61194
+US-align	isam_d1st6a2d1jqna_	forward	0.57219	1	0.48421	0.42593	1.00000	108	malisam	0.45320
+US-align	isam_d1st6a8d1gvna_	forward	0.43347	1	0.93333	0.75676	0.96667	74	malisam	0.83582
+US-align	isam_d1st6a8d1r5id_	forward	0.48050	1	0.95588	0.69892	1.00000	93	malisam	0.80745
+US-align	isam_d1tv8a_d1t3ea3	forward	0.39672	1	0.80556	0.74359	0.98611	78	malisam	0.77333
+US-align	isam_d1ukfa_d1gsa_2	forward	0.43961	1	0.38333	0.34328	0.90000	67	malisam	0.36220
+US-align	isam_d1uoua1d1fs1b1	forward	0.49470	1	0.43103	0.40323	0.91379	62	malisam	0.41667
+US-align	isam_d1ur3m_d1k87a1	forward	0.38989	1	0.80702	0.74194	0.96491	62	malisam	0.77311
+US-align	isam_d1uw1a_d1q9ua_	forward	0.30729	1	0.64103	0.43860	0.94872	57	malisam	0.52083
+US-align	isam_d1uyra1d1vkka_	forward	0.52828	1	0.91765	0.79592	0.92941	98	malisam	0.85246
+US-align	isam_d1uyrb1d1a79a1	forward	0.40755	1	0.66667	0.59740	0.92754	77	malisam	0.63014
+US-align	isam_d1vaoa2d1no5a_	forward	0.41491	1	0.42105	0.41379	0.87719	58	malisam	0.41739
+US-align	isam_d1vk3a3d1lbu_2	forward	0.39987	1	0.28571	0.26087	0.92857	46	malisam	0.27273
+US-align	isam_d1vk3a3d1w2ia_	forward	0.41258	1	0.75000	0.69643	0.88462	56	malisam	0.72222
+US-align	isam_d2csta_d1j4wa1	forward	0.50054	1	0.77049	0.69118	1.00000	68	malisam	0.72868
+US-align	isam_d2gaw.1d1nppa1	forward	0.36585	1	0.01923	0.01333	0.44231	75	malisam	0.01575
+US-align	isam_d2onea1d1hz6b_	forward	0.46650	1	0.00000	0.00000	0.83333	55	malisam	0.00000
+US-align	isam_d3pmga1d1e8ca1	forward	0.41590	1	0.90698	0.78000	0.97674	50	malisam	0.83871
+US-align	isam_d6mhta_d1vm0b_	forward	0.49075	1	0.37143	0.33333	0.97143	78	malisam	0.35135
+DaliLite	idup_d19hca_	forward	6.50000	1	0.96154	0.89286	0.96154	84	malidup	0.92593
+DaliLite	idup_d1a4pa_	forward	3.70000	1	0.96774	0.76923	0.96774	39	malidup	0.85714
+DaliLite	idup_d1a4sa_	swapped	8.30000	1	0.84783	0.75000	0.98913	104	malidup	0.79592
+DaliLite	idup_d1a6da1	swapped	3.60000	1	0.92308	0.82192	0.95385	73	malidup	0.86957
+DaliLite	idup_d1a8l_1	forward	12.50000	1	1.00000	0.99010	1.00000	101	malidup	0.99502
+DaliLite	idup_d1af2a1	forward	10.10000	1	0.98901	0.89109	1.00000	101	malidup	0.93750
+DaliLite	idup_d1afwb1	forward	7.70000	1	0.85294	0.79817	0.90196	109	malidup	0.82464
+DaliLite	idup_d1ahja_	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+DaliLite	idup_d1ahua1	forward	6.00000	1	0.91781	0.85897	0.98630	78	malidup	0.88742
+DaliLite	idup_d1ai3__	forward	3.40000	1	0.83838	0.76852	0.95960	108	malidup	0.80193
+DaliLite	idup_d1aj8a_	forward	5.60000	1	0.96629	0.82692	1.00000	104	malidup	0.89119
+DaliLite	idup_d1ako__	forward	4.70000	1	0.69014	0.60494	0.92958	81	malidup	0.64474
+DaliLite	idup_d1ala___1	forward	13.90000	1	1.00000	1.00000	1.00000	72	malidup	1.00000
+DaliLite	idup_d1ala___3	forward	9.00000	1	0.95714	0.97101	0.95714	69	malidup	0.96403
+DaliLite	idup_d1ala___4	forward	13.20000	1	0.98611	0.98611	0.98611	72	malidup	0.98611
+DaliLite	idup_d1anv_2	swapped	3.30000	1	0.96610	0.86364	0.96610	66	malidup	0.91200
+DaliLite	idup_d1aoa_1	forward	10.40000	1	0.94253	0.84536	0.96552	97	malidup	0.89130
+DaliLite	idup_d1aora2	swapped	8.40000	1	0.88889	0.87805	0.92593	82	malidup	0.88344
+DaliLite	idup_d1at0__	swapped	6.80000	1	0.87097	0.88525	0.95161	61	malidup	0.87805
+DaliLite	idup_d1avk_2	forward	6.10000	1	0.88889	0.75676	0.98413	74	malidup	0.81752
+DaliLite	idup_d1b24a1	forward	6.90000	1	0.79104	0.79104	0.94030	67	malidup	0.79104
+DaliLite	idup_d1b3qa2	swapped	3.50000	1	1.00000	0.92727	1.00000	55	malidup	0.96226
+DaliLite	idup_d1b65a_	forward	7.00000	1	0.98592	0.77778	0.98592	90	malidup	0.86957
+DaliLite	idup_d1b70b2	forward	7.40000	1	1.00000	0.96970	1.00000	66	malidup	0.98462
+DaliLite	idup_d1b77a1	forward	5.20000	1	0.96203	0.85393	0.97468	89	malidup	0.90476
+DaliLite	idup_d1ba3__	forward	8.70000	1	0.86842	0.81818	0.92105	121	malidup	0.84255
+DaliLite	idup_d1bj5_1_1	swapped	15.70000	1	0.80838	0.75843	0.94611	178	malidup	0.78261
+DaliLite	idup_d1bj5_1_2	swapped	16.60000	1	0.80347	0.76796	0.95954	181	malidup	0.78531
+DaliLite	idup_d1bj5_1_3	forward	12.30000	1	0.75776	0.70520	0.91925	173	malidup	0.73054
+DaliLite	idup_d1bmlc1	swapped	9.10000	1	0.91011	0.83505	0.97753	97	malidup	0.87097
+DaliLite	idup_d1boy_1	forward	8.20000	1	0.87143	0.73494	0.94286	83	malidup	0.79739
+DaliLite	idup_d1bp1_1	forward	10.20000	1	0.84733	0.64162	0.96947	173	malidup	0.73026
+DaliLite	idup_d1bwza1	forward	10.70000	1	0.77500	0.80172	0.90833	116	malidup	0.78814
+DaliLite	idup_d1bxra3	forward	19.50000	1	0.96491	0.94017	0.97368	117	malidup	0.95238
+DaliLite	idup_d1bxra5	forward	35.10000	1	0.99614	0.99614	0.99614	259	malidup	0.99614
+DaliLite	idup_d1c3ga1	forward	8.50000	1	0.98649	0.98649	0.98649	74	malidup	0.98649
+DaliLite	idup_d1c3ma__3	forward	5.50000	1	0.97619	1.00000	0.97619	41	malidup	0.98795
+DaliLite	idup_d1c8ua1	forward	10.00000	1	0.93548	0.82857	0.98925	105	malidup	0.87879
+DaliLite	idup_d1c8vb_	forward	6.50000	1	0.84946	0.76699	0.97849	103	malidup	0.80612
+DaliLite	idup_d1c9ya1	forward	3.70000	1	0.67647	0.56098	0.95588	82	malidup	0.61333
+DaliLite	idup_d1cdwa1	forward	14.10000	1	0.98864	0.98864	1.00000	88	malidup	0.98864
+DaliLite	idup_d1ce8a1	forward	4.90000	1	0.93333	0.91304	1.00000	46	malidup	0.92308
+DaliLite	idup_d1ciy_2_1	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+DaliLite	idup_d1ciy_2_2	forward	3.50000	1	0.93617	0.91667	0.95745	48	malidup	0.92632
+DaliLite	idup_d1ciy_2_3	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+DaliLite	idup_d1cjda1	forward	10.30000	1	0.95726	0.88189	0.97436	127	malidup	0.91803
+DaliLite	idup_d1ck7a3	forward	10.40000	1	1.00000	1.00000	1.00000	56	malidup	1.00000
+DaliLite	idup_d1ckv__	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+DaliLite	idup_d1cpo_1	forward	3.10000	1	0.60784	0.50820	0.98039	61	malidup	0.55357
+DaliLite	idup_d1cy8a__1	forward	8.80000	1	1.00000	0.92000	1.00000	75	malidup	0.95833
+DaliLite	idup_d1cy8a__2	forward	3.50000	1	1.00000	0.80851	1.00000	47	malidup	0.89412
+DaliLite	idup_d1d2oa1	forward	15.20000	1	1.00000	1.00000	1.00000	90	malidup	1.00000
+DaliLite	idup_d1d4va1	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+DaliLite	idup_d1d5ya1	swapped	5.30000	1	0.97917	0.97917	0.97917	48	malidup	0.97917
+DaliLite	idup_d1d8ha_	swapped	2.40000	1	0.72414	0.73684	0.87931	57	malidup	0.73043
+DaliLite	idup_d1ddza1	forward	30.80000	1	1.00000	1.00000	1.00000	227	malidup	1.00000
+DaliLite	idup_d1df9c_	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+DaliLite	idup_d1dfca1	forward	16.90000	1	0.96296	0.94545	0.99074	110	malidup	0.95413
+DaliLite	idup_d1dgsa1	forward	3.90000	1	0.69492	0.68333	0.93220	60	malidup	0.68908
+DaliLite	idup_d1dkrb1	forward	12.50000	1	0.97368	0.87402	0.99123	127	malidup	0.92116
+DaliLite	idup_d1dlpa1	forward	18.30000	1	0.98165	0.98165	0.99083	109	malidup	0.98165
+DaliLite	idup_d1dmr_2	forward	6.30000	1	0.94737	0.75000	0.98947	120	malidup	0.83721
+DaliLite	idup_d1doza_	forward	12.20000	1	0.97479	0.92800	0.98319	125	malidup	0.95082
+DaliLite	idup_d1e0ca1	forward	16.50000	1	0.97436	0.95798	0.99145	119	malidup	0.96610
+DaliLite	idup_d1e3pa3	forward	15.50000	1	0.97458	0.93496	0.98305	123	malidup	0.95436
+DaliLite	idup_d1e3pa6	forward	9.30000	1	0.98667	0.84091	0.98667	88	malidup	0.90798
+DaliLite	idup_d1e9hb1	forward	8.30000	1	0.72727	0.60870	0.94805	92	malidup	0.66272
+DaliLite	idup_d1eb7a1	swapped	8.10000	1	0.95349	0.93182	0.95349	88	malidup	0.94253
+DaliLite	idup_d1efdn_	forward	2.60000	1	0.45349	0.54167	0.72093	72	malidup	0.49367
+DaliLite	idup_d1efud4	forward	6.80000	1	0.98462	0.98462	1.00000	65	malidup	0.98462
+DaliLite	idup_d1ei5a1	swapped	9.70000	1	0.84211	0.85333	0.94737	75	malidup	0.84768
+DaliLite	idup_d1emn_1	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+DaliLite	idup_d1erza_	forward	6.20000	1	0.93590	0.75258	0.98718	97	malidup	0.83429
+DaliLite	idup_d1exja2	forward	3.40000	1	0.93023	0.62500	0.93023	64	malidup	0.74766
+DaliLite	idup_d1f0ia1	forward	13.00000	1	0.85616	0.69832	0.97945	179	malidup	0.76923
+DaliLite	idup_d1f34b_	forward	3.20000	1	0.48936	0.46939	0.89362	49	malidup	0.47917
+DaliLite	idup_d1f52a2	swapped	2.90000	1	0.26154	0.21519	0.90769	79	malidup	0.23611
+DaliLite	idup_d1f53a_	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+DaliLite	idup_d1f9za_	forward	6.80000	1	0.94340	0.89286	0.96226	56	malidup	0.91743
+DaliLite	idup_d1feca1	forward	7.60000	1	0.64835	0.55660	0.92308	106	malidup	0.59898
+DaliLite	idup_d1fga___1	forward	5.70000	1	1.00000	1.00000	1.00000	38	malidup	1.00000
+DaliLite	idup_d1fga___2	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+DaliLite	idup_d1fga___3	forward	4.70000	1	0.97059	0.86842	1.00000	38	malidup	0.91667
+DaliLite	idup_d1fjra_	swapped	3.40000	1	0.95455	0.84000	0.95455	50	malidup	0.89362
+DaliLite	idup_d1fo4a5_1	forward	10.10000	1	0.96203	0.89412	0.98734	85	malidup	0.92683
+DaliLite	idup_d1fo4a5_2	swapped	6.60000	1	0.72368	0.54455	0.97368	101	malidup	0.62147
+DaliLite	idup_d1foka1_1	forward	4.80000	1	0.83582	0.76712	0.91045	73	malidup	0.80000
+DaliLite	idup_d1foka1_2	forward	4.60000	1	0.90385	0.66197	1.00000	71	malidup	0.76423
+DaliLite	idup_d1foka1_3	forward	4.00000	1	0.91071	0.73913	1.00000	69	malidup	0.81600
+DaliLite	idup_d1ftra1	forward	9.40000	1	0.90217	0.70940	0.97826	117	malidup	0.79426
+DaliLite	idup_d1fwqa_	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+DaliLite	idup_d1fx8a_	forward	12.00000	1	0.89899	0.86408	0.96970	103	malidup	0.88119
+DaliLite	idup_d1fyze_	forward	6.50000	1	0.98214	0.88710	1.00000	62	malidup	0.93220
+DaliLite	idup_d1g1ba_	forward	3.80000	1	0.75000	0.70909	0.90385	55	malidup	0.72897
+DaliLite	idup_d1g4ma1	forward	10.00000	1	0.98000	0.79032	1.00000	124	malidup	0.87500
+DaliLite	idup_d1g61a__1	forward	5.80000	1	1.00000	1.00000	1.00000	43	malidup	1.00000
+DaliLite	idup_d1g61a__2	swapped	5.10000	1	0.95000	0.92683	1.00000	41	malidup	0.93827
+DaliLite	idup_d1ggua2	swapped	9.80000	1	0.94318	0.92222	0.97727	90	malidup	0.93258
+DaliLite	idup_d1guwa_	forward	6.70000	1	1.00000	0.98148	1.00000	54	malidup	0.99065
+DaliLite	idup_d1h16a_	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+DaliLite	idup_d1h5yb_	forward	14.20000	1	0.92381	0.89815	0.92381	108	malidup	0.91080
+DaliLite	idup_d1h6ga1	swapped	14.10000	1	0.98077	0.87931	0.99038	116	malidup	0.92727
+DaliLite	idup_d1h6kc1	swapped	6.50000	1	0.86170	0.81818	0.98936	99	malidup	0.83938
+DaliLite	idup_d1h99a1	forward	10.40000	1	0.73958	0.71717	0.94792	99	malidup	0.72821
+DaliLite	idup_d1h9ma1	forward	12.60000	1	1.00000	1.00000	1.00000	69	malidup	1.00000
+DaliLite	idup_d1hazb_	forward	3.50000	1	0.96552	0.83582	0.98276	67	malidup	0.89600
+DaliLite	idup_d1hg7a_	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+DaliLite	idup_d1hh2p2	forward	7.30000	1	0.90323	0.90323	0.95161	62	malidup	0.90323
+DaliLite	idup_d1hr6a1	forward	13.60000	1	0.98582	0.78531	0.98582	177	malidup	0.87421
+DaliLite	idup_d1hs6a2	swapped	3.50000	1	0.87097	0.79412	0.90323	68	malidup	0.83077
+DaliLite	idup_d1hsla_	forward	4.80000	1	0.74324	0.73333	0.81081	75	malidup	0.73826
+DaliLite	idup_d1hxpa1	forward	5.80000	1	0.98507	0.72527	0.98507	91	malidup	0.83544
+DaliLite	idup_d1i1qa__1	forward	3.30000	1	0.86154	0.75676	0.93846	74	malidup	0.80576
+DaliLite	idup_d1i1qa__2	swapped	2.80000	1	0.05882	0.06780	0.79412	59	malidup	0.06299
+DaliLite	idup_d1i1qa__3	forward	4.30000	1	0.91358	0.86047	0.95062	86	malidup	0.88623
+DaliLite	idup_d1i1qa__4	forward	5.40000	1	0.81013	0.78049	0.94937	82	malidup	0.79503
+DaliLite	idup_d1i31a_	swapped	5.70000	1	0.80882	0.71429	0.92647	77	malidup	0.75862
+DaliLite	idup_d1i50h_	forward	4.20000	1	0.92105	0.66038	0.97368	53	malidup	0.76923
+DaliLite	idup_d1i7oa1	forward	26.90000	1	0.98925	0.95833	1.00000	192	malidup	0.97354
+DaliLite	idup_d1i8da1	forward	15.00000	1	0.98876	0.94624	1.00000	93	malidup	0.96703
+DaliLite	idup_d1idua_	swapped	6.20000	1	0.81633	0.71429	0.81633	112	malidup	0.76190
+DaliLite	idup_d1iica1	swapped	9.60000	1	0.93860	0.70861	0.93860	151	malidup	0.80755
+DaliLite	idup_d1in0b1	forward	7.30000	1	0.96970	0.94118	0.98485	68	malidup	0.95522
+DaliLite	idup_d1is2a1	forward	9.10000	1	0.97980	0.81513	0.98990	119	malidup	0.88991
+DaliLite	idup_d1isva1_2	forward	6.40000	1	1.00000	0.92105	1.00000	38	malidup	0.95890
+DaliLite	idup_d1itbb1	forward	9.10000	1	0.93750	0.86207	0.96250	87	malidup	0.89820
+DaliLite	idup_d1itkb1	forward	24.30000	1	0.97696	0.83465	0.99078	254	malidup	0.90021
+DaliLite	idup_d1iwga1	forward	8.00000	1	0.75325	0.68235	0.93506	85	malidup	0.71605
+DaliLite	idup_d1iwga5	forward	7.10000	1	0.79167	0.79167	0.88889	72	malidup	0.79167
+DaliLite	idup_d1iwga7	forward	19.30000	1	0.96216	0.92228	0.99459	193	malidup	0.94180
+DaliLite	idup_d1j6za1	forward	5.60000	1	0.00000	0.00000	0.74026	96	malidup	0.00000
+DaliLite	idup_d1j7na1	forward	13.30000	1	0.87013	0.82209	0.94805	163	malidup	0.84543
+DaliLite	idup_d1jaw_2	swapped	7.90000	1	0.98780	0.87097	0.98780	93	malidup	0.92571
+DaliLite	idup_d1jfla1	forward	10.30000	1	0.96471	0.85417	0.98824	96	malidup	0.90608
+DaliLite	idup_d1jh7a_	swapped	3.70000	1	0.60938	0.58209	0.85938	67	malidup	0.59542
+DaliLite	idup_d1jlya1_1	forward	5.20000	1	1.00000	0.86957	1.00000	46	malidup	0.93023
+DaliLite	idup_d1jlya1_2	swapped	4.50000	1	1.00000	0.93023	1.00000	43	malidup	0.96386
+DaliLite	idup_d1jlya1_3	forward	5.80000	1	0.95652	0.97778	0.97826	45	malidup	0.96703
+DaliLite	idup_d1jnxx1	forward	8.90000	1	0.87838	0.80247	0.95946	81	malidup	0.83871
+DaliLite	idup_d1jr2a_	swapped	6.70000	1	0.74138	0.78899	0.89655	109	malidup	0.76444
+DaliLite	idup_d1jsg__	swapped	5.20000	1	1.00000	0.95556	1.00000	45	malidup	0.97727
+DaliLite	idup_d1jtgb_	swapped	9.30000	1	0.96970	0.95522	0.98485	67	malidup	0.96241
+DaliLite	idup_d1k28d1	forward	6.40000	1	0.95161	0.89394	0.95161	66	malidup	0.92188
+DaliLite	idup_d1k2yx1_1	forward	5.20000	1	0.95082	0.79452	0.96721	73	malidup	0.86567
+DaliLite	idup_d1k2yx1_2	forward	6.00000	1	0.96667	0.90625	1.00000	64	malidup	0.93548
+DaliLite	idup_d1k2yx1_3	swapped	6.30000	1	0.80682	0.81609	0.90909	87	malidup	0.81143
+DaliLite	idup_d1k6ka_	forward	7.70000	1	0.93548	0.93548	0.96774	62	malidup	0.93548
+DaliLite	idup_d1k8kd1	forward	7.80000	1	0.71579	0.70833	0.91579	96	malidup	0.71204
+DaliLite	idup_d1kapp1	forward	2.90000	1	0.74603	0.81034	0.85714	58	malidup	0.77686
+DaliLite	idup_d1kg1a_	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+DaliLite	idup_d1kiza_	forward	4.50000	1	0.60714	0.60000	0.91667	85	malidup	0.60355
+DaliLite	idup_d1knca_	swapped	9.40000	1	1.00000	1.00000	1.00000	71	malidup	1.00000
+DaliLite	idup_d1kplb_	swapped	17.70000	1	0.92614	0.85789	0.98295	190	malidup	0.89071
+DaliLite	idup_d1kt1a2	forward	12.30000	1	0.97802	0.97802	1.00000	91	malidup	0.97802
+DaliLite	idup_d1ky9b1	forward	7.80000	1	0.89706	0.88406	1.00000	69	malidup	0.89051
+DaliLite	idup_d1kzqa1	forward	15.60000	1	0.95192	0.88393	0.97115	112	malidup	0.91667
+DaliLite	idup_d1lara1	forward	37.50000	1	0.99590	0.98381	1.00000	247	malidup	0.98982
+DaliLite	idup_d1li1a1	forward	15.30000	1	0.98020	0.94286	0.98020	105	malidup	0.96117
+DaliLite	idup_d1lpba1	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+DaliLite	idup_d1m98a1	swapped	4.50000	1	0.70690	0.62121	0.94828	66	malidup	0.66129
+DaliLite	idup_d1m9na2	forward	13.40000	1	0.95413	0.89655	0.99083	116	malidup	0.92444
+DaliLite	idup_d1m9sa2	forward	9.10000	1	1.00000	0.91781	1.00000	73	malidup	0.95714
+DaliLite	idup_d1moq__	forward	14.80000	1	0.92857	0.82803	0.94286	157	malidup	0.87542
+DaliLite	idup_d1msva_	swapped	8.70000	1	0.05882	0.04839	0.86275	124	malidup	0.05310
+DaliLite	idup_d1n0fg_	forward	5.70000	1	0.97917	0.82456	1.00000	57	malidup	0.89524
+DaliLite	idup_d1n2ma_	forward	3.80000	1	0.90000	0.81818	0.98000	55	malidup	0.85714
+DaliLite	idup_d1n81a_	forward	11.60000	1	0.98684	0.89286	0.98684	84	malidup	0.93750
+DaliLite	idup_d1nol_2	swapped	2.40000	1	0.00000	0.00000	0.00000	62	malidup	0.00000
+DaliLite	idup_d1nu9c1	forward	7.70000	1	0.90361	0.91463	0.90361	82	malidup	0.90909
+DaliLite	idup_d1o70a1	swapped	14.70000	1	0.77600	0.75194	0.97600	129	malidup	0.76378
+DaliLite	idup_d1o9sa2	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+DaliLite	idup_d1ocka_	forward	6.10000	1	0.77174	0.75532	0.89130	94	malidup	0.76344
+DaliLite	idup_d1opma1	forward	9.50000	1	0.94949	0.83186	0.95960	113	malidup	0.88679
+DaliLite	idup_d1pg6a_	swapped	5.70000	1	1.00000	0.87273	1.00000	55	malidup	0.93204
+DaliLite	idup_d1pgja1	forward	9.40000	1	0.60396	0.55963	0.94059	109	malidup	0.58095
+DaliLite	idup_d1pprm1	forward	23.00000	1	0.96644	0.97297	0.99329	148	malidup	0.96970
+DaliLite	idup_d1pv5a_	forward	5.40000	1	0.86441	0.71831	0.89831	71	malidup	0.78462
+DaliLite	idup_d1pv6a_	swapped	14.20000	1	0.87209	0.80645	0.98837	186	malidup	0.83799
+DaliLite	idup_d1qd1b1	swapped	6.10000	1	0.63918	0.62626	0.86598	99	malidup	0.63265
+DaliLite	idup_d1qhga1	forward	10.20000	1	0.96226	0.84298	0.96226	121	malidup	0.89868
+DaliLite	idup_d1qjsa1	forward	21.20000	1	0.98773	0.91477	0.98773	176	malidup	0.94985
+DaliLite	idup_d1qm4a1	swapped	5.60000	1	0.96552	0.74667	0.96552	75	malidup	0.84211
+DaliLite	idup_d1qmea1	forward	8.00000	1	0.96429	0.96429	0.96429	56	malidup	0.96429
+DaliLite	idup_d1qmha2_1	swapped	4.30000	1	0.95000	0.80282	0.96667	71	malidup	0.87023
+DaliLite	idup_d1qmha2_2	forward	4.60000	1	0.94737	0.94737	0.96491	57	malidup	0.94737
+DaliLite	idup_d1qqga1	forward	11.00000	1	0.98765	0.95238	0.98765	84	malidup	0.96970
+DaliLite	idup_d1qr0a1	swapped	5.80000	1	0.68889	0.83784	0.76667	74	malidup	0.75610
+DaliLite	idup_d1qs1a1	forward	19.10000	1	0.98204	0.90110	1.00000	182	malidup	0.93983
+DaliLite	idup_d1qtqa1	forward	5.00000	1	1.00000	0.90625	1.00000	64	malidup	0.95082
+DaliLite	idup_d1qunb1	swapped	5.80000	1	0.77907	0.67000	0.89535	100	malidup	0.72043
+DaliLite	idup_d1r56e2	forward	12.70000	1	1.00000	0.86290	1.00000	124	malidup	0.92641
+DaliLite	idup_d1rhza_	swapped	7.70000	1	0.70588	0.65306	0.87500	147	malidup	0.67845
+DaliLite	idup_d1rl6a1	forward	7.70000	1	0.95385	0.95385	1.00000	65	malidup	0.95385
+DaliLite	idup_d1rwtj_	swapped	4.00000	1	0.92593	0.67568	0.98148	74	malidup	0.78125
+DaliLite	idup_d1s3na_	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+DaliLite	idup_d1skz_1	forward	4.60000	1	1.00000	0.97959	1.00000	49	malidup	0.98969
+DaliLite	idup_d1squa_	forward	6.00000	1	0.96296	0.91228	0.96296	57	malidup	0.93694
+DaliLite	idup_d1sr9b3	forward	7.40000	1	0.83019	0.81481	1.00000	54	malidup	0.82243
+DaliLite	idup_d1sumb_	forward	11.70000	1	0.92708	0.91753	0.95833	97	malidup	0.92228
+DaliLite	idup_d1t0ty_	forward	11.20000	1	0.94792	0.88350	0.96875	103	malidup	0.91457
+DaliLite	idup_d1t3ta3	forward	3.00000	1	0.27778	0.26316	0.88889	57	malidup	0.27027
+DaliLite	idup_d1tbrr1	swapped	7.20000	1	0.93478	0.91489	1.00000	47	malidup	0.92473
+DaliLite	idup_d1tdj_2	forward	6.10000	1	0.92188	0.92188	0.96875	64	malidup	0.92188
+DaliLite	idup_d1tocr1	forward	2.80000	1	0.73333	0.82500	0.82222	40	malidup	0.77647
+DaliLite	idup_d1ttua3	forward	3.50000	1	1.00000	0.92683	1.00000	41	malidup	0.96203
+DaliLite	idup_d1utaa_	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+DaliLite	idup_d1v9ma_	swapped	8.20000	1	0.87805	0.83721	0.95122	86	malidup	0.85714
+DaliLite	idup_d1vjla_	forward	3.40000	1	1.00000	0.84000	1.00000	50	malidup	0.91304
+DaliLite	idup_d1vk6a1	forward	4.90000	1	0.59701	0.52632	0.95522	76	malidup	0.55944
+DaliLite	idup_d1vkwa_	forward	6.80000	1	0.72464	0.67568	0.97101	74	malidup	0.69930
+DaliLite	idup_d1vl4b_	forward	5.90000	1	0.86585	0.83529	1.00000	85	malidup	0.85030
+DaliLite	idup_d1vlba4	forward	9.40000	1	0.68125	0.54774	0.96250	199	malidup	0.60724
+DaliLite	idup_d1vlya2	swapped	5.60000	1	0.75926	0.66129	0.96296	62	malidup	0.70690
+DaliLite	idup_d1vmoa__3	forward	5.70000	1	0.88235	0.90000	0.96078	50	malidup	0.89109
+DaliLite	idup_d1wba___1	forward	3.70000	1	0.89796	0.89796	0.91837	49	malidup	0.89796
+DaliLite	idup_d1wba___2	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+DaliLite	idup_d1wba___3	swapped	2.30000	1	0.68293	0.68293	0.95122	41	malidup	0.68293
+DaliLite	idup_d1ycqa_	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+DaliLite	idup_d1yua_1	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+DaliLite	idup_d2bmia_	swapped	3.20000	1	0.67857	0.58462	0.67857	65	malidup	0.62810
+DaliLite	idup_d2bn2a_	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+DaliLite	idup_d2bs2c1	forward	2.70000	1	0.00000	0.00000	0.98113	71	malidup	0.00000
+DaliLite	idup_d2dri__	forward	10.60000	1	0.92982	0.92174	0.95614	115	malidup	0.92576
+DaliLite	idup_d2g3pa1	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+DaliLite	idup_d2gep_3	forward	9.70000	1	0.96154	0.81967	0.98077	122	malidup	0.88496
+DaliLite	idup_d2pspa1	forward	8.50000	1	1.00000	1.00000	1.00000	49	malidup	1.00000
+DaliLite	idup_d2up1a1	forward	14.40000	1	1.00000	0.98851	1.00000	87	malidup	0.99422
+DaliLite	idup_d3ezma_	forward	7.50000	1	0.98000	0.98000	1.00000	50	malidup	0.98000
+DaliLite	idup_d3pep__	swapped	5.10000	1	0.84416	0.68421	0.89610	95	malidup	0.75581
+DaliLite	idup_d4csma_	none	-inf	0	0.00000		0.00000	0	malidup	0.00000
+DaliLite	idup_d4proc1	forward	5.10000	1	0.90196	0.86792	0.90196	53	malidup	0.88462
+DaliLite	idup_d7acn_2	forward	9.30000	1	0.83871	0.75000	0.83871	104	malidup	0.79188
+DaliLite	idup_d8gep_1	forward	6.30000	1	0.76364	0.72414	0.94545	58	malidup	0.74336
+DaliLite	isam_d1a05a_d1rblm_	forward	2.90000	1	0.82609	0.90476	0.91304	63	malisam	0.86364
+DaliLite	isam_d1a2za_d1u9da_	forward	5.40000	1	0.98529	0.91781	0.98529	73	malisam	0.95035
+DaliLite	isam_d1a7j__d1kafa_	forward	4.80000	1	0.90741	0.87500	0.94444	56	malisam	0.89091
+DaliLite	isam_d1a7j__d2if1__	forward	4.60000	1	1.00000	0.95161	1.00000	62	malisam	0.97521
+DaliLite	isam_d1aa7a_d1qkra_	forward	5.20000	1	0.00000	0.00000	0.00000	83	malisam	0.00000
+DaliLite	isam_d1adja2d1drw_2	forward	4.50000	1	0.85915	0.83562	0.87324	73	malisam	0.84722
+DaliLite	isam_d1aora2d1dkza2	forward	2.40000	1	0.73770	0.71429	0.91803	63	malisam	0.72581
+DaliLite	isam_d1axn__d1sf9a_	forward	4.10000	1	0.95238	0.81633	0.97619	49	malisam	0.87912
+DaliLite	isam_d1b05a_d1lc0a2	forward	3.50000	1	0.95556	0.76786	0.95556	56	malisam	0.85149
+DaliLite	isam_d1b05a_d1nkia_	forward	5.90000	1	0.95652	0.84615	0.95652	52	malisam	0.89796
+DaliLite	isam_d1b0pa2d1k0da2	swapped	3.20000	1	0.97917	0.87037	1.00000	54	malisam	0.92157
+DaliLite	isam_d1b3qa2d1bia_2	none	-inf	0	0.00000		0.00000	0	malisam	0.00000
+DaliLite	isam_d1b62a2d1i6pa_	swapped	4.50000	1	0.82143	0.86792	0.92857	53	malisam	0.84404
+DaliLite	isam_d1b6ra1d1k8kd1	forward	3.70000	1	0.83871	0.85246	0.87097	61	malisam	0.84553
+DaliLite	isam_d1b6ra1d1v97a4	forward	4.90000	1	0.75410	0.68657	0.95082	67	malisam	0.71875
+DaliLite	isam_d1ce8a6d1di2a_	forward	3.30000	1	1.00000	0.95000	1.00000	40	malisam	0.97436
+DaliLite	isam_d1chma1d1g62a_	none	-inf	0	0.00000		0.00000	0	malisam	0.00000
+DaliLite	isam_d1cs1a_d1q8ia1	swapped	5.90000	1	0.96364	0.92982	0.96364	57	malisam	0.94643
+DaliLite	isam_d1d7ba_d1svb_2	forward	4.00000	1	0.92982	0.71622	0.92982	74	malisam	0.80916
+DaliLite	isam_d1dc1a_d1nf2a_	forward	5.30000	1	0.92727	0.85000	1.00000	60	malisam	0.88696
+DaliLite	isam_d1dc1a_d1rblm_	swapped	3.10000	1	0.70909	0.60000	0.94545	65	malisam	0.65000
+DaliLite	isam_d1dmza_d1hdha_	swapped	3.30000	1	0.86275	0.84615	0.92157	52	malisam	0.85437
+DaliLite	isam_d1ds1a_d1tig__	swapped	4.80000	1	0.88136	0.80000	0.94915	65	malisam	0.83871
+DaliLite	isam_d1dzka_d1qd1b2	swapped	2.30000	1	0.76190	0.77419	0.88889	62	malisam	0.76800
+DaliLite	isam_d1dzta_d1kpf__	forward	3.00000	1	0.95745	0.77586	0.97872	58	malisam	0.85714
+DaliLite	isam_d1e3pa3d1tis__	forward	4.60000	1	0.80000	0.72222	0.95385	72	malisam	0.75912
+DaliLite	isam_d1ecfa2d1unnc_	swapped	5.40000	1	0.56000	0.61765	0.90667	68	malisam	0.58741
+DaliLite	isam_d1efdn_d1d1ra_	none	-inf	0	0.00000		0.00000	0	malisam	0.00000
+DaliLite	isam_d1efdn_d1r0va3	forward	2.40000	1	0.97368	0.82222	1.00000	45	malisam	0.89157
+DaliLite	isam_d1eg3a1d1paqa_	swapped	3.10000	1	0.00000	0.00000	0.00000	46	malisam	0.00000
+DaliLite	isam_d1ert__d1jr3d2	swapped	5.10000	1	0.98113	0.91228	0.98113	57	malisam	0.94545
+DaliLite	isam_d1fbxa_d1o08a_	forward	3.80000	1	0.62264	0.66000	0.90566	50	malisam	0.64078
+DaliLite	isam_d1fy2a_d1qmha1	forward	3.60000	1	1.00000	0.87755	1.00000	49	malisam	0.93478
+DaliLite	isam_d1g99a1d1izna_	swapped	5.10000	1	0.70423	0.70423	0.94366	71	malisam	0.70423
+DaliLite	isam_d1gc5a_d1omha_	swapped	4.00000	1	0.68182	0.59211	0.95455	76	malisam	0.63380
+DaliLite	isam_d1gx3a_d1epaa_	forward	4.10000	1	0.00000	0.00000	0.12987	79	malisam	0.00000
+DaliLite	isam_d1gx3a_d1pbya5	swapped	4.70000	1	0.59756	0.59036	0.96341	83	malisam	0.59394
+DaliLite	isam_d1gxja_d1p5dx3	forward	2.50000	1	0.36957	0.31481	0.95652	54	malisam	0.34000
+DaliLite	isam_d1h0hb_d1hz6b_	forward	4.10000	1	0.68750	0.64706	1.00000	51	malisam	0.66667
+DaliLite	isam_d1h5wa_d2cbla2	forward	6.10000	1	0.82432	0.69318	0.97297	88	malisam	0.75309
+DaliLite	isam_d1h6da2d1kjka_	swapped	2.30000	1	0.00000	0.00000	0.74286	33	malisam	0.00000
+DaliLite	isam_d1hbnb2d1aisb2	forward	3.90000	1	0.00000	0.00000	0.74074	53	malisam	0.00000
+DaliLite	isam_d1hi9a_d1rpua_	forward	4.70000	1	0.98387	0.98387	1.00000	62	malisam	0.98387
+DaliLite	isam_d1htjf_d1nhua_	forward	3.80000	1	0.49231	0.45070	0.87692	71	malisam	0.47059
+DaliLite	isam_d1i9ea_d1mzka_	swapped	4.20000	1	0.96610	0.87692	0.96610	65	malisam	0.91935
+DaliLite	isam_d1i9ea_d1nppa1	forward	3.40000	1	0.98113	0.92857	0.98113	56	malisam	0.95413
+DaliLite	isam_d1ihoa_d1ep7a_	forward	3.30000	1	0.31250	0.33333	0.85417	45	malisam	0.32258
+DaliLite	isam_d1is8a_d1umwa1	none	-inf	0	0.00000		0.00000	0	malisam	0.00000
+DaliLite	isam_d1izna_d1gkza1	swapped	4.20000	1	0.22807	0.19697	0.98246	66	malisam	0.21138
+DaliLite	isam_d1izna_d1keka2	swapped	4.00000	1	0.00000	0.00000	0.82540	56	malisam	0.00000
+DaliLite	isam_d1izna_d2gsca_	forward	4.70000	1	0.92063	0.86567	0.98413	67	malisam	0.89231
+DaliLite	isam_d1j22a_d1m2aa_	forward	4.40000	1	0.94643	0.94643	0.98214	56	malisam	0.94643
+DaliLite	isam_d1jdbc2d1r9ca_	forward	3.70000	1	0.56098	0.43396	1.00000	53	malisam	0.48936
+DaliLite	isam_d1jnwa_d1ew4a_	swapped	3.60000	1	0.84483	0.83051	0.91379	59	malisam	0.83761
+DaliLite	isam_d1k2fa_d1svb_2	swapped	5.00000	1	0.87500	0.85135	0.94444	74	malisam	0.86301
+DaliLite	isam_d1k9ka_d1abv__	forward	4.30000	1	0.95588	0.92857	0.95588	70	malisam	0.94203
+DaliLite	isam_d1knza_d1rp3a3	swapped	5.50000	1	0.60563	0.57333	1.00000	75	malisam	0.58904
+DaliLite	isam_d1knza_d1vola1	forward	4.70000	1	0.50746	0.52308	0.91045	65	malisam	0.51515
+DaliLite	isam_d1l6ra_d1ir6a_	forward	4.50000	1	0.00000	0.00000	0.98077	56	malisam	0.00000
+DaliLite	isam_d1l6ra_d1nrva_	swapped	3.70000	1	0.98039	0.89286	1.00000	56	malisam	0.93458
+DaliLite	isam_d1lci__d1lla_1	swapped	3.80000	1	1.00000	0.91837	1.00000	49	malisam	0.95745
+DaliLite	isam_d1lq7a_d1gqea_	forward	7.90000	1	0.98361	0.96774	1.00000	62	malisam	0.97561
+DaliLite	isam_d1lwda_d1a5t_1	swapped	5.30000	1	0.00000	0.00000	0.87500	73	malisam	0.00000
+DaliLite	isam_d1m9na2d1j27a_	forward	5.10000	1	0.50769	0.47826	0.95385	69	malisam	0.49254
+DaliLite	isam_d1miwa2d1gyfa_	none	-inf	0	0.00000		0.00000	0	malisam	0.00000
+DaliLite	isam_d1mk5a_d1efub2	forward	5.60000	1	0.00000	0.00000	0.86957	72	malisam	0.00000
+DaliLite	isam_d1mw5a_d1bco_1	none	-inf	0	0.00000		0.00000	0	malisam	0.00000
+DaliLite	isam_d1n00a_d1aa7a_	forward	4.30000	1	0.66667	0.64286	0.85185	56	malisam	0.65455
+DaliLite	isam_d1n7va_d1izna_	forward	3.40000	1	0.93103	0.88525	0.98276	61	malisam	0.90756
+DaliLite	isam_d1nf2a_d1ptma_	forward	4.60000	1	0.96154	0.96154	0.98077	52	malisam	0.96154
+DaliLite	isam_d1nkta3d1ldja1	swapped	4.40000	1	0.64000	0.65306	0.96000	49	malisam	0.64646
+DaliLite	isam_d1o02a_d1ihna_	forward	3.50000	1	0.93220	1.00000	0.93220	55	malisam	0.96491
+DaliLite	isam_d1o17d2d1ir6a_	forward	5.20000	1	0.95161	0.92188	0.98387	64	malisam	0.93651
+DaliLite	isam_d1o17d2d1jyra_	forward	4.60000	1	0.77419	0.75000	0.95161	64	malisam	0.76190
+DaliLite	isam_d1ogqa_d1fjgc1	none	-inf	0	0.00000		0.00000	0	malisam	0.00000
+DaliLite	isam_d1ogsa2d1dq3a4	forward	2.20000	1	1.00000	0.91111	1.00000	45	malisam	0.95349
+DaliLite	isam_d1ogsa2d1is1a_	forward	2.70000	1	0.97297	0.85714	0.97297	42	malisam	0.91139
+DaliLite	isam_d1oi2a_d1uw1a_	none	-inf	0	0.00000		0.00000	0	malisam	0.00000
+DaliLite	isam_d1okra_d1v9da_	forward	2.20000	1	0.24074	0.26531	0.66667	49	malisam	0.25243
+DaliLite	isam_d1omoa_d1i7b.1	swapped	5.40000	1	0.94030	0.82895	0.97015	76	malisam	0.88112
+DaliLite	isam_d1ovma1d1914_2	swapped	4.00000	1	0.96154	0.90909	1.00000	55	malisam	0.93458
+DaliLite	isam_d1p5gx1d1xppa_	forward	4.50000	1	0.90476	0.89062	0.92063	64	malisam	0.89764
+DaliLite	isam_d1pdz_1d1b66a_	swapped	3.70000	1	0.64179	0.55128	0.86567	78	malisam	0.59310
+DaliLite	isam_d1pdz_1d1irum_	forward	4.80000	1	0.00000	0.00000	0.87097	64	malisam	0.00000
+DaliLite	isam_d1piea1d1nxha_	forward	5.10000	1	0.77193	0.74576	0.91228	59	malisam	0.75862
+DaliLite	isam_d1piea1d1q0qa1	forward	5.90000	1	0.86792	0.74194	0.94340	62	malisam	0.80000
+DaliLite	isam_d1pqsa_d1i7la2	forward	3.70000	1	0.88235	0.83333	0.94118	54	malisam	0.85714
+DaliLite	isam_d1pqsa_d1poh__	forward	2.90000	1	0.78182	0.82692	0.78182	52	malisam	0.80374
+DaliLite	isam_d1ps6a_d1f9za_	forward	3.10000	1	0.95556	0.87755	0.95556	49	malisam	0.91489
+DaliLite	isam_d1qd1b1d1itwa_	swapped	3.40000	1	0.78723	0.55224	0.93617	67	malisam	0.64912
+DaliLite	isam_d1qd1b1d1n62c2	forward	2.80000	1	0.97619	0.83673	0.97619	49	malisam	0.90110
+DaliLite	isam_d1qh4a2d1ekga_	forward	4.20000	1	0.95833	0.66667	0.97917	69	malisam	0.78632
+DaliLite	isam_d1qnia1d1k4za_	none	-inf	0	0.00000		0.00000	0	malisam	0.00000
+DaliLite	isam_d1qo0d_d1hjp_1	forward	2.70000	1	0.50000	0.46154	0.91667	39	malisam	0.48000
+DaliLite	isam_d1qysa_d1i7b.1	forward	7.50000	1	0.93421	0.89873	0.93421	79	malisam	0.91613
+DaliLite	isam_d1r2ja2d1ecmb_	forward	4.80000	1	0.67164	0.65217	0.94030	69	malisam	0.66176
+DaliLite	isam_d1rwha2d1n67a2	swapped	2.20000	1	0.00000	0.00000	0.69014	68	malisam	0.00000
+DaliLite	isam_d1slca_d1sq9a_	forward	2.80000	1	0.00000	0.00000	0.76056	59	malisam	0.00000
+DaliLite	isam_d1smta_d1b7ta4	forward	2.90000	1	0.94231	0.71014	0.94231	69	malisam	0.80992
+DaliLite	isam_d1st6a2d1jqna_	swapped	8.30000	1	0.00000	0.00000	0.90526	99	malisam	0.00000
+DaliLite	isam_d1st6a8d1gvna_	forward	4.70000	1	0.90000	0.77143	0.98333	70	malisam	0.83077
+DaliLite	isam_d1st6a8d1r5id_	swapped	5.30000	1	0.94118	0.76190	0.98529	84	malisam	0.84211
+DaliLite	isam_d1tv8a_d1t3ea3	forward	5.60000	1	0.91667	0.81481	0.97222	81	malisam	0.86275
+DaliLite	isam_d1ukfa_d1gsa_2	forward	3.30000	1	0.73333	0.73333	0.90000	60	malisam	0.73333
+DaliLite	isam_d1uoua1d1fs1b1	forward	3.60000	1	0.24138	0.24561	0.86207	57	malisam	0.24348
+DaliLite	isam_d1ur3m_d1k87a1	forward	3.60000	1	0.78947	0.70312	0.98246	64	malisam	0.74380
+DaliLite	isam_d1uw1a_d1q9ua_	forward	3.00000	1	0.82051	0.52459	0.97436	61	malisam	0.64000
+DaliLite	isam_d1uyra1d1vkka_	forward	7.50000	1	0.80000	0.71579	0.92941	95	malisam	0.75556
+DaliLite	isam_d1uyrb1d1a79a1	forward	4.80000	1	0.60870	0.58333	0.89855	72	malisam	0.59574
+DaliLite	isam_d1vaoa2d1no5a_	forward	3.40000	1	0.38596	0.37931	0.87719	58	malisam	0.38261
+DaliLite	isam_d1vk3a3d1lbu_2	swapped	2.20000	1	0.71429	0.69767	0.92857	43	malisam	0.70588
+DaliLite	isam_d1vk3a3d1w2ia_	none	-inf	0	0.00000		0.00000	0	malisam	0.00000
+DaliLite	isam_d2csta_d1j4wa1	swapped	6.00000	1	0.86885	0.80303	0.98361	66	malisam	0.83465
+DaliLite	isam_d2gaw.1d1nppa1	none	-inf	0	0.00000		0.00000	0	malisam	0.00000
+DaliLite	isam_d2onea1d1hz6b_	swapped	3.40000	1	0.00000	0.00000	0.81250	55	malisam	0.00000
+DaliLite	isam_d3pmga1d1e8ca1	forward	4.90000	1	0.97674	0.84000	0.97674	50	malisam	0.90323
+DaliLite	isam_d6mhta_d1vm0b_	forward	5.00000	1	0.77143	0.71053	0.95714	76	malisam	0.73973

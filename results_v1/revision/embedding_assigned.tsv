@@ -1,0 +1,55 @@
+fpr	measure	tool	recall	search_lead	lo	hi
+0.001	pooled	via-align search	42.710	0.000	0.000	0.000
+0.001	pooled	via-align aligner	24.094	18.616	11.574	28.197
+0.001	pooled	LoL-align mode 0	29.281	13.429	6.004	23.578
+0.001	pooled	Foldseek	27.197	15.513	7.676	24.386
+0.001	pooled	US-align (mean TM)	25.791	16.919	7.733	27.773
+0.001	pooled	TM-Vec	14.653	28.057	18.067	42.597
+0.001	pooled	FoldExplorer	19.913	22.797	14.500	35.793
+0.001	pooled	Progres	17.234	25.476	14.170	44.355
+0.001	pooled	pLM-BLAST	19.404	23.306	14.527	36.461
+0.001	group mean	via-align search	54.479	0.000	0.000	0.000
+0.001	group mean	via-align aligner	35.221	19.257	11.977	29.042
+0.001	group mean	LoL-align mode 0	42.473	12.006	5.791	20.902
+0.001	group mean	Foldseek	36.500	17.979	10.728	26.616
+0.001	group mean	US-align (mean TM)	39.219	15.259	7.623	25.656
+0.001	group mean	TM-Vec	30.434	24.045	15.390	36.477
+0.001	group mean	FoldExplorer	30.407	24.072	14.043	36.483
+0.001	group mean	Progres	20.127	34.352	25.977	45.343
+0.001	group mean	pLM-BLAST	36.579	17.900	7.933	28.279
+0.005	pooled	via-align search	66.646	0.000	0.000	0.000
+0.005	pooled	via-align aligner	38.383	28.263	14.948	41.231
+0.005	pooled	LoL-align mode 0	48.297	18.349	11.312	27.271
+0.005	pooled	Foldseek	40.904	25.742	16.798	35.234
+0.005	pooled	US-align (mean TM)	42.989	23.658	14.652	32.314
+0.005	pooled	TM-Vec	29.596	37.050	21.273	54.516
+0.005	pooled	FoldExplorer	36.396	30.251	13.248	50.852
+0.005	pooled	Progres	31.051	35.596	24.892	47.269
+0.005	pooled	pLM-BLAST	31.960	34.687	25.129	43.127
+0.005	group mean	via-align search	69.943	0.000	0.000	0.000
+0.005	group mean	via-align aligner	51.783	18.160	11.122	25.111
+0.005	group mean	LoL-align mode 0	55.785	14.158	7.783	20.463
+0.005	group mean	Foldseek	49.068	20.875	13.986	27.451
+0.005	group mean	US-align (mean TM)	56.742	13.201	6.841	19.830
+0.005	group mean	TM-Vec	45.074	24.869	16.183	34.133
+0.005	group mean	FoldExplorer	47.864	22.078	12.879	32.456
+0.005	group mean	Progres	34.175	35.768	27.716	44.995
+0.005	group mean	pLM-BLAST	47.479	22.464	13.400	30.410
+0.010	pooled	via-align search	75.033	0.000	0.000	0.000
+0.010	pooled	via-align aligner	47.182	27.851	15.401	39.056
+0.010	pooled	LoL-align mode 0	55.957	19.076	12.198	25.798
+0.010	pooled	Foldseek	47.934	27.100	18.223	35.605
+0.010	pooled	US-align (mean TM)	50.818	24.215	15.814	31.635
+0.010	pooled	TM-Vec	40.698	34.335	18.156	51.135
+0.010	pooled	FoldExplorer	43.352	31.681	12.914	52.511
+0.010	pooled	Progres	38.844	36.190	27.489	43.813
+0.010	pooled	pLM-BLAST	38.020	37.014	28.397	43.637
+0.010	group mean	via-align search	74.608	0.000	0.000	0.000
+0.010	group mean	via-align aligner	57.905	16.703	8.933	22.384
+0.010	group mean	LoL-align mode 0	62.824	11.784	6.028	17.227
+0.010	group mean	Foldseek	54.190	20.418	13.963	26.015
+0.010	group mean	US-align (mean TM)	60.274	14.334	7.338	19.701
+0.010	group mean	TM-Vec	53.958	20.650	10.824	30.227
+0.010	group mean	FoldExplorer	54.837	19.771	10.925	27.816
+0.010	group mean	Progres	43.733	30.875	23.013	40.337
+0.010	group mean	pLM-BLAST	53.124	21.484	13.098	30.882

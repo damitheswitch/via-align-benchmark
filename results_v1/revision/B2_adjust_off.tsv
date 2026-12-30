@@ -1,0 +1,5 @@
+run	fpr	pooled	group_mean
+search, default list, adjustment on	0.00100	0.39836	0.58789
+search, default list, adjustment on	0.00250	0.53719	0.65874
+search, default list, adjustment off	0.00100	0.40004	0.59006
+search, default list, adjustment off	0.00250	0.53686	0.66011

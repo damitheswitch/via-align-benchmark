@@ -1,0 +1,7 @@
+VERSION identical
+atoms identical
+backbone identical
+chains.tsv identical
+dssp identical
+front identical
+index identical

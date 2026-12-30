@@ -1,0 +1,1 @@
+all-vs-all search table byte-identical to via_allvsall.tsv

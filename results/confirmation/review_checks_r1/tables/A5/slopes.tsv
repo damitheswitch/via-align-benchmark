@@ -1,0 +1,9 @@
+lead_over	model	points_per_tenfold_known	lo	hi
+LoL-align	no adjustment	7.982	4.276	12.087
+LoL-align	at equal similarity	5.430	1.774	9.623
+Foldseek	no adjustment	7.075	3.277	11.199
+Foldseek	at equal similarity	4.518	0.529	8.883
+US-align	no adjustment	12.828	9.219	17.304
+US-align	at equal similarity	8.410	4.992	13.153
+via aligner	no adjustment	11.386	7.020	14.946
+via aligner	at equal similarity	7.966	3.601	11.681

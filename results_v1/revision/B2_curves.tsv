@@ -1,0 +1,855 @@
+tool	fpr	pooled	group_mean
+VIA search (score+Z)	0.000100	0.039711	0.096925
+VIA search (score+Z)	0.000108	0.042153	0.098290
+VIA search (score+Z)	0.000117	0.049531	0.114328
+VIA search (score+Z)	0.000126	0.058374	0.124840
+VIA search (score+Z)	0.000136	0.065426	0.136091
+VIA search (score+Z)	0.000147	0.078609	0.162122
+VIA search (score+Z)	0.000158	0.089947	0.174998
+VIA search (score+Z)	0.000171	0.099712	0.198873
+VIA search (score+Z)	0.000185	0.113980	0.223679
+VIA search (score+Z)	0.000200	0.123691	0.256757
+VIA search (score+Z)	0.000215	0.133945	0.275187
+VIA search (score+Z)	0.000233	0.152932	0.314159
+VIA search (score+Z)	0.000251	0.171377	0.352798
+VIA search (score+Z)	0.000271	0.193403	0.405376
+VIA search (score+Z)	0.000293	0.229859	0.465470
+VIA search (score+Z)	0.000316	0.250258	0.485702
+VIA search (score+Z)	0.000341	0.264309	0.491406
+VIA search (score+Z)	0.000369	0.274074	0.499356
+VIA search (score+Z)	0.000398	0.285358	0.506491
+VIA search (score+Z)	0.000430	0.294689	0.511922
+VIA search (score+Z)	0.000464	0.303911	0.526191
+VIA search (score+Z)	0.000501	0.313243	0.528770
+VIA search (score+Z)	0.000541	0.326534	0.534251
+VIA search (score+Z)	0.000584	0.335485	0.542102
+VIA search (score+Z)	0.000631	0.341236	0.543181
+VIA search (score+Z)	0.000681	0.351977	0.550616
+VIA search (score+Z)	0.000736	0.361743	0.556179
+VIA search (score+Z)	0.000794	0.370640	0.563958
+VIA search (score+Z)	0.000858	0.380567	0.567632
+VIA search (score+Z)	0.000926	0.388759	0.573612
+VIA search (score+Z)	0.001000	0.397439	0.587137
+VIA search (score+Z)	0.001080	0.407204	0.589486
+VIA search (score+Z)	0.001166	0.416807	0.598241
+VIA search (score+Z)	0.001259	0.426843	0.606377
+VIA search (score+Z)	0.001359	0.436608	0.610263
+VIA search (score+Z)	0.001468	0.447296	0.620005
+VIA search (score+Z)	0.001585	0.457874	0.626017
+VIA search (score+Z)	0.001711	0.469267	0.635694
+VIA search (score+Z)	0.001848	0.481690	0.642831
+VIA search (score+Z)	0.001995	0.495416	0.647262
+VIA search (score+Z)	0.002154	0.506863	0.650113
+VIA search (score+Z)	0.002326	0.520480	0.657006
+VIA search (score+Z)	0.002512	0.532198	0.659117
+VIA search (score+Z)	0.002712	0.545489	0.664688
+VIA search (score+Z)	0.002929	0.556719	0.667559
+VIA search (score+Z)	0.003162	0.569359	0.671654
+VIA search (score+Z)	0.003415	0.581240	0.674834
+VIA search (score+Z)	0.003687	0.595725	0.683831
+VIA search (score+Z)	0.003981	0.608148	0.686715
+VIA search (score+Z)	0.004299	0.620572	0.689735
+VIA search (score+Z)	0.004642	0.632670	0.693315
+VIA search (score+Z)	0.005012	0.645473	0.695179
+VIA search (score+Z)	0.005412	0.657950	0.697094
+VIA search (score+Z)	0.005843	0.668801	0.704260
+VIA search (score+Z)	0.006310	0.680356	0.705510
+VIA search (score+Z)	0.006813	0.690067	0.707865
+VIA search (score+Z)	0.007356	0.701134	0.709292
+VIA search (score+Z)	0.007943	0.711333	0.710693
+VIA search (score+Z)	0.008577	0.720447	0.713691
+VIA search (score+Z)	0.009261	0.728802	0.721774
+VIA search (score+Z)	0.010000	0.737102	0.723283
+VIA aligner (Z)	0.000100	0.050616	0.133065
+VIA aligner (Z)	0.000108	0.056041	0.140491
+VIA aligner (Z)	0.000117	0.063202	0.149827
+VIA aligner (Z)	0.000126	0.070254	0.159993
+VIA aligner (Z)	0.000136	0.074486	0.163710
+VIA aligner (Z)	0.000147	0.083437	0.185987
+VIA aligner (Z)	0.000158	0.091358	0.202134
+VIA aligner (Z)	0.000171	0.096946	0.214695
+VIA aligner (Z)	0.000185	0.102913	0.218344
+VIA aligner (Z)	0.000200	0.111593	0.242114
+VIA aligner (Z)	0.000215	0.117832	0.246679
+VIA aligner (Z)	0.000233	0.124885	0.255844
+VIA aligner (Z)	0.000251	0.129171	0.259176
+VIA aligner (Z)	0.000271	0.133728	0.274902
+VIA aligner (Z)	0.000293	0.138339	0.287664
+VIA aligner (Z)	0.000316	0.142353	0.294962
+VIA aligner (Z)	0.000341	0.147453	0.297574
+VIA aligner (Z)	0.000369	0.153095	0.319469
+VIA aligner (Z)	0.000398	0.158195	0.326997
+VIA aligner (Z)	0.000430	0.160799	0.331860
+VIA aligner (Z)	0.000464	0.165681	0.346799
+VIA aligner (Z)	0.000501	0.170781	0.356701
+VIA aligner (Z)	0.000541	0.175826	0.358891
+VIA aligner (Z)	0.000584	0.180654	0.369794
+VIA aligner (Z)	0.000631	0.184235	0.377906
+VIA aligner (Z)	0.000681	0.188358	0.379413
+VIA aligner (Z)	0.000736	0.193349	0.384600
+VIA aligner (Z)	0.000794	0.198123	0.388162
+VIA aligner (Z)	0.000858	0.204470	0.394069
+VIA aligner (Z)	0.000926	0.208159	0.397581
+VIA aligner (Z)	0.001000	0.212988	0.412240
+VIA aligner (Z)	0.001080	0.216894	0.415563
+VIA aligner (Z)	0.001166	0.222319	0.418040
+VIA aligner (Z)	0.001259	0.228178	0.423109
+VIA aligner (Z)	0.001359	0.232409	0.427479
+VIA aligner (Z)	0.001468	0.237292	0.432909
+VIA aligner (Z)	0.001585	0.242880	0.445960
+VIA aligner (Z)	0.001711	0.247979	0.449922
+VIA aligner (Z)	0.001848	0.254381	0.452379
+VIA aligner (Z)	0.001995	0.261379	0.462874
+VIA aligner (Z)	0.002154	0.267943	0.470587
+VIA aligner (Z)	0.002326	0.275647	0.478166
+VIA aligner (Z)	0.002512	0.281994	0.491842
+VIA aligner (Z)	0.002712	0.288721	0.502107
+VIA aligner (Z)	0.002929	0.295503	0.505207
+VIA aligner (Z)	0.003162	0.302013	0.506680
+VIA aligner (Z)	0.003415	0.309228	0.509079
+VIA aligner (Z)	0.003687	0.316715	0.519377
+VIA aligner (Z)	0.003981	0.324310	0.526637
+VIA aligner (Z)	0.004299	0.331308	0.537719
+VIA aligner (Z)	0.004642	0.339500	0.544382
+VIA aligner (Z)	0.005012	0.348831	0.553480
+VIA aligner (Z)	0.005412	0.358216	0.564175
+VIA aligner (Z)	0.005843	0.367927	0.568453
+VIA aligner (Z)	0.006310	0.377095	0.572791
+VIA aligner (Z)	0.006813	0.386481	0.579245
+VIA aligner (Z)	0.007356	0.394835	0.585034
+VIA aligner (Z)	0.007943	0.403732	0.589977
+VIA aligner (Z)	0.008577	0.413226	0.594773
+VIA aligner (Z)	0.009261	0.425812	0.603759
+VIA aligner (Z)	0.010000	0.434818	0.607473
+Foldseek (bits)	0.000100	0.051484	0.113075
+Foldseek (bits)	0.000108	0.056909	0.119174
+Foldseek (bits)	0.000117	0.062876	0.124693
+Foldseek (bits)	0.000126	0.067813	0.135332
+Foldseek (bits)	0.000136	0.078121	0.168644
+Foldseek (bits)	0.000147	0.089242	0.202802
+Foldseek (bits)	0.000158	0.096403	0.208018
+Foldseek (bits)	0.000171	0.110834	0.257639
+Foldseek (bits)	0.000185	0.121738	0.268440
+Foldseek (bits)	0.000200	0.129605	0.278774
+Foldseek (bits)	0.000215	0.137579	0.296625
+Foldseek (bits)	0.000233	0.146097	0.312433
+Foldseek (bits)	0.000251	0.149406	0.321654
+Foldseek (bits)	0.000271	0.160365	0.340048
+Foldseek (bits)	0.000293	0.164867	0.342882
+Foldseek (bits)	0.000316	0.173059	0.350598
+Foldseek (bits)	0.000341	0.177019	0.355898
+Foldseek (bits)	0.000369	0.186025	0.364541
+Foldseek (bits)	0.000398	0.190691	0.369163
+Foldseek (bits)	0.000430	0.194325	0.373337
+Foldseek (bits)	0.000464	0.200022	0.382242
+Foldseek (bits)	0.000501	0.205935	0.384840
+Foldseek (bits)	0.000541	0.211089	0.386490
+Foldseek (bits)	0.000584	0.217382	0.396297
+Foldseek (bits)	0.000631	0.224217	0.405726
+Foldseek (bits)	0.000681	0.230619	0.415301
+Foldseek (bits)	0.000736	0.237889	0.417911
+Foldseek (bits)	0.000794	0.244833	0.422109
+Foldseek (bits)	0.000858	0.251560	0.427917
+Foldseek (bits)	0.000926	0.251560	0.427917
+Foldseek (bits)	0.001000	0.259209	0.433549
+Foldseek (bits)	0.001080	0.259209	0.433549
+Foldseek (bits)	0.001166	0.268052	0.442223
+Foldseek (bits)	0.001259	0.279010	0.448005
+Foldseek (bits)	0.001359	0.279010	0.448005
+Foldseek (bits)	0.001468	0.287908	0.457281
+Foldseek (bits)	0.001585	0.298486	0.467661
+Foldseek (bits)	0.001711	0.298486	0.467661
+Foldseek (bits)	0.001848	0.307818	0.474694
+Foldseek (bits)	0.001995	0.307818	0.474694
+Foldseek (bits)	0.002154	0.317583	0.477154
+Foldseek (bits)	0.002326	0.317583	0.477154
+Foldseek (bits)	0.002512	0.328324	0.483546
+Foldseek (bits)	0.002712	0.328324	0.483546
+Foldseek (bits)	0.002929	0.340097	0.496853
+Foldseek (bits)	0.003162	0.340097	0.496853
+Foldseek (bits)	0.003415	0.353551	0.505168
+Foldseek (bits)	0.003687	0.353551	0.505168
+Foldseek (bits)	0.003981	0.366462	0.517590
+Foldseek (bits)	0.004299	0.366462	0.517590
+Foldseek (bits)	0.004642	0.381164	0.532622
+Foldseek (bits)	0.005012	0.381164	0.532622
+Foldseek (bits)	0.005412	0.396571	0.539238
+Foldseek (bits)	0.005843	0.396571	0.539238
+Foldseek (bits)	0.006310	0.413606	0.543622
+Foldseek (bits)	0.006813	0.413606	0.543622
+Foldseek (bits)	0.007356	0.413606	0.543622
+Foldseek (bits)	0.007943	0.431509	0.561692
+Foldseek (bits)	0.008577	0.431509	0.561692
+Foldseek (bits)	0.009261	0.447513	0.568551
+Foldseek (bits)	0.010000	0.447513	0.568551
+Foldseek iterative 0 (bits)	0.000100	0.052460	0.133411
+Foldseek iterative 0 (bits)	0.000108	0.057180	0.135172
+Foldseek iterative 0 (bits)	0.000117	0.064558	0.149563
+Foldseek iterative 0 (bits)	0.000126	0.072370	0.170369
+Foldseek iterative 0 (bits)	0.000136	0.077199	0.179522
+Foldseek iterative 0 (bits)	0.000147	0.084522	0.196652
+Foldseek iterative 0 (bits)	0.000158	0.091955	0.208023
+Foldseek iterative 0 (bits)	0.000171	0.100255	0.228586
+Foldseek iterative 0 (bits)	0.000185	0.106874	0.240820
+Foldseek iterative 0 (bits)	0.000200	0.118971	0.262268
+Foldseek iterative 0 (bits)	0.000215	0.127706	0.290180
+Foldseek iterative 0 (bits)	0.000233	0.138339	0.311537
+Foldseek iterative 0 (bits)	0.000251	0.145500	0.315992
+Foldseek iterative 0 (bits)	0.000271	0.151901	0.320908
+Foldseek iterative 0 (bits)	0.000293	0.159714	0.330023
+Foldseek iterative 0 (bits)	0.000316	0.165084	0.338576
+Foldseek iterative 0 (bits)	0.000341	0.171215	0.341269
+Foldseek iterative 0 (bits)	0.000369	0.177833	0.343217
+Foldseek iterative 0 (bits)	0.000398	0.184886	0.348629
+Foldseek iterative 0 (bits)	0.000430	0.190745	0.350683
+Foldseek iterative 0 (bits)	0.000464	0.197852	0.358556
+Foldseek iterative 0 (bits)	0.000501	0.205447	0.360492
+Foldseek iterative 0 (bits)	0.000541	0.214941	0.369698
+Foldseek iterative 0 (bits)	0.000584	0.221559	0.373362
+Foldseek iterative 0 (bits)	0.000631	0.232301	0.387584
+Foldseek iterative 0 (bits)	0.000681	0.238106	0.391199
+Foldseek iterative 0 (bits)	0.000736	0.248033	0.398689
+Foldseek iterative 0 (bits)	0.000794	0.254977	0.402349
+Foldseek iterative 0 (bits)	0.000858	0.266641	0.409584
+Foldseek iterative 0 (bits)	0.000926	0.276461	0.419595
+Foldseek iterative 0 (bits)	0.001000	0.282645	0.421739
+Foldseek iterative 0 (bits)	0.001080	0.294526	0.425510
+Foldseek iterative 0 (bits)	0.001166	0.300168	0.428282
+Foldseek iterative 0 (bits)	0.001259	0.306949	0.433279
+Foldseek iterative 0 (bits)	0.001359	0.313297	0.437652
+Foldseek iterative 0 (bits)	0.001468	0.319264	0.441567
+Foldseek iterative 0 (bits)	0.001585	0.326317	0.443925
+Foldseek iterative 0 (bits)	0.001711	0.334780	0.447852
+Foldseek iterative 0 (bits)	0.001848	0.342104	0.449590
+Foldseek iterative 0 (bits)	0.001995	0.349428	0.451069
+Foldseek iterative 0 (bits)	0.002154	0.357131	0.452506
+Foldseek iterative 0 (bits)	0.002326	0.367439	0.455908
+Foldseek iterative 0 (bits)	0.002512	0.377475	0.461868
+Foldseek iterative 0 (bits)	0.002712	0.377475	0.461868
+Foldseek iterative 0 (bits)	0.002929	0.387512	0.473638
+Foldseek iterative 0 (bits)	0.003162	0.395486	0.475705
+Foldseek iterative 0 (bits)	0.003415	0.395486	0.475705
+Foldseek iterative 0 (bits)	0.003687	0.405414	0.494413
+Foldseek iterative 0 (bits)	0.003981	0.416536	0.502420
+Foldseek iterative 0 (bits)	0.004299	0.416536	0.502420
+Foldseek iterative 0 (bits)	0.004642	0.427440	0.509423
+Foldseek iterative 0 (bits)	0.005012	0.438887	0.519120
+Foldseek iterative 0 (bits)	0.005412	0.438887	0.519120
+Foldseek iterative 0 (bits)	0.005843	0.449845	0.520911
+Foldseek iterative 0 (bits)	0.006310	0.449845	0.520911
+Foldseek iterative 0 (bits)	0.006813	0.460912	0.531028
+Foldseek iterative 0 (bits)	0.007356	0.472685	0.537453
+Foldseek iterative 0 (bits)	0.007943	0.472685	0.537453
+Foldseek iterative 0 (bits)	0.008577	0.485054	0.547170
+Foldseek iterative 0 (bits)	0.009261	0.485054	0.547170
+Foldseek iterative 0 (bits)	0.010000	0.496772	0.549756
+Foldseek iterative 3 (bits)	0.000100	0.061195	0.103468
+Foldseek iterative 3 (bits)	0.000108	0.066240	0.115072
+Foldseek iterative 3 (bits)	0.000117	0.070905	0.117155
+Foldseek iterative 3 (bits)	0.000126	0.075245	0.122382
+Foldseek iterative 3 (bits)	0.000136	0.079260	0.127179
+Foldseek iterative 3 (bits)	0.000147	0.084956	0.130118
+Foldseek iterative 3 (bits)	0.000158	0.089676	0.136626
+Foldseek iterative 3 (bits)	0.000171	0.099278	0.145457
+Foldseek iterative 3 (bits)	0.000185	0.110942	0.153982
+Foldseek iterative 3 (bits)	0.000200	0.122335	0.175277
+Foldseek iterative 3 (bits)	0.000215	0.130418	0.208252
+Foldseek iterative 3 (bits)	0.000233	0.146205	0.229419
+Foldseek iterative 3 (bits)	0.000251	0.166603	0.263252
+Foldseek iterative 3 (bits)	0.000271	0.179841	0.302187
+Foldseek iterative 3 (bits)	0.000293	0.188249	0.315744
+Foldseek iterative 3 (bits)	0.000316	0.198177	0.324256
+Foldseek iterative 3 (bits)	0.000341	0.204850	0.336702
+Foldseek iterative 3 (bits)	0.000369	0.215375	0.346035
+Foldseek iterative 3 (bits)	0.000398	0.224489	0.353094
+Foldseek iterative 3 (bits)	0.000430	0.228720	0.357349
+Foldseek iterative 3 (bits)	0.000464	0.236532	0.361493
+Foldseek iterative 3 (bits)	0.000501	0.241632	0.366332
+Foldseek iterative 3 (bits)	0.000541	0.246894	0.374946
+Foldseek iterative 3 (bits)	0.000584	0.253675	0.380002
+Foldseek iterative 3 (bits)	0.000631	0.259860	0.383691
+Foldseek iterative 3 (bits)	0.000681	0.265665	0.388341
+Foldseek iterative 3 (bits)	0.000736	0.272121	0.391652
+Foldseek iterative 3 (bits)	0.000794	0.277600	0.392857
+Foldseek iterative 3 (bits)	0.000858	0.277600	0.392857
+Foldseek iterative 3 (bits)	0.000926	0.283459	0.396817
+Foldseek iterative 3 (bits)	0.001000	0.289210	0.400505
+Foldseek iterative 3 (bits)	0.001080	0.296045	0.410857
+Foldseek iterative 3 (bits)	0.001166	0.304400	0.417335
+Foldseek iterative 3 (bits)	0.001259	0.304400	0.417335
+Foldseek iterative 3 (bits)	0.001359	0.313460	0.423880
+Foldseek iterative 3 (bits)	0.001468	0.321814	0.430990
+Foldseek iterative 3 (bits)	0.001585	0.321814	0.430990
+Foldseek iterative 3 (bits)	0.001711	0.330711	0.437188
+Foldseek iterative 3 (bits)	0.001848	0.330711	0.437188
+Foldseek iterative 3 (bits)	0.001995	0.338740	0.449092
+Foldseek iterative 3 (bits)	0.002154	0.347149	0.451118
+Foldseek iterative 3 (bits)	0.002326	0.347149	0.451118
+Foldseek iterative 3 (bits)	0.002512	0.357565	0.467172
+Foldseek iterative 3 (bits)	0.002712	0.357565	0.467172
+Foldseek iterative 3 (bits)	0.002929	0.367927	0.475203
+Foldseek iterative 3 (bits)	0.003162	0.378180	0.478155
+Foldseek iterative 3 (bits)	0.003415	0.378180	0.478155
+Foldseek iterative 3 (bits)	0.003687	0.389465	0.486213
+Foldseek iterative 3 (bits)	0.003981	0.389465	0.486213
+Foldseek iterative 3 (bits)	0.004299	0.400206	0.491996
+Foldseek iterative 3 (bits)	0.004642	0.400206	0.491996
+Foldseek iterative 3 (bits)	0.005012	0.411599	0.504493
+Foldseek iterative 3 (bits)	0.005412	0.411599	0.504493
+Foldseek iterative 3 (bits)	0.005843	0.422883	0.509981
+Foldseek iterative 3 (bits)	0.006310	0.422883	0.509981
+Foldseek iterative 3 (bits)	0.006813	0.434438	0.518290
+Foldseek iterative 3 (bits)	0.007356	0.434438	0.518290
+Foldseek iterative 3 (bits)	0.007943	0.446590	0.532219
+Foldseek iterative 3 (bits)	0.008577	0.446590	0.532219
+Foldseek iterative 3 (bits)	0.009261	0.460207	0.542272
+Foldseek iterative 3 (bits)	0.010000	0.460207	0.542272
+Foldseek TM mode (mean TM, weaker direction)	0.000100	0.060381	0.202308
+Foldseek TM mode (mean TM, weaker direction)	0.000108	0.063310	0.206476
+Foldseek TM mode (mean TM, weaker direction)	0.000117	0.066945	0.215284
+Foldseek TM mode (mean TM, weaker direction)	0.000126	0.068681	0.215751
+Foldseek TM mode (mean TM, weaker direction)	0.000136	0.074594	0.239755
+Foldseek TM mode (mean TM, weaker direction)	0.000147	0.080399	0.251672
+Foldseek TM mode (mean TM, weaker direction)	0.000158	0.083546	0.257140
+Foldseek TM mode (mean TM, weaker direction)	0.000171	0.089730	0.270890
+Foldseek TM mode (mean TM, weaker direction)	0.000185	0.092985	0.278513
+Foldseek TM mode (mean TM, weaker direction)	0.000200	0.099333	0.282016
+Foldseek TM mode (mean TM, weaker direction)	0.000215	0.104812	0.290724
+Foldseek TM mode (mean TM, weaker direction)	0.000233	0.109857	0.295024
+Foldseek TM mode (mean TM, weaker direction)	0.000251	0.114252	0.297086
+Foldseek TM mode (mean TM, weaker direction)	0.000271	0.119568	0.307847
+Foldseek TM mode (mean TM, weaker direction)	0.000293	0.124017	0.319369
+Foldseek TM mode (mean TM, weaker direction)	0.000316	0.128411	0.321154
+Foldseek TM mode (mean TM, weaker direction)	0.000341	0.134813	0.327929
+Foldseek TM mode (mean TM, weaker direction)	0.000369	0.140889	0.338064
+Foldseek TM mode (mean TM, weaker direction)	0.000398	0.149569	0.348562
+Foldseek TM mode (mean TM, weaker direction)	0.000430	0.156350	0.356527
+Foldseek TM mode (mean TM, weaker direction)	0.000464	0.160799	0.362479
+Foldseek TM mode (mean TM, weaker direction)	0.000501	0.170238	0.369307
+Foldseek TM mode (mean TM, weaker direction)	0.000541	0.178267	0.385755
+Foldseek TM mode (mean TM, weaker direction)	0.000584	0.183855	0.389986
+Foldseek TM mode (mean TM, weaker direction)	0.000631	0.191776	0.396363
+Foldseek TM mode (mean TM, weaker direction)	0.000681	0.198774	0.401405
+Foldseek TM mode (mean TM, weaker direction)	0.000736	0.205610	0.406986
+Foldseek TM mode (mean TM, weaker direction)	0.000794	0.213042	0.409809
+Foldseek TM mode (mean TM, weaker direction)	0.000858	0.219281	0.428171
+Foldseek TM mode (mean TM, weaker direction)	0.000926	0.226333	0.434705
+Foldseek TM mode (mean TM, weaker direction)	0.001000	0.233277	0.437607
+Foldseek TM mode (mean TM, weaker direction)	0.001080	0.240059	0.440188
+Foldseek TM mode (mean TM, weaker direction)	0.001166	0.247925	0.445441
+Foldseek TM mode (mean TM, weaker direction)	0.001259	0.255411	0.447470
+Foldseek TM mode (mean TM, weaker direction)	0.001359	0.261867	0.450751
+Foldseek TM mode (mean TM, weaker direction)	0.001468	0.271470	0.457195
+Foldseek TM mode (mean TM, weaker direction)	0.001585	0.278034	0.461381
+Foldseek TM mode (mean TM, weaker direction)	0.001711	0.286334	0.464748
+Foldseek TM mode (mean TM, weaker direction)	0.001848	0.293278	0.468537
+Foldseek TM mode (mean TM, weaker direction)	0.001995	0.300114	0.477568
+Foldseek TM mode (mean TM, weaker direction)	0.002154	0.308469	0.490844
+Foldseek TM mode (mean TM, weaker direction)	0.002326	0.315467	0.500536
+Foldseek TM mode (mean TM, weaker direction)	0.002512	0.323930	0.514339
+Foldseek TM mode (mean TM, weaker direction)	0.002712	0.330982	0.516509
+Foldseek TM mode (mean TM, weaker direction)	0.002929	0.338523	0.530484
+Foldseek TM mode (mean TM, weaker direction)	0.003162	0.346498	0.543099
+Foldseek TM mode (mean TM, weaker direction)	0.003415	0.353713	0.548749
+Foldseek TM mode (mean TM, weaker direction)	0.003687	0.362773	0.557554
+Foldseek TM mode (mean TM, weaker direction)	0.003981	0.370151	0.561733
+Foldseek TM mode (mean TM, weaker direction)	0.004299	0.378452	0.570132
+Foldseek TM mode (mean TM, weaker direction)	0.004642	0.385993	0.576194
+Foldseek TM mode (mean TM, weaker direction)	0.005012	0.394347	0.583865
+Foldseek TM mode (mean TM, weaker direction)	0.005412	0.402213	0.586314
+Foldseek TM mode (mean TM, weaker direction)	0.005843	0.410134	0.588451
+Foldseek TM mode (mean TM, weaker direction)	0.006310	0.417458	0.596880
+Foldseek TM mode (mean TM, weaker direction)	0.006813	0.425595	0.598375
+Foldseek TM mode (mean TM, weaker direction)	0.007356	0.433136	0.601552
+Foldseek TM mode (mean TM, weaker direction)	0.007943	0.441437	0.603963
+Foldseek TM mode (mean TM, weaker direction)	0.008577	0.449900	0.612675
+Foldseek TM mode (mean TM, weaker direction)	0.009261	0.458688	0.615463
+Foldseek TM mode (mean TM, weaker direction)	0.010000	0.466934	0.621133
+LoL-align mode 0 (bits)	0.000100	0.040200	0.093454
+LoL-align mode 0 (bits)	0.000108	0.040200	0.093454
+LoL-align mode 0 (bits)	0.000117	0.061954	0.147549
+LoL-align mode 0 (bits)	0.000126	0.061954	0.147549
+LoL-align mode 0 (bits)	0.000136	0.076547	0.180504
+LoL-align mode 0 (bits)	0.000147	0.076547	0.180504
+LoL-align mode 0 (bits)	0.000158	0.086584	0.208189
+LoL-align mode 0 (bits)	0.000171	0.093908	0.218486
+LoL-align mode 0 (bits)	0.000185	0.100418	0.232032
+LoL-align mode 0 (bits)	0.000200	0.105951	0.246445
+LoL-align mode 0 (bits)	0.000215	0.116422	0.271228
+LoL-align mode 0 (bits)	0.000233	0.121141	0.280445
+LoL-align mode 0 (bits)	0.000251	0.128031	0.299743
+LoL-align mode 0 (bits)	0.000271	0.136169	0.336318
+LoL-align mode 0 (bits)	0.000293	0.141431	0.340932
+LoL-align mode 0 (bits)	0.000316	0.151088	0.356367
+LoL-align mode 0 (bits)	0.000341	0.157598	0.362609
+LoL-align mode 0 (bits)	0.000369	0.164650	0.370905
+LoL-align mode 0 (bits)	0.000398	0.170455	0.376631
+LoL-align mode 0 (bits)	0.000430	0.180600	0.387341
+LoL-align mode 0 (bits)	0.000464	0.185700	0.397960
+LoL-align mode 0 (bits)	0.000501	0.195465	0.403165
+LoL-align mode 0 (bits)	0.000541	0.201703	0.407334
+LoL-align mode 0 (bits)	0.000584	0.207780	0.416966
+LoL-align mode 0 (bits)	0.000631	0.214724	0.421514
+LoL-align mode 0 (bits)	0.000681	0.221776	0.429454
+LoL-align mode 0 (bits)	0.000736	0.226767	0.431893
+LoL-align mode 0 (bits)	0.000794	0.236478	0.437073
+LoL-align mode 0 (bits)	0.000858	0.243314	0.442414
+LoL-align mode 0 (bits)	0.000926	0.250909	0.450674
+LoL-align mode 0 (bits)	0.001000	0.258829	0.456534
+LoL-align mode 0 (bits)	0.001080	0.265285	0.467569
+LoL-align mode 0 (bits)	0.001166	0.273260	0.471794
+LoL-align mode 0 (bits)	0.001259	0.281072	0.476900
+LoL-align mode 0 (bits)	0.001359	0.289589	0.480388
+LoL-align mode 0 (bits)	0.001468	0.298486	0.488121
+LoL-align mode 0 (bits)	0.001585	0.308143	0.492766
+LoL-align mode 0 (bits)	0.001711	0.316932	0.494292
+LoL-align mode 0 (bits)	0.001848	0.324961	0.502140
+LoL-align mode 0 (bits)	0.001995	0.333858	0.508591
+LoL-align mode 0 (bits)	0.002154	0.341833	0.513392
+LoL-align mode 0 (bits)	0.002326	0.349699	0.516811
+LoL-align mode 0 (bits)	0.002512	0.359627	0.525016
+LoL-align mode 0 (bits)	0.002712	0.369283	0.527701
+LoL-align mode 0 (bits)	0.002929	0.379157	0.530822
+LoL-align mode 0 (bits)	0.003162	0.388434	0.537319
+LoL-align mode 0 (bits)	0.003415	0.397439	0.544484
+LoL-align mode 0 (bits)	0.003687	0.406011	0.555996
+LoL-align mode 0 (bits)	0.003981	0.414908	0.564032
+LoL-align mode 0 (bits)	0.004299	0.425216	0.565722
+LoL-align mode 0 (bits)	0.004642	0.435252	0.570950
+LoL-align mode 0 (bits)	0.005012	0.443878	0.580367
+LoL-align mode 0 (bits)	0.005412	0.452341	0.585561
+LoL-align mode 0 (bits)	0.005843	0.461238	0.588473
+LoL-align mode 0 (bits)	0.006310	0.469538	0.592071
+LoL-align mode 0 (bits)	0.006813	0.478490	0.599959
+LoL-align mode 0 (bits)	0.007356	0.486844	0.606690
+LoL-align mode 0 (bits)	0.007943	0.495850	0.616388
+LoL-align mode 0 (bits)	0.008577	0.505018	0.629444
+LoL-align mode 0 (bits)	0.009261	0.514024	0.638509
+LoL-align mode 0 (bits)	0.010000	0.522704	0.641723
+LoL-align mode 1 (bits)	0.000100	0.041013	0.094016
+LoL-align mode 1 (bits)	0.000108	0.041013	0.094016
+LoL-align mode 1 (bits)	0.000117	0.041013	0.094016
+LoL-align mode 1 (bits)	0.000126	0.063636	0.148192
+LoL-align mode 1 (bits)	0.000136	0.063636	0.148192
+LoL-align mode 1 (bits)	0.000147	0.078880	0.178302
+LoL-align mode 1 (bits)	0.000158	0.088700	0.212491
+LoL-align mode 1 (bits)	0.000171	0.088700	0.212491
+LoL-align mode 1 (bits)	0.000185	0.103022	0.238036
+LoL-align mode 1 (bits)	0.000200	0.108827	0.249168
+LoL-align mode 1 (bits)	0.000215	0.118754	0.275171
+LoL-align mode 1 (bits)	0.000233	0.127434	0.292891
+LoL-align mode 1 (bits)	0.000251	0.134379	0.319684
+LoL-align mode 1 (bits)	0.000271	0.139153	0.328804
+LoL-align mode 1 (bits)	0.000293	0.147670	0.343964
+LoL-align mode 1 (bits)	0.000316	0.154994	0.351472
+LoL-align mode 1 (bits)	0.000341	0.160473	0.357080
+LoL-align mode 1 (bits)	0.000369	0.169696	0.365773
+LoL-align mode 1 (bits)	0.000398	0.174090	0.372693
+LoL-align mode 1 (bits)	0.000430	0.180763	0.375353
+LoL-align mode 1 (bits)	0.000464	0.189172	0.385008
+LoL-align mode 1 (bits)	0.000501	0.195248	0.389014
+LoL-align mode 1 (bits)	0.000541	0.202951	0.402493
+LoL-align mode 1 (bits)	0.000584	0.208539	0.405228
+LoL-align mode 1 (bits)	0.000631	0.217436	0.410668
+LoL-align mode 1 (bits)	0.000681	0.224000	0.414783
+LoL-align mode 1 (bits)	0.000736	0.229425	0.416598
+LoL-align mode 1 (bits)	0.000794	0.236912	0.418559
+LoL-align mode 1 (bits)	0.000858	0.245701	0.428371
+LoL-align mode 1 (bits)	0.000926	0.253838	0.439018
+LoL-align mode 1 (bits)	0.001000	0.261542	0.448965
+LoL-align mode 1 (bits)	0.001080	0.270439	0.464207
+LoL-align mode 1 (bits)	0.001166	0.278468	0.470445
+LoL-align mode 1 (bits)	0.001259	0.286334	0.477958
+LoL-align mode 1 (bits)	0.001359	0.295340	0.483522
+LoL-align mode 1 (bits)	0.001468	0.304183	0.485840
+LoL-align mode 1 (bits)	0.001585	0.312049	0.490175
+LoL-align mode 1 (bits)	0.001711	0.322140	0.493474
+LoL-align mode 1 (bits)	0.001848	0.330114	0.495203
+LoL-align mode 1 (bits)	0.001995	0.338903	0.503473
+LoL-align mode 1 (bits)	0.002154	0.346769	0.508183
+LoL-align mode 1 (bits)	0.002326	0.353279	0.514083
+LoL-align mode 1 (bits)	0.002512	0.363858	0.525532
+LoL-align mode 1 (bits)	0.002712	0.373135	0.529978
+LoL-align mode 1 (bits)	0.002929	0.382303	0.531731
+LoL-align mode 1 (bits)	0.003162	0.391309	0.539866
+LoL-align mode 1 (bits)	0.003415	0.403461	0.544693
+LoL-align mode 1 (bits)	0.003687	0.412738	0.559733
+LoL-align mode 1 (bits)	0.003981	0.420876	0.564823
+LoL-align mode 1 (bits)	0.004299	0.431020	0.574128
+LoL-align mode 1 (bits)	0.004642	0.441437	0.579293
+LoL-align mode 1 (bits)	0.005012	0.450388	0.590796
+LoL-align mode 1 (bits)	0.005412	0.458363	0.593012
+LoL-align mode 1 (bits)	0.005843	0.466609	0.599862
+LoL-align mode 1 (bits)	0.006310	0.474909	0.602274
+LoL-align mode 1 (bits)	0.006813	0.482830	0.609822
+LoL-align mode 1 (bits)	0.007356	0.493788	0.618236
+LoL-align mode 1 (bits)	0.007943	0.503391	0.620794
+LoL-align mode 1 (bits)	0.008577	0.511148	0.633078
+LoL-align mode 1 (bits)	0.009261	0.518798	0.634260
+LoL-align mode 1 (bits)	0.010000	0.527098	0.640843
+Reseek 3.01 (-log10 P)	0.000100	0.068898	0.234558
+Reseek 3.01 (-log10 P)	0.000108	0.073292	0.247135
+Reseek 3.01 (-log10 P)	0.000117	0.079640	0.259911
+Reseek 3.01 (-log10 P)	0.000126	0.083926	0.275809
+Reseek 3.01 (-log10 P)	0.000136	0.087669	0.289065
+Reseek 3.01 (-log10 P)	0.000147	0.091792	0.299065
+Reseek 3.01 (-log10 P)	0.000158	0.095752	0.311699
+Reseek 3.01 (-log10 P)	0.000171	0.099767	0.315517
+Reseek 3.01 (-log10 P)	0.000185	0.101991	0.316487
+Reseek 3.01 (-log10 P)	0.000200	0.107308	0.328756
+Reseek 3.01 (-log10 P)	0.000215	0.108284	0.330237
+Reseek 3.01 (-log10 P)	0.000233	0.109532	0.330675
+Reseek 3.01 (-log10 P)	0.000251	0.111648	0.337810
+Reseek 3.01 (-log10 P)	0.000271	0.113329	0.339294
+Reseek 3.01 (-log10 P)	0.000293	0.117832	0.344994
+Reseek 3.01 (-log10 P)	0.000316	0.119568	0.345382
+Reseek 3.01 (-log10 P)	0.000341	0.123149	0.349403
+Reseek 3.01 (-log10 P)	0.000369	0.124776	0.350003
+Reseek 3.01 (-log10 P)	0.000398	0.128085	0.350878
+Reseek 3.01 (-log10 P)	0.000430	0.131666	0.352641
+Reseek 3.01 (-log10 P)	0.000464	0.134650	0.356512
+Reseek 3.01 (-log10 P)	0.000501	0.138719	0.360496
+Reseek 3.01 (-log10 P)	0.000541	0.141323	0.363546
+Reseek 3.01 (-log10 P)	0.000584	0.143710	0.363890
+Reseek 3.01 (-log10 P)	0.000631	0.145663	0.368045
+Reseek 3.01 (-log10 P)	0.000681	0.149243	0.375307
+Reseek 3.01 (-log10 P)	0.000736	0.151956	0.377087
+Reseek 3.01 (-log10 P)	0.000794	0.154831	0.377874
+Reseek 3.01 (-log10 P)	0.000858	0.157435	0.385368
+Reseek 3.01 (-log10 P)	0.000926	0.161016	0.388876
+Reseek 3.01 (-log10 P)	0.001000	0.164488	0.390215
+Reseek 3.01 (-log10 P)	0.001080	0.168828	0.391553
+Reseek 3.01 (-log10 P)	0.001166	0.172245	0.392690
+Reseek 3.01 (-log10 P)	0.001259	0.175609	0.394205
+Reseek 3.01 (-log10 P)	0.001359	0.178647	0.394902
+Reseek 3.01 (-log10 P)	0.001468	0.183313	0.395923
+Reseek 3.01 (-log10 P)	0.001585	0.186676	0.397049
+Reseek 3.01 (-log10 P)	0.001711	0.190365	0.398370
+Reseek 3.01 (-log10 P)	0.001848	0.194271	0.399198
+Reseek 3.01 (-log10 P)	0.001995	0.198177	0.399900
+Reseek 3.01 (-log10 P)	0.002154	0.202354	0.400835
+Reseek 3.01 (-log10 P)	0.002326	0.207129	0.402770
+Reseek 3.01 (-log10 P)	0.002512	0.211414	0.403595
+Reseek 3.01 (-log10 P)	0.002712	0.214995	0.404089
+Reseek 3.01 (-log10 P)	0.002929	0.218358	0.405151
+Reseek 3.01 (-log10 P)	0.003162	0.223295	0.412510
+Reseek 3.01 (-log10 P)	0.003415	0.227852	0.412992
+Reseek 3.01 (-log10 P)	0.003687	0.232681	0.413777
+Reseek 3.01 (-log10 P)	0.003981	0.236749	0.414433
+Reseek 3.01 (-log10 P)	0.004299	0.242120	0.415653
+Reseek 3.01 (-log10 P)	0.004642	0.247220	0.416659
+Reseek 3.01 (-log10 P)	0.005012	0.253350	0.418326
+Reseek 3.01 (-log10 P)	0.005412	0.258612	0.420148
+Reseek 3.01 (-log10 P)	0.005843	0.265014	0.422369
+Reseek 3.01 (-log10 P)	0.006310	0.269734	0.422954
+Reseek 3.01 (-log10 P)	0.006813	0.275701	0.424069
+Reseek 3.01 (-log10 P)	0.007356	0.281452	0.427694
+Reseek 3.01 (-log10 P)	0.007943	0.287636	0.429323
+Reseek 3.01 (-log10 P)	0.008577	0.294038	0.429803
+Reseek 3.01 (-log10 P)	0.009261	0.300439	0.436247
+Reseek 3.01 (-log10 P)	0.010000	0.307329	0.437741
+DaliLite (Z)	0.000100	0.048880	0.119532
+DaliLite (Z)	0.000108	0.052786	0.126742
+DaliLite (Z)	0.000117	0.059404	0.144064
+DaliLite (Z)	0.000126	0.063473	0.149425
+DaliLite (Z)	0.000136	0.071448	0.157965
+DaliLite (Z)	0.000147	0.075354	0.163260
+DaliLite (Z)	0.000158	0.081973	0.173773
+DaliLite (Z)	0.000171	0.090761	0.190253
+DaliLite (Z)	0.000185	0.098410	0.217102
+DaliLite (Z)	0.000200	0.103781	0.221466
+DaliLite (Z)	0.000215	0.109261	0.230828
+DaliLite (Z)	0.000233	0.114631	0.235449
+DaliLite (Z)	0.000251	0.120599	0.239891
+DaliLite (Z)	0.000271	0.127163	0.245522
+DaliLite (Z)	0.000293	0.133619	0.256693
+DaliLite (Z)	0.000316	0.136169	0.261673
+DaliLite (Z)	0.000341	0.143655	0.278074
+DaliLite (Z)	0.000369	0.147616	0.292272
+DaliLite (Z)	0.000398	0.153692	0.304347
+DaliLite (Z)	0.000430	0.156242	0.305125
+DaliLite (Z)	0.000464	0.159876	0.312328
+DaliLite (Z)	0.000501	0.163891	0.321426
+DaliLite (Z)	0.000541	0.166712	0.324164
+DaliLite (Z)	0.000584	0.170130	0.329625
+DaliLite (Z)	0.000631	0.174415	0.341740
+DaliLite (Z)	0.000681	0.177670	0.351515
+DaliLite (Z)	0.000736	0.181631	0.361494
+DaliLite (Z)	0.000794	0.185700	0.370858
+DaliLite (Z)	0.000858	0.189931	0.385942
+DaliLite (Z)	0.000926	0.194868	0.395430
+DaliLite (Z)	0.001000	0.199262	0.403065
+DaliLite (Z)	0.001080	0.203548	0.410621
+DaliLite (Z)	0.001166	0.208756	0.413605
+DaliLite (Z)	0.001259	0.208756	0.413605
+DaliLite (Z)	0.001359	0.213367	0.423668
+DaliLite (Z)	0.001468	0.218413	0.428587
+DaliLite (Z)	0.001585	0.224055	0.431227
+DaliLite (Z)	0.001711	0.224055	0.431227
+DaliLite (Z)	0.001848	0.230185	0.435294
+DaliLite (Z)	0.001995	0.236315	0.438407
+DaliLite (Z)	0.002154	0.243314	0.442506
+DaliLite (Z)	0.002326	0.250909	0.450594
+DaliLite (Z)	0.002512	0.250909	0.450594
+DaliLite (Z)	0.002712	0.257582	0.461196
+DaliLite (Z)	0.002929	0.264092	0.464375
+DaliLite (Z)	0.003162	0.272717	0.469593
+DaliLite (Z)	0.003415	0.272717	0.469593
+DaliLite (Z)	0.003687	0.280367	0.472365
+DaliLite (Z)	0.003981	0.288884	0.479718
+DaliLite (Z)	0.004299	0.297564	0.490441
+DaliLite (Z)	0.004642	0.305702	0.499569
+DaliLite (Z)	0.005012	0.305702	0.499569
+DaliLite (Z)	0.005412	0.315087	0.508630
+DaliLite (Z)	0.005843	0.326480	0.523455
+DaliLite (Z)	0.006310	0.336082	0.528041
+DaliLite (Z)	0.006813	0.336082	0.528041
+DaliLite (Z)	0.007356	0.346824	0.535850
+DaliLite (Z)	0.007943	0.357077	0.541026
+DaliLite (Z)	0.008577	0.367276	0.553354
+DaliLite (Z)	0.009261	0.367276	0.553354
+DaliLite (Z)	0.010000	0.379971	0.565001
+US-align (mean TM)	0.000100	0.060218	0.201534
+US-align (mean TM)	0.000108	0.061791	0.202750
+US-align (mean TM)	0.000117	0.064178	0.206981
+US-align (mean TM)	0.000126	0.066891	0.214168
+US-align (mean TM)	0.000136	0.068627	0.215911
+US-align (mean TM)	0.000147	0.075354	0.228328
+US-align (mean TM)	0.000158	0.079423	0.246012
+US-align (mean TM)	0.000171	0.086692	0.260022
+US-align (mean TM)	0.000185	0.093311	0.271296
+US-align (mean TM)	0.000200	0.096349	0.274853
+US-align (mean TM)	0.000215	0.100309	0.282863
+US-align (mean TM)	0.000233	0.106657	0.288123
+US-align (mean TM)	0.000251	0.111105	0.292457
+US-align (mean TM)	0.000271	0.116422	0.296249
+US-align (mean TM)	0.000293	0.122823	0.299603
+US-align (mean TM)	0.000316	0.128520	0.315774
+US-align (mean TM)	0.000341	0.134433	0.327247
+US-align (mean TM)	0.000369	0.141702	0.336906
+US-align (mean TM)	0.000398	0.147182	0.342146
+US-align (mean TM)	0.000430	0.153746	0.348038
+US-align (mean TM)	0.000464	0.159551	0.356694
+US-align (mean TM)	0.000501	0.166712	0.364998
+US-align (mean TM)	0.000541	0.173276	0.369542
+US-align (mean TM)	0.000584	0.180220	0.374166
+US-align (mean TM)	0.000631	0.188629	0.390441
+US-align (mean TM)	0.000681	0.195248	0.394960
+US-align (mean TM)	0.000736	0.202409	0.403050
+US-align (mean TM)	0.000794	0.210980	0.407271
+US-align (mean TM)	0.000858	0.218467	0.412509
+US-align (mean TM)	0.000926	0.226930	0.428612
+US-align (mean TM)	0.001000	0.233223	0.438468
+US-align (mean TM)	0.001080	0.240655	0.443261
+US-align (mean TM)	0.001166	0.247654	0.451699
+US-align (mean TM)	0.001259	0.254815	0.454629
+US-align (mean TM)	0.001359	0.260782	0.456887
+US-align (mean TM)	0.001468	0.269083	0.460618
+US-align (mean TM)	0.001585	0.276623	0.463553
+US-align (mean TM)	0.001711	0.285304	0.469741
+US-align (mean TM)	0.001848	0.295448	0.474771
+US-align (mean TM)	0.001995	0.304183	0.482457
+US-align (mean TM)	0.002154	0.312266	0.486161
+US-align (mean TM)	0.002326	0.319807	0.500133
+US-align (mean TM)	0.002512	0.328541	0.511451
+US-align (mean TM)	0.002712	0.337004	0.518267
+US-align (mean TM)	0.002929	0.346010	0.529790
+US-align (mean TM)	0.003162	0.354256	0.535175
+US-align (mean TM)	0.003415	0.362828	0.543864
+US-align (mean TM)	0.003687	0.371453	0.549569
+US-align (mean TM)	0.003981	0.380188	0.559718
+US-align (mean TM)	0.004299	0.389139	0.561712
+US-align (mean TM)	0.004642	0.397928	0.577284
+US-align (mean TM)	0.005012	0.406011	0.592517
+US-align (mean TM)	0.005412	0.414583	0.598901
+US-align (mean TM)	0.005843	0.423263	0.602958
+US-align (mean TM)	0.006310	0.432756	0.604807
+US-align (mean TM)	0.006813	0.441111	0.608441
+US-align (mean TM)	0.007356	0.450062	0.611301
+US-align (mean TM)	0.007943	0.458525	0.616720
+US-align (mean TM)	0.008577	0.468508	0.619870
+US-align (mean TM)	0.009261	0.477296	0.624453
+US-align (mean TM)	0.010000	0.486736	0.627982
+GTalign (mean TM)	0.000100	0.060327	0.198742
+GTalign (mean TM)	0.000108	0.062334	0.201910
+GTalign (mean TM)	0.000117	0.065263	0.207274
+GTalign (mean TM)	0.000126	0.066945	0.207532
+GTalign (mean TM)	0.000136	0.070743	0.216264
+GTalign (mean TM)	0.000147	0.076059	0.224957
+GTalign (mean TM)	0.000158	0.081213	0.245634
+GTalign (mean TM)	0.000171	0.086041	0.256297
+GTalign (mean TM)	0.000185	0.090273	0.261280
+GTalign (mean TM)	0.000200	0.096891	0.273633
+GTalign (mean TM)	0.000215	0.099441	0.275171
+GTalign (mean TM)	0.000233	0.105355	0.283457
+GTalign (mean TM)	0.000251	0.111159	0.292348
+GTalign (mean TM)	0.000271	0.115499	0.295629
+GTalign (mean TM)	0.000293	0.121630	0.299245
+GTalign (mean TM)	0.000316	0.128520	0.308836
+GTalign (mean TM)	0.000341	0.134107	0.326083
+GTalign (mean TM)	0.000369	0.140346	0.328905
+GTalign (mean TM)	0.000398	0.147941	0.342337
+GTalign (mean TM)	0.000430	0.152498	0.345383
+GTalign (mean TM)	0.000464	0.159714	0.356159
+GTalign (mean TM)	0.000501	0.165139	0.360735
+GTalign (mean TM)	0.000541	0.170672	0.366606
+GTalign (mean TM)	0.000584	0.178538	0.371419
+GTalign (mean TM)	0.000631	0.189009	0.389156
+GTalign (mean TM)	0.000681	0.196116	0.394893
+GTalign (mean TM)	0.000736	0.202788	0.398095
+GTalign (mean TM)	0.000794	0.210980	0.406908
+GTalign (mean TM)	0.000858	0.218358	0.409480
+GTalign (mean TM)	0.000926	0.226062	0.414680
+GTalign (mean TM)	0.001000	0.233332	0.426596
+GTalign (mean TM)	0.001080	0.240547	0.441207
+GTalign (mean TM)	0.001166	0.247654	0.451247
+GTalign (mean TM)	0.001259	0.254977	0.452849
+GTalign (mean TM)	0.001359	0.261542	0.454688
+GTalign (mean TM)	0.001468	0.269462	0.457829
+GTalign (mean TM)	0.001585	0.278793	0.463440
+GTalign (mean TM)	0.001711	0.285575	0.466528
+GTalign (mean TM)	0.001848	0.294580	0.471055
+GTalign (mean TM)	0.001995	0.304020	0.475911
+GTalign (mean TM)	0.002154	0.313026	0.482887
+GTalign (mean TM)	0.002326	0.321109	0.490576
+GTalign (mean TM)	0.002512	0.329246	0.510078
+GTalign (mean TM)	0.002712	0.338849	0.520546
+GTalign (mean TM)	0.002929	0.347203	0.526253
+GTalign (mean TM)	0.003162	0.355395	0.540316
+GTalign (mean TM)	0.003415	0.363967	0.549563
+GTalign (mean TM)	0.003687	0.373244	0.560399
+GTalign (mean TM)	0.003981	0.382520	0.568039
+GTalign (mean TM)	0.004299	0.392177	0.578940
+GTalign (mean TM)	0.004642	0.402322	0.581747
+GTalign (mean TM)	0.005012	0.410297	0.585675
+GTalign (mean TM)	0.005412	0.417783	0.587107
+GTalign (mean TM)	0.005843	0.427548	0.591977
+GTalign (mean TM)	0.006310	0.436934	0.605609
+GTalign (mean TM)	0.006813	0.446590	0.608605
+GTalign (mean TM)	0.007356	0.455596	0.613830
+GTalign (mean TM)	0.007943	0.464927	0.618735
+GTalign (mean TM)	0.008577	0.473933	0.622599
+GTalign (mean TM)	0.009261	0.483589	0.625220
+GTalign (mean TM)	0.010000	0.492920	0.630626
+Foldseek iterative 3 (bits) + one hop	0.000100	0.047740	0.056310
+Foldseek iterative 3 (bits) + one hop	0.000108	0.051701	0.057166
+Foldseek iterative 3 (bits) + one hop	0.000117	0.055390	0.064111
+Foldseek iterative 3 (bits) + one hop	0.000126	0.059025	0.065313
+Foldseek iterative 3 (bits) + one hop	0.000136	0.069386	0.074527
+Foldseek iterative 3 (bits) + one hop	0.000147	0.070634	0.080490
+Foldseek iterative 3 (bits) + one hop	0.000158	0.081159	0.083004
+Foldseek iterative 3 (bits) + one hop	0.000171	0.090653	0.091217
+Foldseek iterative 3 (bits) + one hop	0.000185	0.105951	0.113829
+Foldseek iterative 3 (bits) + one hop	0.000200	0.116747	0.132217
+Foldseek iterative 3 (bits) + one hop	0.000215	0.125102	0.154563
+Foldseek iterative 3 (bits) + one hop	0.000233	0.147616	0.191398
+Foldseek iterative 3 (bits) + one hop	0.000251	0.158900	0.215450
+Foldseek iterative 3 (bits) + one hop	0.000271	0.158900	0.215450
+Foldseek iterative 3 (bits) + one hop	0.000293	0.185374	0.248656
+Foldseek iterative 3 (bits) + one hop	0.000316	0.206695	0.258781
+Foldseek iterative 3 (bits) + one hop	0.000341	0.226279	0.273940
+Foldseek iterative 3 (bits) + one hop	0.000369	0.241578	0.280141
+Foldseek iterative 3 (bits) + one hop	0.000398	0.256062	0.283643
+Foldseek iterative 3 (bits) + one hop	0.000430	0.278848	0.304454
+Foldseek iterative 3 (bits) + one hop	0.000464	0.297618	0.327078
+Foldseek iterative 3 (bits) + one hop	0.000501	0.304074	0.330958
+Foldseek iterative 3 (bits) + one hop	0.000541	0.314328	0.339354
+Foldseek iterative 3 (bits) + one hop	0.000584	0.325232	0.356279
+Foldseek iterative 3 (bits) + one hop	0.000631	0.332610	0.359701
+Foldseek iterative 3 (bits) + one hop	0.000681	0.341670	0.367011
+Foldseek iterative 3 (bits) + one hop	0.000736	0.348071	0.374544
+Foldseek iterative 3 (bits) + one hop	0.000794	0.365323	0.385465
+Foldseek iterative 3 (bits) + one hop	0.000858	0.371670	0.387816
+Foldseek iterative 3 (bits) + one hop	0.000926	0.382141	0.395766
+Foldseek iterative 3 (bits) + one hop	0.001000	0.390278	0.400431
+Foldseek iterative 3 (bits) + one hop	0.001080	0.402539	0.407526
+Foldseek iterative 3 (bits) + one hop	0.001166	0.413172	0.408965
+Foldseek iterative 3 (bits) + one hop	0.001259	0.418597	0.415945
+Foldseek iterative 3 (bits) + one hop	0.001359	0.431780	0.419238
+Foldseek iterative 3 (bits) + one hop	0.001468	0.431780	0.419238
+Foldseek iterative 3 (bits) + one hop	0.001585	0.445126	0.425206
+Foldseek iterative 3 (bits) + one hop	0.001711	0.455596	0.433266
+Foldseek iterative 3 (bits) + one hop	0.001848	0.465632	0.435064
+Foldseek iterative 3 (bits) + one hop	0.001995	0.465632	0.435064
+Foldseek iterative 3 (bits) + one hop	0.002154	0.472522	0.438290
+Foldseek iterative 3 (bits) + one hop	0.002326	0.481148	0.442755
+Foldseek iterative 3 (bits) + one hop	0.002512	0.481148	0.442755
+Foldseek iterative 3 (bits) + one hop	0.002712	0.490859	0.452454
+Foldseek iterative 3 (bits) + one hop	0.002929	0.490859	0.452454
+Foldseek iterative 3 (bits) + one hop	0.003162	0.500678	0.457887
+Foldseek iterative 3 (bits) + one hop	0.003415	0.500678	0.457887
+Foldseek iterative 3 (bits) + one hop	0.003687	0.500678	0.457887
+Foldseek iterative 3 (bits) + one hop	0.003981	0.512125	0.467509
+Foldseek iterative 3 (bits) + one hop	0.004299	0.529431	0.473102
+Foldseek iterative 3 (bits) + one hop	0.004642	0.529431	0.473102
+Foldseek iterative 3 (bits) + one hop	0.005012	0.529431	0.473102
+Foldseek iterative 3 (bits) + one hop	0.005412	0.542722	0.476625
+Foldseek iterative 3 (bits) + one hop	0.005843	0.555363	0.479030
+Foldseek iterative 3 (bits) + one hop	0.006310	0.555363	0.479030
+Foldseek iterative 3 (bits) + one hop	0.006813	0.567569	0.484064
+Foldseek iterative 3 (bits) + one hop	0.007356	0.567569	0.484064
+Foldseek iterative 3 (bits) + one hop	0.007943	0.567569	0.484064
+Foldseek iterative 3 (bits) + one hop	0.008577	0.576683	0.488819
+Foldseek iterative 3 (bits) + one hop	0.009261	0.593121	0.500322
+Foldseek iterative 3 (bits) + one hop	0.010000	0.593121	0.500322
+VIA search (score+Z) + one hop	0.000100	0.036836	0.062960
+VIA search (score+Z) + one hop	0.000108	0.041339	0.070495
+VIA search (score+Z) + one hop	0.000117	0.046384	0.072784
+VIA search (score+Z) + one hop	0.000126	0.052026	0.087159
+VIA search (score+Z) + one hop	0.000136	0.058428	0.094237
+VIA search (score+Z) + one hop	0.000147	0.069061	0.103877
+VIA search (score+Z) + one hop	0.000158	0.077958	0.124090
+VIA search (score+Z) + one hop	0.000171	0.096349	0.157641
+VIA search (score+Z) + one hop	0.000185	0.100526	0.159322
+VIA search (score+Z) + one hop	0.000200	0.122715	0.204923
+VIA search (score+Z) + one hop	0.000215	0.131503	0.231479
+VIA search (score+Z) + one hop	0.000233	0.143981	0.252668
+VIA search (score+Z) + one hop	0.000251	0.156621	0.283786
+VIA search (score+Z) + one hop	0.000271	0.178810	0.333539
+VIA search (score+Z) + one hop	0.000293	0.200998	0.354170
+VIA search (score+Z) + one hop	0.000316	0.218630	0.393021
+VIA search (score+Z) + one hop	0.000341	0.249715	0.445121
+VIA search (score+Z) + one hop	0.000369	0.271958	0.470943
+VIA search (score+Z) + one hop	0.000398	0.297401	0.504368
+VIA search (score+Z) + one hop	0.000430	0.302175	0.508924
+VIA search (score+Z) + one hop	0.000464	0.320783	0.529200
+VIA search (score+Z) + one hop	0.000501	0.323062	0.529467
+VIA search (score+Z) + one hop	0.000541	0.334780	0.532687
+VIA search (score+Z) + one hop	0.000584	0.353985	0.537073
+VIA search (score+Z) + one hop	0.000631	0.362339	0.539371
+VIA search (score+Z) + one hop	0.000681	0.372430	0.542643
+VIA search (score+Z) + one hop	0.000736	0.386806	0.545885
+VIA search (score+Z) + one hop	0.000794	0.388542	0.549812
+VIA search (score+Z) + one hop	0.000858	0.398633	0.553505
+VIA search (score+Z) + one hop	0.000926	0.407855	0.554977
+VIA search (score+Z) + one hop	0.001000	0.412467	0.555734
+VIA search (score+Z) + one hop	0.001080	0.428633	0.561489
+VIA search (score+Z) + one hop	0.001166	0.440080	0.567950
+VIA search (score+Z) + one hop	0.001259	0.448381	0.570632
+VIA search (score+Z) + one hop	0.001359	0.458200	0.577384
+VIA search (score+Z) + one hop	0.001468	0.470406	0.582753
+VIA search (score+Z) + one hop	0.001585	0.484457	0.584095
+VIA search (score+Z) + one hop	0.001711	0.492324	0.584737
+VIA search (score+Z) + one hop	0.001848	0.498562	0.587807
+VIA search (score+Z) + one hop	0.001995	0.512179	0.589811
+VIA search (score+Z) + one hop	0.002154	0.529160	0.595125
+VIA search (score+Z) + one hop	0.002326	0.540281	0.605751
+VIA search (score+Z) + one hop	0.002512	0.557099	0.610738
+VIA search (score+Z) + one hop	0.002712	0.562307	0.611159
+VIA search (score+Z) + one hop	0.002929	0.571312	0.612438
+VIA search (score+Z) + one hop	0.003162	0.580698	0.613984
+VIA search (score+Z) + one hop	0.003415	0.592253	0.615725
+VIA search (score+Z) + one hop	0.003687	0.602235	0.622202
+VIA search (score+Z) + one hop	0.003981	0.623284	0.626831
+VIA search (score+Z) + one hop	0.004299	0.641567	0.628246
+VIA search (score+Z) + one hop	0.004642	0.649650	0.629326
+VIA search (score+Z) + one hop	0.005012	0.664623	0.642157
+VIA search (score+Z) + one hop	0.005412	0.676830	0.648879
+VIA search (score+Z) + one hop	0.005843	0.686649	0.651189
+VIA search (score+Z) + one hop	0.006310	0.700483	0.663022
+VIA search (score+Z) + one hop	0.006813	0.710302	0.680894
+VIA search (score+Z) + one hop	0.007356	0.719471	0.684830
+VIA search (score+Z) + one hop	0.007943	0.728639	0.686806
+VIA search (score+Z) + one hop	0.008577	0.737102	0.694601
+VIA search (score+Z) + one hop	0.009261	0.746162	0.703041
+VIA search (score+Z) + one hop	0.010000	0.753811	0.707022

@@ -1,0 +1,116 @@
+list	tool	measure	value	search_minus_tool	lo	hi
+800 hits in all	search	confirmed	95.125	0.000	0.000	0.000
+800 hits in all	search	false	3.625	0.000	0.000	0.000
+800 hits in all	search	queries_with_true_hit	34.094	0.000	0.000	0.000
+800 hits in all	LoL-align	confirmed	89.250	5.875	2.077	10.480
+800 hits in all	LoL-align	false	8.625	-5.000	-9.126	-1.445
+800 hits in all	LoL-align	queries_with_true_hit	37.009	-2.915	-5.562	0.000
+800 hits in all	Foldseek	confirmed	94.500	0.625	-0.979	2.397
+800 hits in all	Foldseek	false	3.875	-0.250	-1.521	1.042
+800 hits in all	Foldseek	queries_with_true_hit	41.065	-6.971	-9.410	-4.220
+800 hits in all	US-align	confirmed	78.125	17.000	9.391	25.268
+800 hits in all	US-align	false	19.625	-16.000	-24.791	-8.158
+800 hits in all	US-align	queries_with_true_hit	36.122	-2.028	-5.427	2.479
+800 hits in all	via aligner	confirmed	91.000	4.125	1.284	8.254
+800 hits in all	via aligner	false	7.500	-3.875	-7.421	-1.141
+800 hits in all	via aligner	queries_with_true_hit	34.981	-0.887	-2.750	1.548
+1600 hits in all	search	confirmed	93.438	0.000	0.000	0.000
+1600 hits in all	search	false	5.000	0.000	0.000	0.000
+1600 hits in all	search	queries_with_true_hit	59.062	0.000	0.000	0.000
+1600 hits in all	LoL-align	confirmed	73.250	20.188	14.861	25.127
+1600 hits in all	LoL-align	false	21.938	-16.938	-21.955	-11.727
+1600 hits in all	LoL-align	queries_with_true_hit	53.612	5.450	2.289	8.730
+1600 hits in all	Foldseek	confirmed	84.125	9.312	6.265	13.075
+1600 hits in all	Foldseek	false	9.500	-4.500	-7.580	-2.290
+1600 hits in all	Foldseek	queries_with_true_hit	61.090	-2.028	-4.786	1.005
+1600 hits in all	US-align	confirmed	64.688	28.750	22.790	34.359
+1600 hits in all	US-align	false	31.000	-26.000	-32.129	-19.419
+1600 hits in all	US-align	queries_with_true_hit	49.683	9.379	5.519	13.181
+1600 hits in all	via aligner	confirmed	74.125	19.312	14.238	24.726
+1600 hits in all	via aligner	false	22.062	-17.062	-22.572	-12.048
+1600 hits in all	via aligner	queries_with_true_hit	51.838	7.224	4.107	10.682
+2450 hits in all	search	confirmed	81.469	0.000	0.000	0.000
+2450 hits in all	search	false	9.224	0.000	0.000	0.000
+2450 hits in all	search	queries_with_true_hit	72.877	0.000	0.000	0.000
+2450 hits in all	LoL-align	confirmed	60.571	20.898	17.558	24.060
+2450 hits in all	LoL-align	false	32.327	-23.102	-26.950	-18.377
+2450 hits in all	LoL-align	queries_with_true_hit	64.385	8.492	5.193	11.270
+2450 hits in all	Foldseek	confirmed	65.102	16.367	13.889	18.867
+2450 hits in all	Foldseek	false	22.898	-13.673	-17.193	-10.117
+2450 hits in all	Foldseek	queries_with_true_hit	68.441	4.436	1.724	6.813
+2450 hits in all	US-align	confirmed	52.163	29.306	25.699	32.647
+2450 hits in all	US-align	false	41.143	-31.918	-35.803	-26.680
+2450 hits in all	US-align	queries_with_true_hit	57.414	15.463	11.995	18.463
+2450 hits in all	via aligner	confirmed	57.510	23.959	20.380	27.442
+2450 hits in all	via aligner	false	37.469	-28.245	-32.316	-23.553
+2450 hits in all	via aligner	queries_with_true_hit	58.682	14.195	10.411	17.119
+2764 hits in all	search	confirmed	75.470	0.000	0.000	0.000
+2764 hits in all	search	false	11.903	0.000	0.000	0.000
+2764 hits in all	search	queries_with_true_hit	74.651	0.000	0.000	0.000
+2764 hits in all	LoL-align	confirmed	56.476	18.994	15.845	21.920
+2764 hits in all	LoL-align	false	35.601	-23.698	-27.744	-19.222
+2764 hits in all	LoL-align	queries_with_true_hit	66.793	7.858	4.787	10.506
+2764 hits in all	Foldseek	confirmed	59.660	15.810	13.601	18.190
+2764 hits in all	Foldseek	false	27.171	-15.268	-18.929	-12.069
+2764 hits in all	Foldseek	queries_with_true_hit	69.708	4.943	2.246	7.098
+2764 hits in all	US-align	confirmed	48.661	26.809	23.547	30.118
+2764 hits in all	US-align	false	44.067	-32.164	-36.531	-27.549
+2764 hits in all	US-align	queries_with_true_hit	59.316	15.336	12.106	18.481
+2764 hits in all	via aligner	confirmed	53.148	22.323	19.007	25.602
+2764 hits in all	via aligner	false	41.643	-29.740	-33.908	-25.409
+2764 hits in all	via aligner	queries_with_true_hit	60.963	13.688	9.821	16.878
+3997 hits in all	search	confirmed	57.218	0.000	0.000	0.000
+3997 hits in all	search	false	20.015	0.000	0.000	0.000
+3997 hits in all	search	queries_with_true_hit	78.834	0.000	0.000	0.000
+3997 hits in all	LoL-align	confirmed	44.759	12.459	10.571	14.849
+3997 hits in all	LoL-align	false	45.459	-25.444	-29.363	-21.195
+3997 hits in all	LoL-align	queries_with_true_hit	73.131	5.703	3.079	8.399
+3997 hits in all	Foldseek	confirmed	45.109	12.109	10.350	14.145
+3997 hits in all	Foldseek	false	40.430	-20.415	-24.080	-16.728
+3997 hits in all	Foldseek	queries_with_true_hit	74.651	4.183	1.776	6.642
+3997 hits in all	US-align	confirmed	39.154	18.064	15.110	20.707
+3997 hits in all	US-align	false	52.539	-32.524	-36.848	-27.323
+3997 hits in all	US-align	queries_with_true_hit	65.779	13.054	9.558	16.154
+3997 hits in all	via aligner	confirmed	40.931	16.287	13.741	18.656
+3997 hits in all	via aligner	false	52.890	-32.875	-37.139	-27.993
+3997 hits in all	via aligner	queries_with_true_hit	68.061	10.773	8.000	13.974
+top 1 per query	search	confirmed	79.750	0.000	0.000	0.000
+top 1 per query	search	false	17.875	0.000	0.000	0.000
+top 1 per query	LoL-align	confirmed	73.125	6.625	4.408	8.875
+top 1 per query	LoL-align	false	24.375	-6.500	-8.644	-4.375
+top 1 per query	Foldseek	confirmed	71.875	7.875	5.486	10.273
+top 1 per query	Foldseek	false	25.500	-7.625	-10.012	-5.196
+top 1 per query	US-align	confirmed	72.750	7.000	4.828	9.406
+top 1 per query	US-align	false	25.250	-7.375	-9.709	-5.228
+top 1 per query	via aligner	confirmed	74.750	5.000	2.926	7.152
+top 1 per query	via aligner	false	22.375	-4.500	-6.709	-2.500
+top 3 per query	search	confirmed	72.958	0.000	0.000	0.000
+top 3 per query	search	false	22.208	0.000	0.000	0.000
+top 3 per query	LoL-align	confirmed	64.292	8.667	6.874	10.506
+top 3 per query	LoL-align	false	31.583	-9.375	-11.305	-7.456
+top 3 per query	Foldseek	confirmed	59.542	13.417	11.182	15.696
+top 3 per query	Foldseek	false	35.917	-13.708	-16.028	-11.423
+top 3 per query	US-align	confirmed	64.000	8.958	6.927	11.055
+top 3 per query	US-align	false	31.917	-9.708	-11.675	-7.695
+top 3 per query	via aligner	confirmed	65.708	7.250	5.630	8.869
+top 3 per query	via aligner	false	30.208	-8.000	-9.687	-6.166
+top 5 per query	search	confirmed	64.975	0.000	0.000	0.000
+top 5 per query	search	false	27.300	0.000	0.000	0.000
+top 5 per query	LoL-align	confirmed	54.425	10.550	8.880	12.293
+top 5 per query	LoL-align	false	39.425	-12.125	-13.982	-10.243
+top 5 per query	Foldseek	confirmed	49.425	15.550	13.464	17.573
+top 5 per query	Foldseek	false	45.175	-17.875	-20.025	-15.761
+top 5 per query	US-align	confirmed	53.625	11.350	9.525	13.252
+top 5 per query	US-align	false	40.575	-13.275	-15.168	-11.262
+top 5 per query	via aligner	confirmed	55.775	9.200	7.702	10.630
+top 5 per query	via aligner	false	38.425	-11.125	-12.686	-9.435
+top 10 per query	search	confirmed	35.125	0.000	0.000	0.000
+top 10 per query	search	false	50.962	0.000	0.000	0.000
+top 10 per query	LoL-align	confirmed	30.113	5.013	4.099	5.940
+top 10 per query	LoL-align	false	61.112	-10.150	-11.679	-8.613
+top 10 per query	Foldseek	confirmed	27.288	7.838	6.712	8.947
+top 10 per query	Foldseek	false	65.812	-14.850	-16.717	-12.996
+top 10 per query	US-align	confirmed	29.750	5.375	4.408	6.377
+top 10 per query	US-align	false	62.025	-11.062	-12.661	-9.446
+top 10 per query	via aligner	confirmed	30.913	4.213	3.405	5.044
+top 10 per query	via aligner	false	60.650	-9.688	-11.159	-8.189

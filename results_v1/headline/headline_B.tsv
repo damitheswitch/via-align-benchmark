@@ -1,0 +1,103 @@
+set	fpr	measure	tool	recall	via_minus	lo	hi
+bfix	0.00100	pooled	via search (score+z)	0.40271	0.00000	0.00000	0.00000
+bfix	0.00100	pooled	LoL-align mode 0 (bits)	0.22851	0.17421	-0.02324	0.36596
+bfix	0.00100	pooled	LoL-align mode 0 (pre-specified score)	0.06033	0.34238	0.04089	0.52606
+bfix	0.00100	pooled	via aligner (Z)	0.16667	0.23605	-0.02282	0.41232
+bfix	0.00100	pooled	Foldseek (bits)	0.23982	0.16290	-0.02196	0.33416
+bfix	0.00100	pooled	Foldseek iterative 0 (bits)	0.20211	0.20060	-0.04070	0.34933
+bfix	0.00100	pooled	Foldseek TM mode (mean TM)	0.20437	0.19834	-0.04682	0.38612
+bfix	0.00100	pooled	Reseek 3.01 (-log10 P)	0.19985	0.20287	-0.06579	0.38286
+bfix	0.00100	pooled	US-align (TM, longer)	0.18627	0.21644	-0.04500	0.40865
+bfix	0.00100	pooled	US-align (TM, shorter)	0.06637	0.33635	0.02861	0.52996
+bfix	0.00100	pooled	DaliLite (Z)	0.14706	0.25566	-0.01577	0.43271
+bfix	0.00100	pooled	GTalign (TM, longer)	0.19005	0.21267	-0.04467	0.40615
+bfix	0.00100	pooled	GTalign default (TM, longer)	0.18326	0.21946	-0.04302	0.41570
+bfix	0.00100	group mean	via search (score+z)	0.64892	0.00000	0.00000	0.00000
+bfix	0.00100	group mean	LoL-align mode 0 (bits)	0.45284	0.19607	-0.03102	0.36811
+bfix	0.00100	group mean	LoL-align mode 0 (pre-specified score)	0.22996	0.41896	-0.06463	0.57152
+bfix	0.00100	group mean	via aligner (Z)	0.36281	0.28610	-0.04288	0.40757
+bfix	0.00100	group mean	Foldseek (bits)	0.40717	0.24174	-0.03144	0.34529
+bfix	0.00100	group mean	Foldseek iterative 0 (bits)	0.33984	0.30908	-0.06812	0.40587
+bfix	0.00100	group mean	Foldseek TM mode (mean TM)	0.42444	0.22448	-0.12250	0.36865
+bfix	0.00100	group mean	Reseek 3.01 (-log10 P)	0.46543	0.18349	-0.21703	0.29972
+bfix	0.00100	group mean	US-align (TM, longer)	0.35573	0.29318	-0.11605	0.39893
+bfix	0.00100	group mean	US-align (TM, shorter)	0.18385	0.46506	-0.04266	0.61032
+bfix	0.00100	group mean	DaliLite (Z)	0.31414	0.33477	-0.03421	0.43984
+bfix	0.00100	group mean	GTalign (TM, longer)	0.37315	0.27577	-0.10764	0.39794
+bfix	0.00100	group mean	GTalign default (TM, longer)	0.33404	0.31488	-0.10784	0.44112
+bfix	0.00500	pooled	via search (score+z)	0.66139	0.00000	0.00000	0.00000
+bfix	0.00500	pooled	LoL-align mode 0 (bits)	0.44495	0.21644	0.10939	0.35513
+bfix	0.00500	pooled	LoL-align mode 0 (pre-specified score)	0.25264	0.40875	0.21477	0.61246
+bfix	0.00500	pooled	via aligner (Z)	0.31900	0.34238	0.16071	0.52093
+bfix	0.00500	pooled	Foldseek (bits)	0.38612	0.27526	0.13186	0.40427
+bfix	0.00500	pooled	Foldseek iterative 0 (bits)	0.40724	0.25415	0.12301	0.37316
+bfix	0.00500	pooled	Foldseek TM mode (mean TM)	0.37707	0.28431	0.15723	0.45244
+bfix	0.00500	pooled	Reseek 3.01 (-log10 P)	0.30468	0.35671	0.20507	0.49851
+bfix	0.00500	pooled	US-align (TM, longer)	0.33484	0.32655	0.18843	0.46954
+bfix	0.00500	pooled	US-align (TM, shorter)	0.21342	0.44796	0.24343	0.63763
+bfix	0.00500	pooled	DaliLite (Z)	0.25038	0.41101	0.18868	0.60816
+bfix	0.00500	pooled	GTalign (TM, longer)	0.33937	0.32202	0.19069	0.46990
+bfix	0.00500	pooled	GTalign default (TM, longer)	0.31297	0.34842	0.20820	0.49742
+bfix	0.00500	group mean	via search (score+z)	0.80964	0.00000	0.00000	0.00000
+bfix	0.00500	group mean	LoL-align mode 0 (bits)	0.58830	0.22134	0.09574	0.33577
+bfix	0.00500	group mean	LoL-align mode 0 (pre-specified score)	0.46115	0.34849	0.19733	0.55846
+bfix	0.00500	group mean	via aligner (Z)	0.55587	0.25378	0.13899	0.37114
+bfix	0.00500	group mean	Foldseek (bits)	0.54735	0.26229	0.15378	0.36280
+bfix	0.00500	group mean	Foldseek iterative 0 (bits)	0.53459	0.27505	0.16998	0.37439
+bfix	0.00500	group mean	Foldseek TM mode (mean TM)	0.61784	0.19180	0.11551	0.33243
+bfix	0.00500	group mean	Reseek 3.01 (-log10 P)	0.50048	0.30917	0.19343	0.43099
+bfix	0.00500	group mean	US-align (TM, longer)	0.50800	0.30164	0.17969	0.41943
+bfix	0.00500	group mean	US-align (TM, shorter)	0.37397	0.43567	0.25875	0.59361
+bfix	0.00500	group mean	DaliLite (Z)	0.51532	0.29432	0.16187	0.43181
+bfix	0.00500	group mean	GTalign (TM, longer)	0.50867	0.30097	0.18441	0.42330
+bfix	0.00500	group mean	GTalign default (TM, longer)	0.48807	0.32157	0.21410	0.46225
+bfix	0.01000	pooled	via search (score+z)	0.75113	0.00000	0.00000	0.00000
+bfix	0.01000	pooled	LoL-align mode 0 (bits)	0.52715	0.22398	0.11555	0.32255
+bfix	0.01000	pooled	LoL-align mode 0 (pre-specified score)	0.39367	0.35747	0.18593	0.56283
+bfix	0.01000	pooled	via aligner (Z)	0.42232	0.32881	0.15334	0.48547
+bfix	0.01000	pooled	Foldseek (bits)	0.44646	0.30468	0.15768	0.40639
+bfix	0.01000	pooled	Foldseek iterative 0 (bits)	0.46983	0.28130	0.15744	0.37237
+bfix	0.01000	pooled	Foldseek TM mode (mean TM)	0.44193	0.30920	0.17521	0.45005
+bfix	0.01000	pooled	Reseek 3.01 (-log10 P)	0.36878	0.38235	0.24688	0.52884
+bfix	0.01000	pooled	US-align (TM, longer)	0.40573	0.34540	0.20937	0.48949
+bfix	0.01000	pooled	US-align (TM, shorter)	0.30845	0.44268	0.24059	0.60875
+bfix	0.01000	pooled	DaliLite (Z)	0.33560	0.41554	0.18719	0.59206
+bfix	0.01000	pooled	GTalign (TM, longer)	0.40649	0.34465	0.20693	0.47728
+bfix	0.01000	pooled	GTalign default (TM, longer)	0.37934	0.37179	0.21127	0.50941
+bfix	0.01000	group mean	via search (score+z)	0.86704	0.00000	0.00000	0.00000
+bfix	0.01000	group mean	LoL-align mode 0 (bits)	0.70152	0.16552	0.08149	0.27912
+bfix	0.01000	group mean	LoL-align mode 0 (pre-specified score)	0.58033	0.28671	0.17459	0.40983
+bfix	0.01000	group mean	via aligner (Z)	0.66320	0.20384	0.10199	0.33732
+bfix	0.01000	group mean	Foldseek (bits)	0.65822	0.20883	0.12851	0.29554
+bfix	0.01000	group mean	Foldseek iterative 0 (bits)	0.58744	0.27960	0.16477	0.36521
+bfix	0.01000	group mean	Foldseek TM mode (mean TM)	0.63827	0.22877	0.12103	0.31471
+bfix	0.01000	group mean	Reseek 3.01 (-log10 P)	0.52037	0.34668	0.23438	0.44715
+bfix	0.01000	group mean	US-align (TM, longer)	0.57199	0.29506	0.17870	0.40307
+bfix	0.01000	group mean	US-align (TM, shorter)	0.55432	0.31272	0.20116	0.47423
+bfix	0.01000	group mean	DaliLite (Z)	0.59926	0.26778	0.14718	0.38814
+bfix	0.01000	group mean	GTalign (TM, longer)	0.57183	0.29521	0.18727	0.40117
+bfix	0.01000	group mean	GTalign default (TM, longer)	0.53324	0.33380	0.21236	0.44613
+bfix	0.00100	pooled	Foldseek iterative 3 (bits)	0.24510	0.15762	-0.03614	0.34417
+bfix	0.00100	pooled	Reseek 2.6 (AQ)	0.09955	0.30317	-0.01135	0.48816
+bfix	0.00100	group mean	Foldseek iterative 3 (bits)	0.39718	0.25173	-0.03055	0.39384
+bfix	0.00100	group mean	Reseek 2.6 (AQ)	0.33748	0.31143	-0.16606	0.45422
+bfix	0.00500	pooled	Foldseek iterative 3 (bits)	0.38462	0.27677	0.14453	0.41503
+bfix	0.00500	pooled	Reseek 2.6 (AQ)	0.14932	0.51207	0.28141	0.69355
+bfix	0.00500	group mean	Foldseek iterative 3 (bits)	0.56356	0.24608	0.15805	0.37034
+bfix	0.00500	group mean	Reseek 2.6 (AQ)	0.41029	0.39935	0.27831	0.53359
+bfix	0.01000	pooled	Foldseek iterative 3 (bits)	0.43288	0.31825	0.18003	0.41536
+bfix	0.01000	pooled	Reseek 2.6 (AQ)	0.18326	0.56787	0.29095	0.73939
+bfix	0.01000	group mean	Foldseek iterative 3 (bits)	0.61030	0.25674	0.16198	0.34859
+bfix	0.01000	group mean	Reseek 2.6 (AQ)	0.47808	0.38896	0.26504	0.50204
+bfix	0.00100	pooled	LoL-align mode 1 (bits)	0.23756	0.16516	-0.02455	0.36201
+bfix	0.00100	pooled	LoL-align mode 1 (pre-specified score)	0.02640	0.37632	0.06845	0.57496
+bfix	0.00100	group mean	LoL-align mode 1 (bits)	0.44361	0.20530	-0.03263	0.37531
+bfix	0.00100	group mean	LoL-align mode 1 (pre-specified score)	0.10019	0.54873	0.02236	0.67879
+bfix	0.00500	pooled	LoL-align mode 1 (bits)	0.45400	0.20739	0.10016	0.35109
+bfix	0.00500	pooled	LoL-align mode 1 (pre-specified score)	0.12217	0.53922	0.30116	0.73630
+bfix	0.00500	group mean	LoL-align mode 1 (bits)	0.63148	0.17816	0.07640	0.32091
+bfix	0.00500	group mean	LoL-align mode 1 (pre-specified score)	0.30187	0.50777	0.32380	0.67294
+bfix	0.01000	pooled	LoL-align mode 1 (bits)	0.52866	0.22247	0.11314	0.31932
+bfix	0.01000	pooled	LoL-align mode 1 (pre-specified score)	0.25264	0.49849	0.26026	0.69851
+bfix	0.01000	group mean	LoL-align mode 1 (bits)	0.70236	0.16469	0.05645	0.25384
+bfix	0.01000	group mean	LoL-align mode 1 (pre-specified score)	0.47290	0.39414	0.25156	0.57521

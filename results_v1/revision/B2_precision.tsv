@@ -1,0 +1,25 @@
+tool	fpr	true_pairs	false_pairs	precision
+VIA search (score+Z)	0.00100	7326	1425	0.83716
+VIA search (score+Z)	0.00500	11888	7126	0.62522
+VIA aligner (Z)	0.00100	3926	1419	0.73452
+VIA aligner (Z)	0.00500	6430	7121	0.47450
+Foldseek (bits)	0.00100	4778	1372	0.77691
+Foldseek (bits)	0.00500	7026	6222	0.53034
+Foldseek iterative 0 (bits)	0.00100	5210	1381	0.79047
+Foldseek iterative 0 (bits)	0.00500	8090	6982	0.53676
+Foldseek iterative 3 (bits)	0.00100	5331	1356	0.79722
+Foldseek iterative 3 (bits)	0.00500	7587	6766	0.52860
+Foldseek TM mode (mean TM, weaker direction)	0.00100	4300	1422	0.75149
+Foldseek TM mode (mean TM, weaker direction)	0.00500	7261	7108	0.50532
+LoL-align mode 0 (bits)	0.00100	4771	1425	0.77001
+LoL-align mode 0 (bits)	0.00500	8180	7125	0.53447
+LoL-align mode 1 (bits)	0.00100	4821	1425	0.77185
+LoL-align mode 1 (bits)	0.00500	8299	7120	0.53823
+Reseek 3.01 (-log10 P)	0.00100	3032	1404	0.68350
+Reseek 3.01 (-log10 P)	0.00500	4667	7123	0.39584
+DaliLite (Z)	0.00100	3673	1380	0.72689
+DaliLite (Z)	0.00500	5635	6581	0.46128
+US-align (mean TM)	0.00100	4299	1425	0.75105
+US-align (mean TM)	0.00500	7482	7119	0.51243
+GTalign (mean TM)	0.00100	4301	1425	0.75114
+GTalign (mean TM)	0.00500	7559	7121	0.51492

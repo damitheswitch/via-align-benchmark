@@ -1,0 +1,16 @@
+search_with	budget	recall_1_36	pooled_recall_all	false_hits
+search	0.049%	68.489	61.363	800
+search	0.100%	72.354	66.085	1643
+search	0.500%	79.330	77.032	8218
+LoL-align	0.049%	67.306	59.163	800
+LoL-align	0.100%	71.154	63.939	1643
+LoL-align	0.500%	79.308	75.557	8218
+Foldseek	0.049%	67.974	59.699	793
+Foldseek	0.100%	71.406	63.912	1641
+Foldseek	0.500%	78.367	74.671	8123
+US-align	0.049%	66.602	58.519	799
+US-align	0.100%	70.608	63.268	1643
+US-align	0.500%	79.811	75.423	8218
+via aligner	0.049%	66.408	58.626	800
+via aligner	0.100%	70.292	63.053	1643
+via aligner	0.500%	79.100	75.074	8182

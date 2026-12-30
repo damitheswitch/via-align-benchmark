@@ -1,0 +1,7 @@
+tool	alpha	recall	lo	hi	eff_fpr
+GTalign (TM, longer)	0.0050	0.3509	0.2394	0.4759	0.0050
+GTalign (TM, longer)	0.0100	0.4197	0.3025	0.5453	0.0100
+LoL-align mode 0 (bits)	0.0050	0.4438	0.3474	0.5536	0.0050
+LoL-align mode 0 (bits)	0.0100	0.5227	0.4307	0.6180	0.0100
+LoL-align mode 1 (bits)	0.0050	0.4502	0.3524	0.5572	0.0050
+LoL-align mode 1 (bits)	0.0100	0.5271	0.4336	0.6264	0.0100

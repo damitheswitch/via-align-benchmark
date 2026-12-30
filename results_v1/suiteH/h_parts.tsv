@@ -1,0 +1,31 @@
+at	a	b	recall_a	recall_b	diff	lo	hi
+0.25%	search stage, pair score only	via aligner on the search candidates	0.48505	0.32914	0.15592	0.08162	0.24057
+0.25%	search stage, pair score only	via aligner (Z)	0.48505	0.28199	0.20306	0.13347	0.29802
+0.25%	search stage, pair score only	Foldseek (bits)	0.48505	0.32832	0.15673	0.10670	0.22835
+0.25%	search stage, pair score only	Foldseek iterative 0 (bits)	0.48505	0.37748	0.10758	0.05777	0.19462
+0.25%	via search (score+z)	search stage, pair score only	0.53719	0.48505	0.05213	0.01181	0.11935
+0.25%	via aligner on the search candidates	via aligner (Z)	0.32914	0.28199	0.04714	0.02457	0.08627
+0.25%	search stage, pair score only	LoL-align mode 0 (bits)	0.48505	0.35914	0.12592	0.06242	0.21804
+0.25%	via aligner on the search candidates	LoL-align mode 0 (bits)	0.32914	0.35914	-0.03000	-0.08559	0.03864
+0.25%	via search (score+z)	LoL-align mode 0 (bits)	0.53719	0.35914	0.17805	0.10704	0.28822
+0.25%	via aligner (Z)	LoL-align mode 0 (bits)	0.28199	0.35914	-0.07714	-0.14120	-0.01445
+0.434%	search stage, pair score only	via aligner on the search candidates	0.56350	0.40910	0.15440	0.06115	0.24776
+0.434%	search stage, pair score only	via aligner (Z)	0.56350	0.33223	0.23127	0.13461	0.34044
+0.434%	search stage, pair score only	Foldseek (bits)	0.56350	0.36646	0.19704	0.13163	0.26718
+0.434%	search stage, pair score only	Foldseek iterative 0 (bits)	0.56350	0.42744	0.13606	0.08592	0.22100
+0.434%	via search (score+z)	search stage, pair score only	0.63799	0.56350	0.07449	-0.00268	0.10847
+0.434%	via aligner on the search candidates	via aligner (Z)	0.40910	0.33223	0.07687	0.03496	0.11973
+0.434%	search stage, pair score only	LoL-align mode 0 (bits)	0.56350	0.42608	0.13742	0.08419	0.21734
+0.434%	via aligner on the search candidates	LoL-align mode 0 (bits)	0.40910	0.42608	-0.01698	-0.07296	0.05209
+0.434%	via search (score+z)	LoL-align mode 0 (bits)	0.63799	0.42608	0.21190	0.10767	0.27955
+0.434%	via aligner (Z)	LoL-align mode 0 (bits)	0.33223	0.42608	-0.09385	-0.15621	-0.02408
+0.25%	search stage, pair score only	Foldseek iterative 3 (bits)	0.48505	0.35757	0.12749	0.07181	0.21251
+0.434%	search stage, pair score only	Foldseek iterative 3 (bits)	0.56350	0.40021	0.16329	0.11459	0.24017
+0.25%	search stage, pair score only	LoL-align mode 1 (bits)	0.48505	0.36337	0.12168	0.06013	0.21260
+0.25%	via aligner on the search candidates	LoL-align mode 1 (bits)	0.32914	0.36337	-0.03423	-0.09073	0.03429
+0.25%	via search (score+z)	LoL-align mode 1 (bits)	0.53719	0.36337	0.17382	0.10522	0.28289
+0.25%	via aligner (Z)	LoL-align mode 1 (bits)	0.28199	0.36337	-0.08138	-0.14835	-0.01620
+0.434%	search stage, pair score only	LoL-align mode 1 (bits)	0.56350	0.43221	0.13129	0.07579	0.21755
+0.434%	via aligner on the search candidates	LoL-align mode 1 (bits)	0.40910	0.43221	-0.02311	-0.07965	0.04632
+0.434%	via search (score+z)	LoL-align mode 1 (bits)	0.63799	0.43221	0.20577	0.10176	0.27255
+0.434%	via aligner (Z)	LoL-align mode 1 (bits)	0.33223	0.43221	-0.09998	-0.16230	-0.02426

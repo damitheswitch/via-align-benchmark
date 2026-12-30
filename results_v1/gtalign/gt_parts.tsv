@@ -1,0 +1,101 @@
+at	a	b	recall_a	recall_b	diff	lo	hi
+0.25%	search stage, pair score only	via aligner (Z)	0.48505	0.28199	0.20306	0.13347	0.29802
+0.25%	search stage, pair score only	Foldseek (bits)	0.48505	0.32832	0.15673	0.10670	0.22835
+0.25%	search stage, pair score only	Foldseek iterative 0 (bits)	0.48505	0.37748	0.10758	0.05777	0.19462
+0.25%	via search (score+z)	search stage, pair score only	0.53719	0.48505	0.05213	0.01181	0.11935
+0.25%	via search (score+z)	GTalign (TM, longer)	0.53719	0.29057	0.24662	0.16750	0.34663
+0.25%	via aligner (Z)	GTalign (TM, longer)	0.28199	0.29057	-0.00857	-0.09691	0.08911
+0.25%	search stage, pair score only	GTalign (TM, longer)	0.48505	0.29057	0.19449	0.12190	0.28546
+0.25%	GTalign (TM, longer)	US-align (TM, longer)	0.29057	0.29024	0.00033	-0.00307	0.00518
+0.25%	GTalign (TM, longer)	DaliLite (Z)	0.29057	0.25091	0.03966	-0.07357	0.14042
+0.25%	GTalign (TM, longer)	Foldseek (bits)	0.29057	0.32832	-0.03776	-0.09623	0.01340
+0.25%	GTalign (TM, longer)	Foldseek iterative 0 (bits)	0.29057	0.37748	-0.08691	-0.13790	-0.03255
+0.25%	GTalign (TM, longer)	Foldseek TM mode (mean TM)	0.29057	0.32317	-0.03260	-0.05346	-0.01503
+0.25%	via aligner (Z)	LoL-align mode 0 (bits)	0.28199	0.35914	-0.07714	-0.14120	-0.01445
+0.25%	LoL-align mode 0 (bits)	Foldseek (bits)	0.35914	0.32832	0.03081	-0.00843	0.07141
+0.25%	LoL-align mode 0 (bits)	Foldseek iterative 0 (bits)	0.35914	0.37748	-0.01834	-0.05348	0.02545
+0.25%	LoL-align mode 0 (bits)	US-align (TM, longer)	0.35914	0.29024	0.06890	0.02499	0.11947
+0.25%	LoL-align mode 0 (bits)	DaliLite (Z)	0.35914	0.25091	0.10823	0.03005	0.18722
+0.434%	search stage, pair score only	via aligner (Z)	0.56350	0.33223	0.23127	0.13461	0.34044
+0.434%	search stage, pair score only	Foldseek (bits)	0.56350	0.36646	0.19704	0.13163	0.26718
+0.434%	search stage, pair score only	Foldseek iterative 0 (bits)	0.56350	0.42744	0.13606	0.08592	0.22100
+0.434%	via search (score+z)	search stage, pair score only	0.63799	0.56350	0.07449	-0.00268	0.10847
+0.434%	via search (score+z)	GTalign (TM, longer)	0.63799	0.33863	0.29935	0.21488	0.34936
+0.434%	via aligner (Z)	GTalign (TM, longer)	0.33223	0.33863	-0.00640	-0.09776	0.10341
+0.434%	search stage, pair score only	GTalign (TM, longer)	0.56350	0.33863	0.22487	0.16532	0.30167
+0.434%	GTalign (TM, longer)	US-align (TM, longer)	0.33863	0.33668	0.00195	-0.00280	0.00604
+0.434%	GTalign (TM, longer)	DaliLite (Z)	0.33863	0.29756	0.04107	-0.08179	0.15077
+0.434%	GTalign (TM, longer)	Foldseek (bits)	0.33863	0.36646	-0.02783	-0.10129	0.02371
+0.434%	GTalign (TM, longer)	Foldseek iterative 0 (bits)	0.33863	0.42744	-0.08881	-0.14497	-0.03582
+0.434%	GTalign (TM, longer)	Foldseek TM mode (mean TM)	0.33863	0.37948	-0.04085	-0.06302	-0.02163
+0.434%	via aligner (Z)	LoL-align mode 0 (bits)	0.33223	0.42608	-0.09385	-0.15621	-0.02408
+0.434%	LoL-align mode 0 (bits)	Foldseek (bits)	0.42608	0.36646	0.05962	0.01185	0.09059
+0.434%	LoL-align mode 0 (bits)	Foldseek iterative 0 (bits)	0.42608	0.42744	-0.00136	-0.03158	0.03638
+0.434%	LoL-align mode 0 (bits)	US-align (TM, longer)	0.42608	0.33668	0.08940	0.04031	0.14530
+0.434%	LoL-align mode 0 (bits)	DaliLite (Z)	0.42608	0.29756	0.12852	0.04443	0.20833
+0.5%	search stage, pair score only	via aligner (Z)	0.58390	0.34883	0.23507	0.13446	0.34975
+0.5%	search stage, pair score only	Foldseek (bits)	0.58390	0.38116	0.20273	0.13478	0.27839
+0.5%	search stage, pair score only	Foldseek iterative 0 (bits)	0.58390	0.43889	0.14501	0.09007	0.22851
+0.5%	via search (score+z)	search stage, pair score only	0.63799	0.58390	0.05409	-0.01618	0.09887
+0.5%	via search (score+z)	GTalign (TM, longer)	0.63799	0.35089	0.28709	0.21493	0.34351
+0.5%	via aligner (Z)	GTalign (TM, longer)	0.34883	0.35089	-0.00206	-0.09573	0.10327
+0.5%	search stage, pair score only	GTalign (TM, longer)	0.58390	0.35089	0.23301	0.17436	0.30667
+0.5%	GTalign (TM, longer)	US-align (TM, longer)	0.35089	0.34959	0.00130	-0.00247	0.00531
+0.5%	GTalign (TM, longer)	DaliLite (Z)	0.35089	0.30570	0.04519	-0.08589	0.15121
+0.5%	GTalign (TM, longer)	Foldseek (bits)	0.35089	0.38116	-0.03027	-0.10521	0.02471
+0.5%	GTalign (TM, longer)	Foldseek iterative 0 (bits)	0.35089	0.43889	-0.08799	-0.14735	-0.03434
+0.5%	GTalign (TM, longer)	Foldseek TM mode (mean TM)	0.35089	0.39391	-0.04302	-0.06582	-0.02156
+0.5%	via aligner (Z)	LoL-align mode 0 (bits)	0.34883	0.44377	-0.09494	-0.15584	-0.02610
+0.5%	LoL-align mode 0 (bits)	Foldseek (bits)	0.44377	0.38116	0.06261	0.01494	0.09419
+0.5%	LoL-align mode 0 (bits)	Foldseek iterative 0 (bits)	0.44377	0.43889	0.00488	-0.02518	0.03776
+0.5%	LoL-align mode 0 (bits)	US-align (TM, longer)	0.44377	0.34959	0.09418	0.04138	0.15267
+0.5%	LoL-align mode 0 (bits)	DaliLite (Z)	0.44377	0.30570	0.13807	0.04659	0.21214
+1%	search stage, pair score only	via aligner (Z)	0.68719	0.43482	0.25237	0.12923	0.37430
+1%	search stage, pair score only	Foldseek (bits)	0.68719	0.44751	0.23968	0.14538	0.32923
+1%	search stage, pair score only	Foldseek iterative 0 (bits)	0.68719	0.49677	0.19042	0.10836	0.26933
+1%	via search (score+z)	search stage, pair score only	0.63799	0.68719	-0.04921	-0.10212	0.00472
+1%	via search (score+z)	GTalign (TM, longer)	0.63799	0.41974	0.21825	0.16261	0.28054
+1%	via aligner (Z)	GTalign (TM, longer)	0.43482	0.41974	0.01508	-0.07356	0.12834
+1%	search stage, pair score only	GTalign (TM, longer)	0.68719	0.41974	0.26746	0.20955	0.32571
+1%	GTalign (TM, longer)	US-align (TM, longer)	0.41974	0.41740	0.00233	-0.00031	0.00572
+1%	GTalign (TM, longer)	DaliLite (Z)	0.41974	0.37997	0.03977	-0.09629	0.14857
+1%	GTalign (TM, longer)	Foldseek (bits)	0.41974	0.44751	-0.02778	-0.11003	0.03734
+1%	GTalign (TM, longer)	Foldseek iterative 0 (bits)	0.41974	0.49677	-0.07704	-0.14691	-0.01542
+1%	GTalign (TM, longer)	Foldseek TM mode (mean TM)	0.41974	0.46693	-0.04720	-0.07934	-0.01744
+1%	via aligner (Z)	LoL-align mode 0 (bits)	0.43482	0.52270	-0.08789	-0.14158	-0.02548
+1%	LoL-align mode 0 (bits)	Foldseek (bits)	0.52270	0.44751	0.07519	0.03070	0.10616
+1%	LoL-align mode 0 (bits)	Foldseek iterative 0 (bits)	0.52270	0.49677	0.02593	-0.00167	0.05652
+1%	LoL-align mode 0 (bits)	US-align (TM, longer)	0.52270	0.41740	0.10530	0.03598	0.18421
+1%	LoL-align mode 0 (bits)	DaliLite (Z)	0.52270	0.37997	0.14273	0.05922	0.20798
+0.25%	search stage, pair score only	Foldseek iterative 3 (bits)	0.48505	0.35757	0.12749	0.07181	0.21251
+0.25%	GTalign (TM, longer)	Foldseek iterative 3 (bits)	0.29057	0.35757	-0.06700	-0.11549	-0.02276
+0.25%	LoL-align mode 0 (bits)	Foldseek iterative 3 (bits)	0.35914	0.35757	0.00157	-0.03497	0.03928
+0.434%	search stage, pair score only	Foldseek iterative 3 (bits)	0.56350	0.40021	0.16329	0.11459	0.24017
+0.434%	GTalign (TM, longer)	Foldseek iterative 3 (bits)	0.33863	0.40021	-0.06157	-0.11443	-0.01734
+0.434%	LoL-align mode 0 (bits)	Foldseek iterative 3 (bits)	0.42608	0.40021	0.02588	-0.00722	0.05782
+0.5%	search stage, pair score only	Foldseek iterative 3 (bits)	0.58390	0.41160	0.17230	0.12156	0.25146
+0.5%	GTalign (TM, longer)	Foldseek iterative 3 (bits)	0.35089	0.41160	-0.06071	-0.11086	-0.01328
+0.5%	LoL-align mode 0 (bits)	Foldseek iterative 3 (bits)	0.44377	0.41160	0.03217	0.00065	0.06261
+1%	search stage, pair score only	Foldseek iterative 3 (bits)	0.68719	0.46021	0.22698	0.14692	0.29373
+1%	GTalign (TM, longer)	Foldseek iterative 3 (bits)	0.41974	0.46021	-0.04047	-0.10698	0.00660
+1%	LoL-align mode 0 (bits)	Foldseek iterative 3 (bits)	0.52270	0.46021	0.06250	0.02241	0.08873
+0.25%	via aligner (Z)	LoL-align mode 1 (bits)	0.28199	0.36337	-0.08138	-0.14835	-0.01620
+0.25%	LoL-align mode 1 (bits)	Foldseek (bits)	0.36337	0.32832	0.03505	-0.00401	0.07724
+0.25%	LoL-align mode 1 (bits)	Foldseek iterative 3 (bits)	0.36337	0.35757	0.00580	-0.02958	0.04337
+0.25%	LoL-align mode 1 (bits)	US-align (TM, longer)	0.36337	0.29024	0.07313	0.03070	0.12175
+0.25%	LoL-align mode 1 (bits)	DaliLite (Z)	0.36337	0.25091	0.11246	0.03190	0.19434
+0.434%	via aligner (Z)	LoL-align mode 1 (bits)	0.33223	0.43221	-0.09998	-0.16230	-0.02426
+0.434%	LoL-align mode 1 (bits)	Foldseek (bits)	0.43221	0.36646	0.06575	0.01283	0.09783
+0.434%	LoL-align mode 1 (bits)	Foldseek iterative 3 (bits)	0.43221	0.40021	0.03201	-0.00264	0.06348
+0.434%	LoL-align mode 1 (bits)	US-align (TM, longer)	0.43221	0.33668	0.09554	0.04564	0.15280
+0.434%	LoL-align mode 1 (bits)	DaliLite (Z)	0.43221	0.29756	0.13465	0.04579	0.21650
+0.5%	via aligner (Z)	LoL-align mode 1 (bits)	0.34883	0.45023	-0.10139	-0.16198	-0.02772
+0.5%	LoL-align mode 1 (bits)	Foldseek (bits)	0.45023	0.38116	0.06906	0.01694	0.10125
+0.5%	LoL-align mode 1 (bits)	Foldseek iterative 3 (bits)	0.45023	0.41160	0.03863	0.00388	0.06850
+0.5%	LoL-align mode 1 (bits)	US-align (TM, longer)	0.45023	0.34959	0.10063	0.04694	0.15987
+0.5%	LoL-align mode 1 (bits)	DaliLite (Z)	0.45023	0.30570	0.14452	0.04830	0.22102
+1%	via aligner (Z)	LoL-align mode 1 (bits)	0.43482	0.52710	-0.09228	-0.14591	-0.02639
+1%	LoL-align mode 1 (bits)	Foldseek (bits)	0.52710	0.44751	0.07959	0.03116	0.11202
+1%	LoL-align mode 1 (bits)	Foldseek iterative 3 (bits)	0.52710	0.46021	0.06689	0.02768	0.09359
+1%	LoL-align mode 1 (bits)	US-align (TM, longer)	0.52710	0.41740	0.10969	0.04151	0.19129
+1%	LoL-align mode 1 (bits)	DaliLite (Z)	0.52710	0.37997	0.14713	0.05949	0.21443

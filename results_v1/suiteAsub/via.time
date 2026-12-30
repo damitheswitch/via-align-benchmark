@@ -1,0 +1,28 @@
+note: 2 files hold several models; the first of each was read; --verbose names them
+search: 30 queries against 15220 targets
+note: the search does a limited amount of work for chains with many relatives; this is normal, but some weak hits may be missing
+alignment of the hits
+the table is in ~/vabench/results/suiteAsub/via.tsv: 9365 hits for 30 queries
+	Command being timed: "via-align search ~/vabench/results/suiteAsub/q ~/vabench/db/scope40_via ~/vabench/results/suiteAsub/via.tsv"
+	User time (seconds): 156.53
+	System time (seconds): 9.55
+	Percent of CPU this job got: 1002%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:16.56
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1828108
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1278
+	Minor (reclaiming a frame) page faults: 274395
+	Voluntary context switches: 25467
+	Involuntary context switches: 1073
+	Swaps: 0
+	File system inputs: 569400
+	File system outputs: 3320
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

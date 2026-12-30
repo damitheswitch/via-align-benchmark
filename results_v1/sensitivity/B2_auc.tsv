@@ -1,0 +1,13 @@
+tool	auc
+via search (score+z), print cut-off lowered	0.8973
+via search (score+z)	0.8175
+via aligner (Z)	0.8943
+US-align (mean TM)	0.8842
+GTalign (mean TM)	0.8907
+US-align (TM, longer)	0.8299
+GTalign (TM, longer)	0.8338
+Foldseek TM mode (mean TM)	0.8663
+LoL-align mode 0 (bits)	0.8617
+LoL-align mode 0 (pre-specified score)	0.8863
+Foldseek (bits)	0.8524
+Foldseek iterative 0 (bits)	0.8452

@@ -1,0 +1,31 @@
+measure	rule	tool	value	lead_of_search	lo	hi
+recall, 1-36 known, 0.5% FPR	strict	search	79.5450	0.0000	0.0000	0.0000
+recall, 1-36 known, 0.5% FPR	ties shared	search	79.5450	0.0000	0.0000	0.0000
+recall, 1-36 known, 0.5% FPR	strict	LoL-align	71.4488	8.0963	5.1106	11.0435
+recall, 1-36 known, 0.5% FPR	ties shared	LoL-align	71.4488	8.0963	5.1106	11.0435
+recall, 1-36 known, 0.5% FPR	strict	Foldseek	66.4943	13.0508	10.1796	16.5679
+recall, 1-36 known, 0.5% FPR	ties shared	Foldseek	66.6311	12.9140	9.8020	16.1608
+recall, 1-36 known, 0.5% FPR	strict	US-align	70.0515	9.4935	5.5468	13.1176
+recall, 1-36 known, 0.5% FPR	ties shared	US-align	70.0515	9.4935	5.5468	13.1176
+recall, 1-36 known, 0.5% FPR	strict	via aligner	65.8728	13.6722	9.5441	18.2367
+recall, 1-36 known, 0.5% FPR	ties shared	via aligner	65.8728	13.6722	9.4381	18.1533
+true share of decided hits, one false hit per query	strict	search	74.0849	0.0000	0.0000	0.0000
+true share of decided hits, one false hit per query	ties shared	search	74.0849	0.0000	0.0000	0.0000
+true share of decided hits, one false hit per query	strict	LoL-align	65.2021	8.8828	6.8756	10.8680
+true share of decided hits, one false hit per query	ties shared	LoL-align	65.0655	9.0194	7.0278	11.1417
+true share of decided hits, one false hit per query	strict	Foldseek	68.7083	5.3765	3.5624	7.1882
+true share of decided hits, one false hit per query	ties shared	Foldseek	67.4760	6.6089	5.5248	7.8022
+true share of decided hits, one false hit per query	strict	US-align	60.4156	13.6692	11.2019	16.8606
+true share of decided hits, one false hit per query	ties shared	US-align	60.4156	13.6692	11.1988	16.8748
+true share of decided hits, one false hit per query	strict	via aligner	63.2644	10.8205	8.7611	13.0725
+true share of decided hits, one false hit per query	ties shared	via aligner	63.2401	10.8448	8.8759	13.1399
+queries with a true hit, one false hit per query	strict	search	78.8340	0.0000	0.0000	0.0000
+queries with a true hit, one false hit per query	ties shared	search	78.8340	0.0000	0.0000	0.0000
+queries with a true hit, one false hit per query	strict	LoL-align	64.3853	14.4487	10.3977	18.8370
+queries with a true hit, one false hit per query	ties shared	LoL-align	64.6388	14.1952	10.2707	18.5408
+queries with a true hit, one false hit per query	strict	Foldseek	69.7085	9.1255	6.3387	11.6251
+queries with a true hit, one false hit per query	ties shared	Foldseek	70.1613	8.6726	6.0019	11.2363
+queries with a true hit, one false hit per query	strict	US-align	55.3866	23.4474	19.3631	28.1971
+queries with a true hit, one false hit per query	ties shared	US-align	55.3866	23.4474	19.3631	28.1971
+queries with a true hit, one false hit per query	strict	via aligner	57.2877	21.5463	17.0294	25.1266
+queries with a true hit, one false hit per query	ties shared	via aligner	57.3058	21.5282	17.0290	25.0349

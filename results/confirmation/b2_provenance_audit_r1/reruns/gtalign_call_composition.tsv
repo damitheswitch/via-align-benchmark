@@ -1,0 +1,4 @@
+test	pairs	share_changed	median_change_all	median_change_if_changed	p95_change	largest_change	note
+repeat	600	0.0	0.0	0.0	0.0	0.0	identical call
+more_queries	600	0.3917	0.0	0.0095	0.0338	0.0863	12 more queries
+more_targets	600	0.2933	0.0	0.0073	0.0282	0.0743	50 more targets

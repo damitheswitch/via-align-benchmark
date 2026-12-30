@@ -1,0 +1,151 @@
+kind	query	target	h_id	known	mean_tm	search	h_name	f_name	x_name
+search alone	e8umfA04	e6rjgC2	1003.1	8	0.365	9.130	CRISPR-associated endonuclease Cas9 wedge domain	CRISPR_Cas9_WED	CRISPR-associated endonuclease Cas9 wedge domain
+search alone	e8umfA04	e6je4K5	1003.1	8	0.394	6.025			
+search alone	e8umfA04	e6je3A04	1003.1	8	0.416	9.578	CRISPR-associated endonuclease Cas9 wedge domain	Cas9_6th	CRISPR-associated endonuclease Cas9 wedge domain
+search alone	e8umfA04	e5axwA6	1003.1	8	0.399	4.860	CRISPR-associated endonuclease Cas9 wedge domain	CRISPR_Cas9_WED	CRISPR-associated endonuclease Cas9 wedge domain
+search alone	e8jtjA04	e5x2gA5	1003.1	8	0.229	0.824	CRISPR-associated endonuclease Cas9 wedge domain	CjCas9_WED-like	CRISPR-associated endonuclease Cas9 wedge domain
+search alone	e9i7sK1	e1rw2A1	109.12	14	0.409	-0.196	C-terminal domain of Ku80	Ku_PK_bind	Repetitive alpha hairpins
+search alone	e9sobA164	e4bzjC1	109.21	26	0.281	11.765	Nucleoporin NUP85/Nucleoporin NUP145 C-terminal domain	Sec16_C	Repetitive alpha hairpins
+search alone	e9sobA164	e3mzkB1	109.21	26	0.359	7.982	Nucleoporin NUP85/Nucleoporin NUP145 C-terminal domain	Sec16_C,Sec16	Repetitive alpha hairpins
+search alone	e8qqhAAA02	e6jowA1	11.31	6	0.398	2.907	Beta-galactosidase LacA beta-sandwich domain	GLMA-like_C	Immunoglobulin-like beta-sandwich
+search alone	e8qqhAAA02	e5gslA4	11.31	6	0.387	3.462	Beta-galactosidase LacA beta-sandwich domain	GLMA-like_C	Immunoglobulin-like beta-sandwich
+search alone	e9y6s9K1	e3kesB1	12.5	20	0.399	5.485	ZU5/Nup98-C/GAIN-B autoproteolytic domain-related	Nucleoporin2	Glycosyl hydrolase domain-like
+search alone	e9ivcC2	e3w36A2	180.1	22	0.362	6.388	Acid phosphatase/Vanadium-dependent haloperoxidase	DUF6851	Acid phosphatase/Vanadium-dependent haloperoxidase
+search alone	e9layB2	e8acyA1	187.1	24	0.414	12.386	alpha-helical ferredoxin	Fer4-S4_NqrA	alpha-helical ferredoxin-like
+search alone	e9o0bA2	e6kgx3101	239.3	24	0.281	3.081			
+search alone	e9nvtA1	e6kgx3101	239.3	24	0.274	2.615			
+search alone	e9z2nA2	e1iq8A2	243.6	13	0.374	10.807	Pre-PUA domain	TGT_C1,TGT_C2	Cystatin-like
+search alone	e9z2nA2	e1q7hA2	243.6	13	0.443	5.818	Pre-PUA domain	DUF1947	Cystatin-like
+search alone	e9z2nA2	e3r90A2	243.6	13	0.406	4.792	Pre-PUA domain	Pre-PUA	Cystatin-like
+search alone	e9mt5B1	e6gkwA1	2499.2	34	0.279	3.792	Domain III of tail sheath protein Gp18	Phage_sheath_1	Subtilisin-like
+search alone	e9euiA2	e5n8nB2	283.2	30	0.421	10.727	gpW/gp25-like	VipB_2	Creatinase/aminopeptidase-like
+search alone	e9qqvA1	e5i3eA1	300.1	34	0.388	4.841	Phospholipase D/nuclease	DNase_II	Phospholipase D/nuclease
+search alone	e9qqvA2	e5i3eA1	300.1	34	0.403	7.498	Phospholipase D/nuclease	DNase_II	Phospholipase D/nuclease
+search alone	e23gdD4	e2x5316	3071.1	23	0.361	4.439	C-terminal insertion domain in phage tail proteins	Caud_bapl16_3rd	C-terminal insertion domain in phage tail proteins
+search alone	e9uxvB2	e5ljmA1	320.4	19	0.404	4.840	PUB domain	SPATA2_PUB-like	R3H domain-like
+search alone	e9wo1A2	e4nwrE1	324.1	29	0.326	1.295			
+search alone	e9wo1A2	e3fuyB1	324.1	29	0.319	0.745			
+search alone	e9cuyO2	e2l26A2	3261.1	16	0.407	1.999	amino-terminal domain of OmpATb	BON_like	amino-terminal domain of OmpATb
+search alone	e9g8sM2	e2l26A2	3261.1	16	0.390	3.432	amino-terminal domain of OmpATb	BON_like	amino-terminal domain of OmpATb
+search alone	e9ub5A1	e8jshA2	328.3	9	0.421	3.937			
+search alone	e8xqwQ02	e4ev1A1	3397.1	4	0.320	4.258			
+search alone	e8xqwQ02	e4e6zA3	3397.1	4	0.403	10.314			
+search alone	e8xksI02	e4ev1A1	3397.1	4	0.373	6.213			
+search alone	e9urzD1	e7pkzA1	3529.1	22	0.260	-0.201	Major vault protein (MVP) structural repeat domain	Vault_2	Major vault protein (MVP) structural repeat domain
+search alone	e9z7uG1	e4hl8A3	3529.1	22	0.398	0.687	Major vault protein (MVP) structural repeat domain	Vault_2	Major vault protein (MVP) structural repeat domain
+search alone	e30xhC1	e7jtiD2	3694.1	19	0.411	5.943	Tail specific protease helical domain	Peptidase_S41_N	Tail specific protease helical domain
+search alone	e30xhC1	e3djaA2	3694.1	19	0.391	4.708			
+search alone	e30xhC1	e3k50A3	3694.1	19	0.310	1.158	Tail specific protease helical domain	Pept_S41_N	Tail specific protease helical domain
+search alone	e9jwnA3	e8hnwA1	3819.1	22	0.287	0.283	CRISPR-associated endonuclease Cas9 alpha-helical lobe	Cas9_BH-REC1	CRISPR-associated endonuclease Cas9 alpha-helical lobe
+search alone	e9jwnA3	e5axwA1	3819.1	22	0.258	2.019			
+search alone	e9jwnA3	e6je4K2	3819.1	22	0.250	-0.329	CRISPR-associated endonuclease Cas9 alpha-helical lobe	Cas9_a	CRISPR-associated endonuclease Cas9 alpha-helical lobe
+search alone	e9jwnA6	e5b2tB3	3820.1	16	0.444	5.249	CRISPR-associated endonuclease Cas9 C-terminal domain	Cas9_PI	CRISPR-associated endonuclease Cas9 C-terminal domain
+search alone	e9ftfA01	e5a22A5	3995.1	4	0.451	13.955	Vesicular stomatitis virus L polymerase connector domain	Methyltrans_Mon_1st	Vesicular stomatitis virus L polymerase connector domain
+search alone	e8kdbA05	e6uebA05	3995.1	4	0.466	11.908	Vesicular stomatitis virus L polymerase connector domain	Methyltrans_Mon_1st	Vesicular stomatitis virus L polymerase connector domain
+search alone	e8kdbA05	e6u1xA6	3995.1	4	0.465	14.843	Vesicular stomatitis virus L polymerase connector domain	Methyltrans_Mon_1st	Vesicular stomatitis virus L polymerase connector domain
+search alone	e9e15A2	e2wpnA1	4024.1	24	0.401	20.720	Fe-S cluster-binding domain in nickel-iron hydrogenase small subunit	NiFe_hyd_SSU_C	Fe-S cluster-binding domain in nickel-iron hydrogenase small subunit
+search alone	e9e15A2	e6ehqT2	4024.1	24	0.411	19.759	Fe-S cluster-binding domain in nickel-iron hydrogenase small subunit	NiFe_hyd_SSU_C	Fe-S cluster-binding domain in nickel-iron hydrogenase small subunit
+search alone	e8xkuA03	e3b4rA1	4070.1	12	0.394	9.701	FtsH protease domain-like	Peptidase_M50	FtsH protease domain-like
+search alone	e11xuB11	e2p63D1	4144.2	3	0.466	5.186	D domain of Cdc4 and beta-TrCP	CDC4_D	YejL-like
+search alone	e9mojB1	e6rawH1	4163.1	24	0.440	0.910	GINS helical bundle-like	Sld5	GINS helical bundle-like
+search alone	e9wwjC1	e7binb01	4167.1	9	0.308	3.635	Flagellar hook protein flgE D1 domain	Flg_bbr_C	Flagellar hook protein flgE D1 domain
+search alone	e9lw9D1	e8fvhN1	4275.1	14	0.368	7.370	Hypothetical protein YqbG-like	DUF4054	Hypothetical protein YqbG-like
+search alone	e9lw9D1	e8tvua1	4275.1	14	0.356	2.419	Hypothetical protein YqbG-like	P22_Tail-4	Hypothetical protein YqbG-like
+search alone	e9lbnI1	e8es4C01	4275.1	14	0.431	4.050	Hypothetical protein YqbG-like	Tube	Hypothetical protein YqbG-like
+search alone	e9lbnI1	e8tvua1	4275.1	14	0.447	5.469	Hypothetical protein YqbG-like	P22_Tail-4	Hypothetical protein YqbG-like
+search alone	e9jlfb1	e8hqoS1	4275.1	14	0.434	12.385			
+search alone	e9jlfb1	e8es4C01	4275.1	14	0.359	2.258	Hypothetical protein YqbG-like	Tube	Hypothetical protein YqbG-like
+search alone	e9vxvA1	e6ty8A1	4963.1	23	0.390	10.900	N-terminal additional helical subdomain in reovirus polymerase lambda3	CPV_RdRP_N	N-terminal additional helical subdomain in reovirus polymerase lambda3
+search alone	e9vxvA1	e6oj3P4	4963.1	23	0.368	14.721	N-terminal additional helical subdomain in reovirus polymerase lambda3	RdRP_4	N-terminal additional helical subdomain in reovirus polymerase lambda3
+search alone	e9sdbG1	e7n4tA2	5058.1	14	0.447	0.307	Mechanosensitive channel protein MscS (YggB), transmembrane region	MS_channel_1st	Mechanosensitive channel protein MscS (YggB), transmembrane region
+search alone	e9z6nB1	e5ogeA2	5059.1	22	0.411	-0.023			
+search alone	e9z6nB1	e5y78B1	5059.1	22	0.399	7.305	Drug/Metabolite transporter	TPT	Drug/Metabolite transporter
+search alone	e9if7LB2	e1mp1A1	592.1	10	0.433	0.587	PWI domain	PWI	PWI domain-like
+search alone	e9vqoA1	e1uurA3	603.2	15	0.437	0.629	STAT	Dict-STAT-coil	STAT-like
+search alone	e8rdeD1	e6z3mc1	6129.1	17	0.395	13.726	Repulsive guidance molecule (RGM) family	RGM_C	Repulsive guidance molecule (RGM) family
+search alone	e9if7SC2	e6bk8O2	7101.1	1	0.453	17.803	Prp8-binding region of SLU7	Slu7	Prp8-binding region of SLU7
+search alone	e9vuqE1	e5knkB1	7558.1	5	0.337	10.442	Glycerol-3-phosphate (1)-acyltransferase	Lip_A_acyltrans	Glycerol-3-phosphate (1)-acyltransferase
+search alone	e9vuqE1	e1iuqA1	7558.1	5	0.377	14.899	Glycerol-3-phosphate (1)-acyltransferase	Acyltransferase,GPAT_N	Glycerol-3-phosphate (1)-acyltransferase
+search alone	e9vuqE1	e5kymA1	7558.1	5	0.457	18.083	Glycerol-3-phosphate (1)-acyltransferase	Acyltransferase	Glycerol-3-phosphate (1)-acyltransferase
+search alone	e9vuqE1	e5f2tB1	7558.1	5	0.366	14.254	Glycerol-3-phosphate (1)-acyltransferase	Lip_A_acyltrans	Glycerol-3-phosphate (1)-acyltransferase
+search alone	e9vuqE1	e8ia1A01	7558.1	5	0.402	14.207	Glycerol-3-phosphate (1)-acyltransferase	Acyltransferase,GPAT_N	Glycerol-3-phosphate (1)-acyltransferase
+search alone	e9u75A1	e4xm5A1	821.1	17	0.383	11.742	GIY-YIG endonuclease	GIY-YIG	GIY-YIG endonuclease
+search alone	e9ycvC3	e1rniA1	862.1	26	0.365	12.781	Prim-pol domain	Prim-Pol	Prim-pol domain
+search alone	e9f7eB1	e1ni5A1	865.1	16	0.411	2.930	PheT/TilS domain	TilS_C	PheT/TilS domain
+search alone	e9lwkA1	e7qcdA04	874.1	27	0.401	17.943			
+search misses	e9n71A2	e2vbeA2	11.21	11	0.436	-6.720	Ig-like domain in tailspike protein	Tailspike_C	Immunoglobulin-like beta-sandwich
+search misses	e9ygyB1	e5t76A1	1134.1	12	0.504	-0.588			
+search misses	e9ivcD1	e8esvB01	174.1	7	0.473	-2.114	Tetraspanin transmembrane domain	Tetraspanin	Tetraspanin transmembrane domain
+search misses	e9e0hA1	e8esvB01	174.1	7	0.442	-3.435	Tetraspanin transmembrane domain	Tetraspanin	Tetraspanin transmembrane domain
+search misses	e9lwjJ1	e2cazC1	192.15	14	0.560	-1000000000.000	Endosomal sorting complex assembly domains	Mod_r	Long alpha-hairpin
+search misses	e9lwjJ1	e2cazD1	192.15	14	0.575	-1000000000.000	Endosomal sorting complex assembly domains	Vps23_core	Long alpha-hairpin
+search misses	e9lwjJ1	e6vmeK1	192.15	14	0.513	-1000000000.000	Endosomal sorting complex assembly domains	Mod_r	Long alpha-hairpin
+search misses	e9xw3A2	e6zrnD1	192.22	6	0.530	-1000000000.000	Ral binding domain of RLIP76	RLIP76_Ral-bd	Long alpha-hairpin
+search misses	e9xw3A2	e6zrnC1	192.22	6	0.502	-1000000000.000	Ral binding domain of RLIP76	RLIP76_Ral-bd	Long alpha-hairpin
+search misses	e9xw3A2	e6zqtC1	192.22	6	0.502	-1000000000.000	Ral binding domain of RLIP76	RLIP76_Ral-bd	Long alpha-hairpin
+search misses	e9xw3A2	e2kwhA1	192.22	6	0.475	-1000000000.000	Ral binding domain of RLIP76	RLIP76_Ral-bd	Long alpha-hairpin
+search misses	e9xw3A2	e2mbgA1	192.22	6	0.483	-1000000000.000	Ral binding domain of RLIP76	RLIP76_Ral-bd	Long alpha-hairpin
+search misses	e9nnfA1	e5szgA2	192.29	20	0.552	-1000000000.000	bMERB domain (bivalent Mical/EHBP Rab binding)	bMERB_dom	Long alpha-hairpin
+search misses	e9nnfA1	e6zsiC1	192.29	20	0.512	-1000000000.000	bMERB domain (bivalent Mical/EHBP Rab binding)	bMERB_dom	Long alpha-hairpin
+search misses	e8qadA02	e5szgA2	192.29	20	0.440	-1000000000.000	bMERB domain (bivalent Mical/EHBP Rab binding)	bMERB_dom	Long alpha-hairpin
+search misses	e11soA2	e6egcA1	192.29	20	0.404	-8.759			
+search misses	e11soA2	e8gl3A1	192.29	20	0.366	-1000000000.000			
+search misses	e9o19H2	e1fs0E2	192.6	20	0.539	-1000000000.000	Epsilon subunit of F1F0-ATP synthase C-terminal domain	ATP-synt_DE	Long alpha-hairpin
+search misses	e9itjR02	e1fs0E2	192.6	20	0.474	-1000000000.000	Epsilon subunit of F1F0-ATP synthase C-terminal domain	ATP-synt_DE	Long alpha-hairpin
+search misses	e9itjR02	e6rd4R02	192.6	20	0.503	-1000000000.000			
+search misses	e9m3iA1	e4fi5A1	192.8	21	0.478	-1.327	Eukaryotic DNA topoisomerase I, dispensable insert domain	Hanta_nucleocap	Long alpha-hairpin
+search misses	e9m3iA1	e1c1gA02	192.8	21	0.581	-1000000000.000	Eukaryotic DNA topoisomerase I, dispensable insert domain	Tropomyosin	Long alpha-hairpin
+search misses	e9m3iA1	e2k48A1	192.8	21	0.436	-1.326			
+search misses	e9m3iA1	e6otnA1	192.8	21	0.585	-1000000000.000	Eukaryotic DNA topoisomerase I, dispensable insert domain	Tropomyosin	Long alpha-hairpin
+search misses	e9m3iA1	e6z26B1	192.8	21	0.570	-1000000000.000			
+search misses	e9t3eB1	e4fi5A1	192.8	21	0.483	-1000000000.000	Eukaryotic DNA topoisomerase I, dispensable insert domain	Hanta_nucleocap	Long alpha-hairpin
+search misses	e9t3eB1	e1c1gA02	192.8	21	0.783	-1000000000.000	Eukaryotic DNA topoisomerase I, dispensable insert domain	Tropomyosin	Long alpha-hairpin
+search misses	e9t3eB1	e2k48A1	192.8	21	0.486	-1000000000.000			
+search misses	e9t3eB1	e6otnA1	192.8	21	0.745	-1000000000.000	Eukaryotic DNA topoisomerase I, dispensable insert domain	Tropomyosin	Long alpha-hairpin
+search misses	e9t3eB1	e6z26B1	192.8	21	0.743	-1000000000.000			
+search misses	e30dr21	e1c1gA02	192.8	21	0.595	-1000000000.000	Eukaryotic DNA topoisomerase I, dispensable insert domain	Tropomyosin	Long alpha-hairpin
+search misses	e30dr21	e6otnA1	192.8	21	0.616	-1000000000.000	Eukaryotic DNA topoisomerase I, dispensable insert domain	Tropomyosin	Long alpha-hairpin
+search misses	e30dr21	e6z26B1	192.8	21	0.619	-1000000000.000			
+search misses	e9e5c2m3	e3tdgA4	243.4	8	0.254	-1.193	DsbC/DsbG N-terminal domain-like	DsbG_N	Cystatin-like
+search misses	e9kanA01	e5dyrA1	304.56	26	0.267	-1000000000.000			
+search misses	e9f8yD1	e6eriAz1	310.2	26	0.208	-1000000000.000	Ribosome recycling factor, RRF	RRF	RRF/tRNA synthetase additional domain-like
+search misses	e9kclB1	e5avqB1	3278.1	13	0.322	-1000000000.000	Transmembrane helix in sodium-potassium ATPase beta subunit	Na_K-ATPase	Transmembrane helix in sodium-potassium ATPase beta subunit
+search misses	e9vhmA1	e6zvrF1	3291.1	22	0.376	-5.506	Charged multivesicular body protein 3 (CHMP3)-related	PspA_IM30	Charged multivesicular body protein 3 (CHMP3)-related
+search misses	e9vhmA1	e7zcgB1	3291.1	22	0.385	-1000000000.000	Charged multivesicular body protein 3 (CHMP3)-related	Snf7	Charged multivesicular body protein 3 (CHMP3)-related
+search misses	e9fn1U1	e3frsA1	3291.1	22	0.400	-1000000000.000	Charged multivesicular body protein 3 (CHMP3)-related	Ist1	Charged multivesicular body protein 3 (CHMP3)-related
+search misses	e9s99B1	e7zrvE01	3291.1	22	0.481	-0.862	Charged multivesicular body protein 3 (CHMP3)-related	CC2D1A-B_DM14	Charged multivesicular body protein 3 (CHMP3)-related
+search misses	e9urzD1	e4v60A11	3529.1	22	0.386	-1.763			
+search misses	e9urzB1	e4v60A11	3529.1	22	0.415	-0.570			
+search misses	e9y6s0d1	e5vykC3	3602.1	5	0.541	-1000000000.000			
+search misses	e9slcG1	e3dl8F1	3660.1	7	0.491	-0.552	Protein-export membrane protein secG	SecG	Protein-export membrane protein secG
+search misses	e12duR1	e6jzta3	3747.1	8	0.542	-1000000000.000	Flagellar hook protein FlgE D0 domain	Flg_bbr_C	Flagellar hook protein FlgE D0 domain
+search misses	e12duR1	e6jztA03	3747.1	8	0.542	-1000000000.000	Flagellar hook protein FlgE D0 domain	Flg_bbr_C	Flagellar hook protein FlgE D0 domain
+search misses	e9ruxA1	e6f1tx1	3755.3	23	0.255	-1000000000.000	CT398 helical hairpin	Spindly	YscO-like
+search misses	e9mhgC1	e7kzmX11	3755.3	23	0.426	-1000000000.000			
+search misses	e9mhgC1	e6snzA1	3755.3	23	0.440	-1000000000.000	CT398 helical hairpin	Filament	YscO-like
+search misses	e9mhgC1	e6f1tx1	3755.3	23	0.296	-1000000000.000	CT398 helical hairpin	Spindly	YscO-like
+search misses	e9mhgC1	e7moqZ1	3755.3	23	0.413	-1000000000.000	CT398 helical hairpin	ODAD1_CC	YscO-like
+search misses	e9e5c1r4	e6snzA1	3755.3	23	0.382	-1000000000.000	CT398 helical hairpin	Filament	YscO-like
+search misses	e9yg5D1	e4phqC1	3758.1	35	0.353	-1000000000.000	Bacterial hemolysins	HlyE	Bacterial hemolysins-like
+search misses	e9yg5D1	e6r1jJ1	3758.1	35	0.319	-1000000000.000			
+search misses	e9yg5D1	e1qoyA1	3758.1	35	0.345	-1000000000.000	Bacterial hemolysins	HlyE	Bacterial hemolysins-like
+search misses	e12duL1	e5fmnB1	3826.1	13	0.586	-0.564	Copper-sensitive operon repressor (CsoR)	Trns_repr_metal	Copper-sensitive operon repressor (CsoR)
+search misses	e9mojB1	e8xgcB02	4163.1	24	0.436	-0.872	GINS helical bundle-like	Sld5	GINS helical bundle-like
+search misses	e9vkpb1	e6oqrX1	5046.1	27	0.678	-1000000000.000	F-type ATP synthase subunit b	ATP-synt_B	F-type ATP synthase subunit b
+search misses	e9vkpb1	e5filT1	5046.1	27	0.550	-1000000000.000	F-type ATP synthase subunit b	Mt_ATP-synt_B	F-type ATP synthase subunit b
+search misses	e9vkpb1	e7p2yp1	5046.1	27	0.537	-1000000000.000	F-type ATP synthase subunit b	ATP-synt_B	F-type ATP synthase subunit b
+search misses	e9vkpb1	e6ziqb1	5046.1	27	0.491	-1000000000.000	F-type ATP synthase subunit b	Mt_ATP-synt_B	F-type ATP synthase subunit b
+search misses	e9i8vE2	e1ov9B1	559.1	4	0.474	-1000000000.000	H-NS histone-like proteins, N-terminal domain	Histone_HNS_N	H-NS histone-like proteins, N-terminal domain
+search misses	e9phhA1	e1aepA1	601.20	2	0.466	-4.089			
+search misses	e8s05B3	e6fpyB3	601.48	4	0.447	-1000000000.000			
+search misses	e9sobI1	e5cwsJ1	6158.1	7	0.485	-1000000000.000	Nucleoporin p58/p45 helical region	Nup49_C	Nucleoporin p58/p45 helical region
+search misses	e9sobI1	e4jo7E1	6158.1	7	0.362	-1000000000.000	Nucleoporin p58/p45 helical region	Nucleoporin_FG2	Nucleoporin p58/p45 helical region
+search misses	e9sobI1	e2oszA1	6158.1	7	0.376	-1000000000.000	Nucleoporin p58/p45 helical region	Nucleoporin_FG2	Nucleoporin p58/p45 helical region
+search misses	e9sobI1	e4jo7G1	6158.1	7	0.366	-1000000000.000	Nucleoporin p58/p45 helical region	Nucleoporin_FG2	Nucleoporin p58/p45 helical region
+search misses	e9ftdA2	e4cmrA2	632.1	17	0.487	-2.649	Families 57/38 glycoside transferase middle domain	PSMA-like_C	immunoglobulin/albumin-binding domain-like
+search misses	e9r3tA2	e2lxyA01	632.22	11	0.472	-1.772			
+search misses	e9r3tA2	e4uxvA2	632.22	11	0.500	-0.815	Cell division protein EzrA repeats	EzrA	immunoglobulin/albumin-binding domain-like
+search misses	e9w7xB1	e3dbyA2	633.7	4	0.517	-1.392	Bacillus cereus metalloprotein-like	DUF2935	Bromodomain-like
+search misses	e9w7xB1	e3d19A1	633.7	4	0.535	-2.132	Bacillus cereus metalloprotein-like	DUF2935	Bromodomain-like
+search misses	e9wplB1	e5kzoA01	7100.1	8	0.501	-8.750			
+search misses	e8vybA1	e5xmgA1	881.1	32	0.275	-1000000000.000	Mog1p/PsbP-like	Tli4_C	Mog1p/PsbP-like

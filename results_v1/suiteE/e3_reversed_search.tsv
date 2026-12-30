@@ -1,0 +1,5 @@
+tool	adjust	k	rows	z6	z6_lowscore	z8	score4	sz20	q_z8	q_score4	q_sz20
+via search	on	fwd	1251	323	249	96	172	12	16	17	3
+via search	on	rev	515	182	182	69	2	0	9	2	0
+via search	off	fwd	1251	281	204	94	172	11	16	17	2
+via search	off	rev	515	155	155	49	2	0	8	2	0

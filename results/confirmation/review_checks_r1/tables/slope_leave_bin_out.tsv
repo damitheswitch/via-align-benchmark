@@ -1,0 +1,25 @@
+bin_left_out	tool	slope	lo	hi
+none	LoL-align	3.637	0.729	7.100
+none	Foldseek	3.574	0.646	6.640
+none	US-align	6.277	3.277	10.073
+none	via aligner	4.681	1.467	8.158
+1-10	LoL-align	5.757	2.106	9.984
+1-10	Foldseek	3.505	-0.829	7.149
+1-10	US-align	6.442	1.792	10.880
+1-10	via aligner	4.666	-0.105	9.223
+11-36	LoL-align	3.349	0.040	7.220
+11-36	Foldseek	4.076	0.957	7.515
+11-36	US-align	6.566	3.175	10.826
+11-36	via aligner	5.223	1.482	9.023
+37-104	LoL-align	3.672	0.576	7.269
+37-104	Foldseek	3.343	0.207	6.510
+37-104	US-align	6.511	3.306	10.421
+37-104	via aligner	4.933	1.531	8.504
+105-408	LoL-align	3.789	0.592	7.737
+105-408	Foldseek	3.878	0.736	7.368
+105-408	US-align	6.412	3.132	10.796
+105-408	via aligner	5.490	1.917	9.441
+>408	LoL-align	1.886	-1.964	5.933
+>408	Foldseek	2.727	-0.949	6.609
+>408	US-align	4.828	1.191	9.731
+>408	via aligner	2.421	-1.605	6.756

@@ -1,0 +1,31 @@
+fpr	tail	via_minus	diff_in_change	lo	hi
+0.0100	100	DaliLite (Z)	0.0969	0.0202	0.2126
+0.0100	200	DaliLite (Z)	0.0938	0.0000	0.1936
+0.0100	400	DaliLite (Z)	0.2195	0.0000	0.6585
+0.0100	100	DaliLite, tailed protein as query (Z)	0.1202	0.0367	0.2359
+0.0100	200	DaliLite, tailed protein as query (Z)	0.1146	0.0000	0.2408
+0.0100	400	DaliLite, tailed protein as query (Z)	0.1951	0.0000	0.5854
+0.0100	100	Foldseek (bits)	0.0097	0.0020	0.0185
+0.0100	200	Foldseek (bits)	0.0000	-0.0167	0.0133
+0.0100	400	Foldseek (bits)	0.0000	-0.1111	0.0625
+0.0100	100	US-align (TM, target)	0.0078	-0.0114	0.0339
+0.0100	200	US-align (TM, target)	0.0104	0.0000	0.0379
+0.0100	400	US-align (TM, target)	0.0000	0.0000	0.0000
+0.0100	100	US-align (TM, longer)	0.6609	0.4894	0.8065
+0.0100	200	US-align (TM, longer)	0.8542	0.7295	0.9527
+0.0100	400	US-align (TM, longer)	0.9024	0.8333	1.0000
+0.0500	100	DaliLite (Z)	0.0969	0.0062	0.2395
+0.0500	200	DaliLite (Z)	0.0885	0.0000	0.1755
+0.0500	400	DaliLite (Z)	0.2195	0.0000	0.6585
+0.0500	100	DaliLite, tailed protein as query (Z)	0.1260	0.0286	0.2670
+0.0500	200	DaliLite, tailed protein as query (Z)	0.1250	0.0000	0.2568
+0.0500	400	DaliLite, tailed protein as query (Z)	0.1951	0.0000	0.5854
+0.0500	100	Foldseek (bits)	0.0078	0.0000	0.0173
+0.0500	200	Foldseek (bits)	0.0104	0.0000	0.0215
+0.0500	400	Foldseek (bits)	0.0244	0.0000	0.0732
+0.0500	100	US-align (TM, target)	-0.0039	-0.0119	0.0059
+0.0500	200	US-align (TM, target)	-0.0104	-0.0341	0.0113
+0.0500	400	US-align (TM, target)	-0.0244	-0.0732	0.0000
+0.0500	100	US-align (TM, longer)	0.4748	0.2810	0.6568
+0.0500	200	US-align (TM, longer)	0.8906	0.8121	0.9784
+0.0500	400	US-align (TM, longer)	0.9268	0.8333	1.0000

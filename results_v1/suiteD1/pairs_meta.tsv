@@ -1,0 +1,130 @@
+file1	file2	pdb1	pdb2	cp_type	family	tier	err
+suiteD/structs/1nkl_A.pdb	suiteD/structs/1qdm_A_1Sto104S.pdb	1NKL	1QDM	natural	a.64.1.1 / a.64.1.2: NKL-like	A	
+suiteD/structs/1nls_A.pdb	suiteD/structs/2bqp_A.pdb	1NLS	2BQP	natural	b.29.1.1 / b.29.1.1: Legume lectins	A	
+suiteD/structs/1qas_A_626to756.pdb	suiteD/structs/1rsy_A_140to265.pdb	1QAS	1RSY	natural	b.7.1.1 / b.7.1.2: PLC-like (P variant)	A	
+suiteD/structs/1jwy_A.pdb	suiteD/structs/1puj_A.pdb	1JWY	1PUJ	natural	n/a / c.37.1.8: 	A	
+suiteD/structs/1jwy_A.pdb	suiteD/structs/1u0l_A_69to293.pdb	1JWY	1U0L	natural	n/a / c.37.1.8: 	A	
+suiteD/structs/1nw5_A.pdb	suiteD/structs/2adm_A_21to243.pdb	1NW5	2ADM	natural	c.66.1.11 / c.66.1.27: Type II DNA methylase	A	
+suiteD/structs/1gsa_A_1to122.pdb	suiteD/structs/2hgs_A_202to303.pdb	1GSA	2HGS	natural	c.30.1.3 / c.30.1.4: Prokaryotic glutathione synthetase, N-terminal domain	A	
+suiteD/structs/1qq5_A.pdb	suiteD/structs/3chy_A.pdb	1QQ5	3CHY	natural	c.108.1.1 / c.23.1.1: HAD-related	A	
+suiteD/structs/1kia_A.pdb	suiteD/structs/1nw5_A.pdb	1KIA	1NW5	natural	c.66.1.5 / c.66.1.11: Glycine N-methyltransferase	A	
+suiteD/structs/2gtg_A.pdb	suiteD/structs/1qdm_A_1Sto104S.pdb	2GTG	1QDM	natural	a.64.1.1 / a.64.1.2: NKL-like	A	
+suiteD/structs/1zbd_A.pdb	suiteD/structs/1puj_A.pdb	1ZBD	1PUJ	natural	c.37.1.8 / c.37.1.8: G proteins	A	
+suiteD/structs/1cid_A_1to105.pdb	suiteD/structs/1dce_A_242to350.pdb	1CID	1DCE	natural	b.1.1.1 / b.7.4.1: V set domains (antibody variable domain-like)	A	
+suiteD/structs/1boo_A.pdb	suiteD/structs/1g38_A_21to243.pdb	1BOO	1G38	natural	c.66.1.11 / c.66.1.27: Type II DNA methylase	A	
+suiteD/structs/1ca1_A_250to370.pdb	suiteD/structs/1p8j_A_443to578.pdb	1CA1	1P8J	natural	b.12.1.3 / b.18.1.20: Alpha-toxin, C-terminal domain	A	
+suiteD/structs/1iu9_A.pdb	suiteD/structs/1h0r_A.pdb	1IU9	1H0R	natural	c.78.2.1 / c.23.13.1: Aspartate/glutamate racemase	A	
+suiteD/structs/3cna_A.pdb	suiteD/structs/2pel_A.pdb	3CNA	2PEL	natural	b.29.1.1 / b.29.1.1: Legume lectins	A	
+suiteD/structs/1qzy_A_375to448.pdb	suiteD/structs/2dk8_A_8to75.pdb	1QZY	2DK8	natural	a.4.5.25 / a.4.5.85: Methionine aminopeptidase, insert domain	A	
+suiteD/structs/1phr_A.pdb	suiteD/structs/1vhr_A.pdb	1PHR	1VHR	natural	c.44.1.1 / c.45.1.1: Low-molecular-weight phosphotyrosine protein phosphatases	A	
+suiteD/structs/1jbw_A_297to425.pdb	suiteD/structs/1mkz_A_3to170.pdb	1JBW	1MKZ	natural	c.59.1.2 / c.57.1.1: Folylpolyglutamate synthetase, C-terminal domain	A	
+suiteD/structs/4rnu_A.pdb	suiteD/structs/1oya_A.pdb	4RNU	1OYA	engineered	UniProt Q02899	B	
+suiteD/structs/4rnx_A.pdb	suiteD/structs/1oya_A.pdb	4RNX	1OYA	engineered	UniProt Q02899	B	
+suiteD/structs/1cpm_A.pdb	suiteD/structs/1byh_A.pdb	1CPM	1BYH	engineered	UniProt P23904	B	
+suiteD/structs/1ajo_A.pdb	suiteD/structs/1byh_A.pdb	1AJO	1BYH	engineered	UniProt P23904	B	
+suiteD/structs/1fw8_A.pdb	suiteD/structs/1qpg_A.pdb	1FW8	1QPG	engineered	UniProt P00560	B	
+suiteD/structs/3lb9_A.pdb	suiteD/structs/1bvv_A.pdb	3LB9	1BVV	engineered	UniProt P09850	B	
+suiteD/structs/3icw_A.pdb	suiteD/structs/6j1p_A.pdb	3ICW	6J1P	engineered	UniProt P41365	B	
+suiteD/structs/6vin_A.pdb	suiteD/structs/2a8i_A.pdb	6VIN	2A8I	engineered	UniProt Q9H6P5	B	
+suiteD/structs/3icv_A.pdb	suiteD/structs/6j1p_A.pdb	3ICV	6J1P	engineered	UniProt P41365	B	
+suiteD/structs/6ugk_A.pdb	suiteD/structs/2a8i_A.pdb	6UGK	2A8I	engineered	UniProt Q9H6P5	B	
+suiteD/structs/1alq_A.pdb	suiteD/structs/1blc_A.pdb	1ALQ	1BLC	engineered	UniProt P00807	B	
+suiteD/structs/6ahw_A.pdb	suiteD/structs/1j85_A.pdb	6AHW	1J85	engineered	UniProt P44868	B	
+suiteD/structs/5zyo_A.pdb	suiteD/structs/1ns5_A.pdb	5ZYO	1NS5	engineered	UniProt P0A8I8	B	
+suiteD/structs/3p28_A.pdb	suiteD/structs/1kp5_A.pdb	3P28	1KP5	engineered	UniProt P42212	B	
+suiteD/structs/8gw2_A.pdb	suiteD/structs/8guf_A.pdb	8GW2	8GUF	engineered	UniProt P43529	B	
+suiteD/structs/1un2_A.pdb	suiteD/structs/1a23_A.pdb	1UN2	1A23	engineered	UniProt P0AEG4	B	
+suiteD/structs/4gda_A.pdb	suiteD/structs/1i9h_A.pdb	4GDA	1I9H	engineered	UniProt P22629	B	
+suiteD/structs/1swf_A.pdb	suiteD/structs/1i9h_A.pdb	1SWF	1I9H	engineered	UniProt P22629	B	
+suiteD/structs/5syd_A.pdb	suiteD/structs/1azu_A.pdb	5SYD	1AZU	engineered	UniProt P00282	B	
+suiteD/structs/3kml_A.pdb	suiteD/structs/1ei7_A.pdb	3KML	1EI7	engineered	UniProt P69687	B	
+suiteD/structs/6xt6_A.pdb	suiteD/structs/1apn_A.pdb	6XT6	1APN	natural	UniProt P02866	B	
+suiteD/structs/9hik_A.pdb	suiteD/structs/1fa3_A.pdb	9HIK	1FA3	engineered	UniProt P02881	B	
+suiteD/structs/9hkg_A.pdb	suiteD/structs/1fa3_A.pdb	9HKG	1FA3	engineered	UniProt P02881	B	
+suiteD/structs/9g3h_A.pdb	suiteD/structs/7a4f_AA.pdb	9G3H	7A4F	engineered	UniProt O66529	B	
+suiteD/structs/6nlu_A.pdb	suiteD/structs/5djb_A.pdb	6NLU	5DJB	engineered	UniProt D0LID5	B	
+suiteD/structs/7m6u_A.pdb	suiteD/structs/1cg2_A.pdb	7M6U	1CG2	engineered	UniProt P06621	B	
+suiteD/structs/2jgs_A.pdb	suiteD/structs/7zn1_A.pdb	2JGS	7ZN1	engineered	UniProt P02701	B	
+suiteD/structs/1tud_A.pdb	suiteD/structs/2kxd_A.pdb	1TUD	2KXD	engineered	UniProt P07751	B	
+suiteD/structs/1pwt_A.pdb	suiteD/structs/2kxd_A.pdb	1PWT	2KXD	engineered	UniProt P07751	B	
+suiteD/structs/3rwa_A.pdb	suiteD/structs/4nws_A.pdb	3RWA	4NWS	engineered	UniProt D0VX33	B	
+suiteD/structs/8uqq_A.pdb	suiteD/structs/1myw_A.pdb	8UQQ	1MYW	engineered	UniProt P42212	B	
+suiteD/structs/5z25_A.pdb	suiteD/structs/2zxy_A.pdb	5Z25	2ZXY	engineered	UniProt O67504	B	
+suiteD/structs/3zzp_A.pdb	suiteD/structs/1cqm_A.pdb	3ZZP	1CQM	engineered	UniProt Q5SLP8	B	
+suiteD/structs/1mac_A.pdb	suiteD/structs/1ajo_A.pdb	1MAC	1AJO	engineered	b.29.1.2 / b.29.1.2: Glycosyl hydrolases family 16	C	
+suiteD/structs/1u0a_A.pdb	suiteD/structs/1cpm_A.pdb	1U0A	1CPM	engineered	b.29.1.2 / b.29.1.2: Glycosyl hydrolases family 16	C	
+suiteD/structs/1gbg_A.pdb	suiteD/structs/1cpm_A.pdb	1GBG	1CPM	engineered	b.29.1.2 / b.29.1.2: Glycosyl hydrolases family 16	C	
+suiteD/structs/1h9w_A.pdb	suiteD/structs/2fmd_A.pdb	1H9W	2FMD	natural	b.29.1.1 / b.29.1.0: Legume lectins	C	
+suiteD/structs/1h9p_A.pdb	suiteD/structs/2fmd_A.pdb	1H9P	2FMD	natural	b.29.1.1 / b.29.1.0: Legume lectins	C	
+suiteD/structs/1un2_A.pdb	suiteD/structs/1bq7_A.pdb	1UN2	1BQ7	engineered	c.47.1.13 / c.47.1.13: DsbA-like	C	
+suiteD/structs/2b6m_A.pdb	suiteD/structs/1un2_A.pdb	2B6M	1UN2	engineered	c.47.1.13 / c.47.1.13: DsbA-like	C	
+suiteD/structs/1dzb_A.pdb	suiteD/structs/1h8n_A.pdb	1DZB	1H8N	natural	b.1.1.1 / b.1.1.1: V set domains (antibody variable domain-like)	C	
+suiteD/structs/1qok_A.pdb	suiteD/structs/1jp5_A.pdb	1QOK	1JP5	natural	b.1.1.1 / b.1.1.1: V set domains (antibody variable domain-like)	C	
+suiteD/structs/1h9p_A.pdb	suiteD/structs/1n47_A.pdb	1H9P	1N47	natural	b.29.1.1 / b.29.1.1: Legume lectins	C	
+suiteD/structs/1h9w_A.pdb	suiteD/structs/1n47_A.pdb	1H9W	1N47	natural	b.29.1.1 / b.29.1.1: Legume lectins	C	
+suiteD/structs/1qok_A.pdb	suiteD/structs/1h8n_A.pdb	1QOK	1H8N	natural	b.1.1.1 / b.1.1.1: V set domains (antibody variable domain-like)	C	
+suiteD/structs/1dgl_A.pdb	suiteD/structs/1q8o_A.pdb	1DGL	1Q8O	natural	b.29.1.1 / b.29.1.1: Legume lectins	C	
+suiteD/structs/1fw8_A.pdb	suiteD/structs/1ltk_A.pdb	1FW8	1LTK	engineered	l.1.1.1 / l.1.1.1: Tags	C	
+suiteD/structs/1fw8_A.pdb	suiteD/structs/2ie8_A.pdb	1FW8	2IE8	engineered	l.1.1.1 / l.1.1.1: Tags	C	
+suiteD/structs/2cjt_A.pdb	suiteD/structs/2bwq_A.pdb	2CJT	2BWQ	natural	b.7.1.1 / b.7.1.2: PLC-like (P variant)	C	
+suiteD/structs/1gv9_A.pdb	suiteD/structs/1apn_A.pdb	1GV9	1APN	natural	b.29.1.13 / b.29.1.1: Lectin leg-like	C	
+suiteD/structs/2gdf_A.pdb	suiteD/structs/1gv9_A.pdb	2GDF	1GV9	natural	b.29.1.1 / b.29.1.13: Legume lectins	C	
+suiteD/structs/1apn_A.pdb	suiteD/structs/2a6x_A.pdb	1APN	2A6X	natural	b.29.1.1 / b.29.1.13: Legume lectins	C	
+suiteD/structs/1jbj_A.pdb	suiteD/structs/1sy6_A.pdb	1JBJ	1SY6	natural	b.1.1.4 / b.1.1.4: I set domains	C	
+suiteD/structs/1xmw_A.pdb	suiteD/structs/1sy6_A.pdb	1XMW	1SY6	natural	b.1.1.4 / b.1.1.4: I set domains	C	
+suiteD/structs/1ajk_A.pdb	suiteD/structs/2a6y_A.pdb	1AJK	2A6Y	engineered	b.29.1.2 / b.29.1.13: Glycosyl hydrolases family 16	C	
+suiteD/structs/2d80_A.pdb	suiteD/structs/1pv1_A.pdb	2D80	1PV1	natural	c.69.1.37 / c.69.1.34: PHB depolymerase-like	C	
+suiteD/structs/2a6y_A.pdb	suiteD/structs/1ajo_A.pdb	2A6Y	1AJO	engineered	b.29.1.13 / b.29.1.2: Lectin leg-like	C	
+suiteD/structs/2d81_A.pdb	suiteD/structs/1pv1_A.pdb	2D81	1PV1	natural	c.69.1.37 / c.69.1.34: PHB depolymerase-like	C	
+suiteD/structs/2a5z_A.pdb	suiteD/structs/2gdf_A.pdb	2A5Z	2GDF	natural	b.29.1.24 / b.29.1.1: SO2946-like	C	
+suiteD/structs/2a5z_A.pdb	suiteD/structs/1mvq_A.pdb	2A5Z	1MVQ	natural	b.29.1.24 / b.29.1.1: SO2946-like	C	
+suiteD/structs/1ytp_A.pdb	suiteD/structs/1ce3_A.pdb	1YTP	1CE3	engineered	g.69.1.1 / g.69.1.1: Plant proteinase inhibitors	C	
+suiteD/structs/1uai_A.pdb	suiteD/structs/1ajk_A.pdb	1UAI	1AJK	engineered	b.29.1.18 / b.29.1.2: Alginate lyase	C	
+suiteD/structs/2aww_A.pdb	suiteD/structs/2hga_A.pdb	2AWW	2HGA	natural	b.36.1.1 / b.36.1.6: PDZ domain	C	
+suiteD/structs/2awx_A.pdb	suiteD/structs/2hga_A.pdb	2AWX	2HGA	natural	b.36.1.1 / b.36.1.6: PDZ domain	C	
+suiteD/structs/2d81_A.pdb	suiteD/structs/1jjf_A.pdb	2D81	1JJF	natural	c.69.1.37 / c.69.1.2: PHB depolymerase-like	C	
+suiteD/structs/2d80_A.pdb	suiteD/structs/1jjf_A.pdb	2D80	1JJF	natural	c.69.1.37 / c.69.1.2: PHB depolymerase-like	C	
+suiteD/structs/1ce3_A.pdb	suiteD/structs/4sgb_I.pdb	1CE3	4SGB	natural	g.69.1.1 / g.69.1.1: Plant proteinase inhibitors	C	
+suiteD/structs/1mve_A.pdb	suiteD/structs/1g8w_A.pdb	1MVE	1G8W	natural	b.29.1.2 / b.29.1.1: Glycosyl hydrolases family 16	C	
+suiteD/structs/1mve_A.pdb	suiteD/structs/1mvq_A.pdb	1MVE	1MVQ	natural	b.29.1.2 / b.29.1.1: Glycosyl hydrolases family 16	C	
+suiteD/structs/2cna_A.pdb	suiteD/structs/2bqp_A.pdb	2CNA	2BQP	natural	b.29.1.1 / b.29.1.1	C	
+suiteD/structs/1gbg_A.pdb	suiteD/structs/1ajk_A.pdb	1GBG	1AJK	engineered	b.29.1.2 / b.29.1.2	C	
+suiteD/structs/1gbg_A.pdb	suiteD/structs/1ajo_A.pdb	1GBG	1AJO	engineered	b.29.1.2 / b.29.1.2	C	
+suiteD/structs/1g9f_A.pdb	suiteD/structs/2cna_A.pdb	1G9F	2CNA	natural	b.29.1.1 / b.29.1.1	C	
+suiteD/structs/2i5i_A_2to262.pdb	suiteD/structs/1o7d_A.pdb	2I5I	1O7D	control	c.6.2.8 / c.6.2.1: YdjC-like	control	
+suiteD/structs/3thr_A.pdb	suiteD/structs/1sg9_A.pdb	3THR	1SG9	control	c.66.1.5 / c.66.1.30: Glycine N-methyltransferase	control	
+suiteD/structs/1x9n_A_534to753.pdb	suiteD/structs/3jsl_A.pdb	1X9N	3JSL	control	d.142.2.1 / d.142.2.2: ATP-dependent DNA ligase catalytic domain	control	
+suiteD/structs/2nxc_A_1to254.pdb	suiteD/structs/3d2l_A.pdb	2NXC	3D2L	control	c.66.1.39 / c.66.1.0: Ribosomal protein L11 methyltransferase PrmA	control	
+suiteD/structs/1ckm_A_11to238.pdb	suiteD/structs/1x9n_A_534to753.pdb	1CKM	1X9N	control	d.142.2.3 / d.142.2.1: mRNA capping enzyme	control	
+suiteD/structs/2nxc_A_1to254.pdb	suiteD/structs/2p7i_A.pdb	2NXC	2P7I	control	c.66.1.39 / c.66.1.41: Ribosomal protein L11 methyltransferase PrmA	control	
+suiteD/structs/1a0i_A_2to240.pdb	suiteD/structs/1ckm_A_11to238.pdb	1A0I	1CKM	control	d.142.2.1 / d.142.2.3: ATP-dependent DNA ligase catalytic domain	control	
+suiteD/structs/1fvi_A_2to189.pdb	suiteD/structs/1ckm_A_11to238.pdb	1FVI	1CKM	control	d.142.2.1 / d.142.2.3: ATP-dependent DNA ligase catalytic domain	control	
+suiteD/structs/1s68_A.pdb	suiteD/structs/1ckm_A_11to238.pdb	1S68	1CKM	control	d.142.2.4 / d.142.2.3: RNA ligase	control	
+suiteD/structs/3pfi_A_256to329.pdb	suiteD/structs/1zel_A_1to82.pdb	3PFI	1ZEL	control	a.4.5.0 / a.4.5.83: automated matches	control	
+suiteD/structs/1ucr_A.pdb	suiteD/structs/1zel_A_1to82.pdb	1UCR	1ZEL	control	a.4.5.45 / a.4.5.83: Dissimilatory sulfite reductase DsvD	control	
+suiteD/structs/1zel_A_1to82.pdb	suiteD/structs/2obp_A_12to92.pdb	1ZEL	2OBP	control	a.4.5.83 / a.4.5.71: Rv2827c N-terminal domain-like	control	
+suiteD/structs/1vkh_A_1to261.pdb	suiteD/structs/6v7n_A_9to378.pdb	1VKH	6V7N	control	c.69.1.32 / c.69.1.6: Putative serine hydrolase Ydr428c	control	
+suiteD/structs/1gqi_A_5to151.pdb	suiteD/structs/1qba_A_201to337.pdb	1GQI	1QBA	control	d.92.2.2 / d.92.2.1: alpha-D-glucuronidase, N-terminal domain	control	
+suiteD/structs/6udj_B_8to93.pdb	suiteD/structs/2ill_A_101to195.pdb	6UDJ	2ILL	control	b.1.1.0 / b.1.1.0: automated matches	control	
+suiteD/structs/1l8n_A_4to142.pdb	suiteD/structs/2cho_A_5to126.pdb	1L8N	2CHO	control	d.92.2.2 / d.92.2.3: alpha-D-glucuronidase, N-terminal domain	control	
+suiteD/structs/2nxc_A_1to254.pdb	suiteD/structs/1ve3_A_2to227.pdb	2NXC	1VE3	control	c.66.1.39 / c.66.1.43: Ribosomal protein L11 methyltransferase PrmA	control	
+suiteD/structs/1ztd_A_2to125.pdb	suiteD/structs/1u61_A.pdb	1ZTD	1U61	control	a.149.1.2 / a.149.1.1: PF0609-like	control	
+suiteD/structs/1p16_A_2to245.pdb	suiteD/structs/1fvi_A_2to189.pdb	1P16	1FVI	control	d.142.2.3 / d.142.2.1: mRNA capping enzyme	control	
+suiteD/structs/1yzf_A_1to195.pdb	suiteD/structs/3bzw_A_38to285.pdb	1YZF	3BZW	control	c.23.10.5 / c.23.10.9: TAP-like	control	
+suiteD/structs/1y8c_A.pdb	suiteD/structs/2nxc_A_1to254.pdb	1Y8C	2NXC	control	c.66.1.43 / c.66.1.39: CAC2371-like	control	
+suiteD/structs/1xxl_A_2to228.pdb	suiteD/structs/2nxc_A_1to254.pdb	1XXL	2NXC	control	c.66.1.41 / c.66.1.39: UbiE/COQ5-like	control	
+suiteD/structs/1ri5_A.pdb	suiteD/structs/2nxc_A_1to254.pdb	1RI5	2NXC	control	c.66.1.34 / c.66.1.39: mRNA cap (Guanine N-7) methyltransferase	control	
+suiteD/structs/1wzn_A_1to251.pdb	suiteD/structs/2nxc_A_1to254.pdb	1WZN	2NXC	control	c.66.1.43 / c.66.1.39: CAC2371-like	control	
+suiteD/structs/5epe_A.pdb	suiteD/structs/2nxc_A_1to254.pdb	5EPE	2NXC	control	c.66.1.21 / c.66.1.39: Hypothetical Protein YjhP	control	
+suiteD/structs/2avn_A_1to246.pdb	suiteD/structs/2nxc_A_1to254.pdb	2AVN	2NXC	control	c.66.1.41 / c.66.1.39: UbiE/COQ5-like	control	
+suiteD/structs/3orh_A.pdb	suiteD/structs/2nxc_A_1to254.pdb	3ORH	2NXC	control	c.66.1.16 / c.66.1.39: Guanidinoacetate methyltransferase	control	
+suiteD/structs/1vl5_A.pdb	suiteD/structs/2nxc_A_1to254.pdb	1VL5	2NXC	control	c.66.1.41 / c.66.1.39: UbiE/COQ5-like	control	
+suiteD/structs/1g8j_A_6to682.pdb	suiteD/structs/1aa6_A_1to564.pdb	1G8J	1AA6	control	c.81.1.1 / c.81.1.1: Formate dehydrogenase/DMSO reductase, domains 1-3	control	
+suiteD/structs/1xdn_A.pdb	suiteD/structs/1p16_A_2to245.pdb	1XDN	1P16	control	d.142.2.4 / d.142.2.3: RNA ligase	control	
+suiteD/structs/1ri5_A.pdb	suiteD/structs/2b3t_A.pdb	1RI5	2B3T	control	c.66.1.34 / c.66.1.30: mRNA cap (Guanine N-7) methyltransferase	control	
+suiteD/structs/1wzn_A_1to251.pdb	suiteD/structs/2b3t_A.pdb	1WZN	2B3T	control	c.66.1.43 / c.66.1.30: CAC2371-like	control	
+suiteD/structs/1g8j_A_6to682.pdb	suiteD/structs/2jio_A_4to600.pdb	1G8J	2JIO	control	c.81.1.1 / c.81.1.1: Formate dehydrogenase/DMSO reductase, domains 1-3	control	
+suiteD/structs/1vkh_A_1to261.pdb	suiteD/structs/1q0r_A.pdb	1VKH	1Q0R	control	c.69.1.32 / c.69.1.28: Putative serine hydrolase Ydr428c	control	
+suiteD/structs/1v6t_A.pdb	suiteD/structs/2j13_A_1to235.pdb	1V6T	2J13	control	c.6.2.5 / c.6.2.3: LamB/YcsF-like	control	
+suiteD/structs/2i5i_A_2to262.pdb	suiteD/structs/2j13_A_1to235.pdb	2I5I	2J13	control	c.6.2.8 / c.6.2.3: YdjC-like	control	
+suiteD/structs/1g8j_A_6to682.pdb	suiteD/structs/3iam_3_247to685.pdb	1G8J	3IAM	control	c.81.1.1 / c.81.1.1: Formate dehydrogenase/DMSO reductase, domains 1-3	control	

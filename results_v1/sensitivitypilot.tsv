@@ -1,0 +1,421 @@
+pairs	difficulty	known	groups	n_pairs	tool	recall	lead	lo	hi
+different family (main test)	all	0-10	15	70	search	0.6222	0.0000	0.0000	0.0000
+different family (main test)	all	0-10	15	70	aligner	0.6444	-0.0222	-0.0667	0.0000
+different family (main test)	all	0-10	15	70	Foldseek	0.6667	-0.0444	-0.1333	0.0000
+different family (main test)	all	0-10	15	70	LoL-align	0.6444	-0.0222	-0.0667	0.0000
+different family (main test)	all	0-10	15	70	DaliLite	0.6444	-0.0222	-0.0667	0.0000
+different family (main test)	all	0-10	15	70	US-align	0.6222	0.0000	0.0000	0.0000
+different family (main test)	all	11-36	29	93	search	0.7478	0.0000	0.0000	0.0000
+different family (main test)	all	11-36	29	93	aligner	0.7469	0.0008	-0.1698	0.1575
+different family (main test)	all	11-36	29	93	Foldseek	0.7083	0.0394	-0.0732	0.1475
+different family (main test)	all	11-36	29	93	LoL-align	0.8464	-0.0987	-0.2552	0.0365
+different family (main test)	all	11-36	29	93	DaliLite	0.6326	0.1151	-0.0537	0.2847
+different family (main test)	all	11-36	29	93	US-align	0.8034	-0.0557	-0.1867	0.0560
+different family (main test)	all	0-36	44	163	search	0.7050	0.0000	0.0000	0.0000
+different family (main test)	all	0-36	44	163	aligner	0.7120	-0.0070	-0.1218	0.1033
+different family (main test)	all	0-36	44	163	Foldseek	0.6941	0.0108	-0.0688	0.0852
+different family (main test)	all	0-36	44	163	LoL-align	0.7776	-0.0726	-0.1783	0.0195
+different family (main test)	all	0-36	44	163	DaliLite	0.6367	0.0683	-0.0496	0.1929
+different family (main test)	all	0-36	44	163	US-align	0.7416	-0.0367	-0.1254	0.0392
+different family (main test)	all	37-104	44	241	search	0.7151	0.0000	0.0000	0.0000
+different family (main test)	all	37-104	44	241	aligner	0.6113	0.1038	0.0133	0.1954
+different family (main test)	all	37-104	44	241	Foldseek	0.6057	0.1094	0.0271	0.1971
+different family (main test)	all	37-104	44	241	LoL-align	0.5961	0.1190	0.0212	0.2196
+different family (main test)	all	37-104	44	241	DaliLite	0.5811	0.1340	0.0367	0.2302
+different family (main test)	all	37-104	44	241	US-align	0.6565	0.0585	-0.0538	0.1757
+different family (main test)	all	105-408	44	954	search	0.6747	0.0000	0.0000	0.0000
+different family (main test)	all	105-408	44	954	aligner	0.5079	0.1668	0.0942	0.2473
+different family (main test)	all	105-408	44	954	Foldseek	0.4401	0.2346	0.1482	0.3329
+different family (main test)	all	105-408	44	954	LoL-align	0.5604	0.1143	0.0617	0.1765
+different family (main test)	all	105-408	44	954	DaliLite	0.4611	0.2137	0.1244	0.3066
+different family (main test)	all	105-408	44	954	US-align	0.5510	0.1237	0.0107	0.2264
+different family (main test)	all	>408	45	17075	search	0.6858	0.0000	0.0000	0.0000
+different family (main test)	all	>408	45	17075	aligner	0.3866	0.2993	0.2331	0.3694
+different family (main test)	all	>408	45	17075	Foldseek	0.3937	0.2922	0.2265	0.3634
+different family (main test)	all	>408	45	17075	LoL-align	0.4320	0.2539	0.1812	0.3294
+different family (main test)	all	>408	45	17075	DaliLite	0.3234	0.3624	0.2866	0.4397
+different family (main test)	all	>408	45	17075	US-align	0.4246	0.2612	0.1984	0.3279
+different family (main test)	TM < 0.45	0-10	7	9	search	0.0714	0.0000	0.0000	0.0000
+different family (main test)	TM < 0.45	0-10	7	9	aligner	0.0714	0.0000	0.0000	0.0000
+different family (main test)	TM < 0.45	0-10	7	9	Foldseek	0.1429	-0.0714	-0.2143	0.0000
+different family (main test)	TM < 0.45	0-10	7	9	LoL-align	0.0714	0.0000	0.0000	0.0000
+different family (main test)	TM < 0.45	0-10	7	9	DaliLite	0.0714	0.0000	0.0000	0.0000
+different family (main test)	TM < 0.45	0-10	7	9	US-align	0.0000	0.0714	0.0000	0.2143
+different family (main test)	TM < 0.45	11-36	13	28	search	0.4679	0.0000	0.0000	0.0000
+different family (main test)	TM < 0.45	11-36	13	28	aligner	0.2692	0.1987	-0.1346	0.5256
+different family (main test)	TM < 0.45	11-36	13	28	Foldseek	0.2500	0.2179	0.0000	0.4489
+different family (main test)	TM < 0.45	11-36	13	28	LoL-align	0.4231	0.0449	-0.2886	0.3718
+different family (main test)	TM < 0.45	11-36	13	28	DaliLite	0.1923	0.2756	-0.0705	0.6154
+different family (main test)	TM < 0.45	11-36	13	28	US-align	0.2500	0.2179	0.0192	0.4231
+different family (main test)	TM < 0.45	0-36	20	37	search	0.3292	0.0000	0.0000	0.0000
+different family (main test)	TM < 0.45	0-36	20	37	aligner	0.2000	0.1292	-0.0875	0.3418
+different family (main test)	TM < 0.45	0-36	20	37	Foldseek	0.2125	0.1167	-0.0375	0.2918
+different family (main test)	TM < 0.45	0-36	20	37	LoL-align	0.3000	0.0292	-0.1834	0.2458
+different family (main test)	TM < 0.45	0-36	20	37	DaliLite	0.1500	0.1792	-0.0376	0.4083
+different family (main test)	TM < 0.45	0-36	20	37	US-align	0.1625	0.1667	0.0333	0.3167
+different family (main test)	TM < 0.45	37-104	25	109	search	0.4011	0.0000	0.0000	0.0000
+different family (main test)	TM < 0.45	37-104	25	109	aligner	0.1764	0.2247	0.0446	0.4147
+different family (main test)	TM < 0.45	37-104	25	109	Foldseek	0.1558	0.2453	0.0595	0.4207
+different family (main test)	TM < 0.45	37-104	25	109	LoL-align	0.1717	0.2294	0.0040	0.4389
+different family (main test)	TM < 0.45	37-104	25	109	DaliLite	0.1288	0.2723	0.0788	0.4776
+different family (main test)	TM < 0.45	37-104	25	109	US-align	0.1606	0.2405	0.0057	0.4695
+different family (main test)	TM < 0.45	105-408	33	390	search	0.4814	0.0000	0.0000	0.0000
+different family (main test)	TM < 0.45	105-408	33	390	aligner	0.2125	0.2690	0.1557	0.3877
+different family (main test)	TM < 0.45	105-408	33	390	Foldseek	0.1952	0.2862	0.1733	0.4054
+different family (main test)	TM < 0.45	105-408	33	390	LoL-align	0.2880	0.1934	0.1027	0.3022
+different family (main test)	TM < 0.45	105-408	33	390	DaliLite	0.1545	0.3269	0.2008	0.4636
+different family (main test)	TM < 0.45	105-408	33	390	US-align	0.1403	0.3411	0.1613	0.5188
+different family (main test)	TM < 0.45	>408	42	11355	search	0.5431	0.0000	0.0000	0.0000
+different family (main test)	TM < 0.45	>408	42	11355	aligner	0.1139	0.4292	0.3330	0.5225
+different family (main test)	TM < 0.45	>408	42	11355	Foldseek	0.1519	0.3912	0.3028	0.4844
+different family (main test)	TM < 0.45	>408	42	11355	LoL-align	0.1625	0.3806	0.2836	0.4828
+different family (main test)	TM < 0.45	>408	42	11355	DaliLite	0.0879	0.4552	0.3535	0.5527
+different family (main test)	TM < 0.45	>408	42	11355	US-align	0.1017	0.4414	0.3494	0.5333
+different family (main test)	TM 0.45-0.55	11-36	15	27	search	0.8667	0.0000	0.0000	0.0000
+different family (main test)	TM 0.45-0.55	11-36	15	27	aligner	0.7750	0.0917	-0.1083	0.2917
+different family (main test)	TM 0.45-0.55	11-36	15	27	Foldseek	0.7750	0.0917	0.0000	0.2333
+different family (main test)	TM 0.45-0.55	11-36	15	27	LoL-align	0.9583	-0.0917	-0.3000	0.0750
+different family (main test)	TM 0.45-0.55	11-36	15	27	DaliLite	0.6667	0.2000	-0.0333	0.4667
+different family (main test)	TM 0.45-0.55	11-36	15	27	US-align	1.0000	-0.1333	-0.3333	0.0000
+different family (main test)	TM 0.45-0.55	0-36	17	29	search	0.8235	0.0000	0.0000	0.0000
+different family (main test)	TM 0.45-0.55	0-36	17	29	aligner	0.8015	0.0221	-0.2059	0.2353
+different family (main test)	TM 0.45-0.55	0-36	17	29	Foldseek	0.8015	0.0221	-0.1544	0.1985
+different family (main test)	TM 0.45-0.55	0-36	17	29	LoL-align	0.9632	-0.1397	-0.3456	0.0368
+different family (main test)	TM 0.45-0.55	0-36	17	29	DaliLite	0.7059	0.1176	-0.1471	0.3824
+different family (main test)	TM 0.45-0.55	0-36	17	29	US-align	1.0000	-0.1765	-0.3529	0.0000
+different family (main test)	TM 0.45-0.55	37-104	17	60	search	0.8137	0.0000	0.0000	0.0000
+different family (main test)	TM 0.45-0.55	37-104	17	60	aligner	0.6831	0.1307	-0.0997	0.3545
+different family (main test)	TM 0.45-0.55	37-104	17	60	Foldseek	0.6320	0.1817	-0.0336	0.3831
+different family (main test)	TM 0.45-0.55	37-104	17	60	LoL-align	0.6704	0.1433	-0.1300	0.4118
+different family (main test)	TM 0.45-0.55	37-104	17	60	DaliLite	0.5801	0.2336	0.0587	0.4314
+different family (main test)	TM 0.45-0.55	37-104	17	60	US-align	1.0000	-0.1863	-0.3627	-0.0294
+different family (main test)	TM 0.45-0.55	105-408	23	278	search	0.9725	0.0000	0.0000	0.0000
+different family (main test)	TM 0.45-0.55	105-408	23	278	aligner	0.8189	0.1536	0.0737	0.2488
+different family (main test)	TM 0.45-0.55	105-408	23	278	Foldseek	0.5902	0.3823	0.2450	0.5273
+different family (main test)	TM 0.45-0.55	105-408	23	278	LoL-align	0.8498	0.1227	0.0286	0.2390
+different family (main test)	TM 0.45-0.55	105-408	23	278	DaliLite	0.7271	0.2454	0.1108	0.3993
+different family (main test)	TM 0.45-0.55	105-408	23	278	US-align	1.0000	-0.0275	-0.0696	0.0000
+different family (main test)	TM 0.45-0.55	>408	37	3754	search	0.9680	0.0000	0.0000	0.0000
+different family (main test)	TM 0.45-0.55	>408	37	3754	aligner	0.6753	0.2927	0.1970	0.3945
+different family (main test)	TM 0.45-0.55	>408	37	3754	Foldseek	0.6682	0.2998	0.2267	0.3787
+different family (main test)	TM 0.45-0.55	>408	37	3754	LoL-align	0.9006	0.0674	0.0360	0.0997
+different family (main test)	TM 0.45-0.55	>408	37	3754	DaliLite	0.5622	0.4058	0.3018	0.5177
+different family (main test)	TM 0.45-0.55	>408	37	3754	US-align	1.0000	-0.0320	-0.0555	-0.0131
+different family (main test)	TM >= 0.55	0-10	9	59	search	1.0000	0.0000	0.0000	0.0000
+different family (main test)	TM >= 0.55	0-10	9	59	aligner	1.0000	0.0000	0.0000	0.0000
+different family (main test)	TM >= 0.55	0-10	9	59	Foldseek	1.0000	0.0000	0.0000	0.0000
+different family (main test)	TM >= 0.55	0-10	9	59	LoL-align	1.0000	0.0000	0.0000	0.0000
+different family (main test)	TM >= 0.55	0-10	9	59	DaliLite	1.0000	0.0000	0.0000	0.0000
+different family (main test)	TM >= 0.55	0-10	9	59	US-align	1.0000	0.0000	0.0000	0.0000
+different family (main test)	TM >= 0.55	11-36	17	38	search	0.8824	0.0000	0.0000	0.0000
+different family (main test)	TM >= 0.55	11-36	17	38	aligner	1.0000	-0.1176	-0.2941	0.0000
+different family (main test)	TM >= 0.55	11-36	17	38	Foldseek	0.9020	-0.0196	-0.1569	0.0784
+different family (main test)	TM >= 0.55	11-36	17	38	LoL-align	0.9916	-0.1092	-0.2859	0.0168
+different family (main test)	TM >= 0.55	11-36	17	38	DaliLite	0.9020	-0.0196	-0.1863	0.1569
+different family (main test)	TM >= 0.55	11-36	17	38	US-align	1.0000	-0.1176	-0.2941	0.0000
+different family (main test)	TM >= 0.55	0-36	26	97	search	0.9231	0.0000	0.0000	0.0000
+different family (main test)	TM >= 0.55	0-36	26	97	aligner	1.0000	-0.0769	-0.1923	0.0000
+different family (main test)	TM >= 0.55	0-36	26	97	Foldseek	0.9359	-0.0128	-0.1026	0.0513
+different family (main test)	TM >= 0.55	0-36	26	97	LoL-align	0.9945	-0.0714	-0.1868	0.0110
+different family (main test)	TM >= 0.55	0-36	26	97	DaliLite	0.9359	-0.0128	-0.1282	0.0963
+different family (main test)	TM >= 0.55	0-36	26	97	US-align	1.0000	-0.0769	-0.1923	0.0000
+different family (main test)	TM >= 0.55	37-104	27	72	search	0.9877	0.0000	0.0000	0.0000
+different family (main test)	TM >= 0.55	37-104	27	72	aligner	0.9877	0.0000	0.0000	0.0000
+different family (main test)	TM >= 0.55	37-104	27	72	Foldseek	0.9491	0.0385	0.0000	0.1141
+different family (main test)	TM >= 0.55	37-104	27	72	LoL-align	0.9877	0.0000	0.0000	0.0000
+different family (main test)	TM >= 0.55	37-104	27	72	DaliLite	0.9877	0.0000	0.0000	0.0000
+different family (main test)	TM >= 0.55	37-104	27	72	US-align	1.0000	-0.0123	-0.0370	0.0000
+different family (main test)	TM >= 0.55	105-408	26	286	search	1.0000	0.0000	0.0000	0.0000
+different family (main test)	TM >= 0.55	105-408	26	286	aligner	0.9904	0.0096	0.0000	0.0288
+different family (main test)	TM >= 0.55	105-408	26	286	Foldseek	0.9517	0.0483	0.0017	0.1315
+different family (main test)	TM >= 0.55	105-408	26	286	LoL-align	0.9997	0.0003	0.0000	0.0009
+different family (main test)	TM >= 0.55	105-408	26	286	DaliLite	0.9936	0.0064	0.0000	0.0192
+different family (main test)	TM >= 0.55	105-408	26	286	US-align	1.0000	0.0000	0.0000	0.0000
+different family (main test)	TM >= 0.55	>408	33	1966	search	0.9997	0.0000	0.0000	0.0000
+different family (main test)	TM >= 0.55	>408	33	1966	aligner	0.9928	0.0069	0.0001	0.0165
+different family (main test)	TM >= 0.55	>408	33	1966	Foldseek	0.9676	0.0321	0.0096	0.0629
+different family (main test)	TM >= 0.55	>408	33	1966	LoL-align	0.9673	0.0325	0.0003	0.0941
+different family (main test)	TM >= 0.55	>408	33	1966	DaliLite	0.9287	0.0710	0.0174	0.1463
+different family (main test)	TM >= 0.55	>408	33	1966	US-align	1.0000	-0.0003	-0.0009	0.0000
+same family	all	0-10	11	43	search	0.5758	0.0000	0.0000	0.0000
+same family	all	0-10	11	43	aligner	0.4242	0.1515	0.0000	0.3636
+same family	all	0-10	11	43	Foldseek	0.6061	-0.0303	-0.3636	0.2735
+same family	all	0-10	11	43	LoL-align	0.5152	0.0606	-0.2432	0.3333
+same family	all	0-10	11	43	DaliLite	0.4242	0.1515	0.0000	0.3636
+same family	all	0-10	11	43	US-align	0.6364	-0.0606	-0.2727	0.0909
+same family	all	11-36	24	61	search	0.7674	0.0000	0.0000	0.0000
+same family	all	11-36	24	61	aligner	0.6736	0.0938	-0.0104	0.2292
+same family	all	11-36	24	61	Foldseek	0.7153	0.0521	0.0000	0.1458
+same family	all	11-36	24	61	LoL-align	0.7347	0.0326	-0.0924	0.1576
+same family	all	11-36	24	61	DaliLite	0.6632	0.1042	0.0000	0.2292
+same family	all	11-36	24	61	US-align	0.7910	-0.0236	-0.1250	0.0417
+same family	all	0-36	35	104	search	0.7071	0.0000	0.0000	0.0000
+same family	all	0-36	35	104	aligner	0.5952	0.1119	0.0214	0.2143
+same family	all	0-36	35	104	Foldseek	0.6810	0.0262	-0.0929	0.1500
+same family	all	0-36	35	104	LoL-align	0.6657	0.0414	-0.0800	0.1591
+same family	all	0-36	35	104	DaliLite	0.5881	0.1190	0.0286	0.2190
+same family	all	0-36	35	104	US-align	0.7424	-0.0352	-0.1305	0.0343
+same family	all	37-104	26	58	search	0.8713	0.0000	0.0000	0.0000
+same family	all	37-104	26	58	aligner	0.7495	0.1218	0.0192	0.2436
+same family	all	37-104	26	58	Foldseek	0.8265	0.0449	0.0000	0.1026
+same family	all	37-104	26	58	LoL-align	0.8393	0.0321	0.0000	0.0833
+same family	all	37-104	26	58	DaliLite	0.7015	0.1699	0.0513	0.3077
+same family	all	37-104	26	58	US-align	0.8265	0.0449	-0.0962	0.1987
+same family	all	105-408	30	158	search	0.8849	0.0000	0.0000	0.0000
+same family	all	105-408	30	158	aligner	0.7221	0.1628	0.0680	0.2775
+same family	all	105-408	30	158	Foldseek	0.7095	0.1754	0.0742	0.2990
+same family	all	105-408	30	158	LoL-align	0.7743	0.1106	0.0279	0.2149
+same family	all	105-408	30	158	DaliLite	0.6999	0.1850	0.0791	0.3131
+same family	all	105-408	30	158	US-align	0.7546	0.1304	0.0201	0.2549
+same family	all	>408	38	2295	search	0.7837	0.0000	0.0000	0.0000
+same family	all	>408	38	2295	aligner	0.6464	0.1373	0.0734	0.2102
+same family	all	>408	38	2295	Foldseek	0.6450	0.1387	0.0435	0.2401
+same family	all	>408	38	2295	LoL-align	0.7191	0.0646	-0.0237	0.1540
+same family	all	>408	38	2295	DaliLite	0.5926	0.1911	0.1070	0.2881
+same family	all	>408	38	2295	US-align	0.6865	0.0972	0.0076	0.1842
+same family	TM < 0.45	0-10	6	8	search	0.3333	0.0000	0.0000	0.0000
+same family	TM < 0.45	0-10	6	8	aligner	0.0000	0.3333	0.0000	0.6667
+same family	TM < 0.45	0-10	6	8	Foldseek	0.1667	0.1667	-0.3333	0.6667
+same family	TM < 0.45	0-10	6	8	LoL-align	0.0000	0.3333	0.0000	0.6667
+same family	TM < 0.45	0-10	6	8	DaliLite	0.0000	0.3333	0.0000	0.6667
+same family	TM < 0.45	0-10	6	8	US-align	0.2500	0.0833	0.0000	0.2500
+same family	TM < 0.45	11-36	8	12	search	0.2917	0.0000	0.0000	0.0000
+same family	TM < 0.45	11-36	8	12	aligner	0.1667	0.1250	-0.2500	0.5000
+same family	TM < 0.45	11-36	8	12	Foldseek	0.1667	0.1250	0.0000	0.3750
+same family	TM < 0.45	11-36	8	12	LoL-align	0.0625	0.2292	0.0000	0.5000
+same family	TM < 0.45	11-36	8	12	DaliLite	0.0417	0.2500	0.0000	0.5031
+same family	TM < 0.45	11-36	8	12	US-align	0.1875	0.1042	0.0000	0.2292
+same family	TM < 0.45	0-36	14	20	search	0.3095	0.0000	0.0000	0.0000
+same family	TM < 0.45	0-36	14	20	aligner	0.0952	0.2143	-0.0714	0.5000
+same family	TM < 0.45	0-36	14	20	Foldseek	0.1667	0.1429	-0.1429	0.4286
+same family	TM < 0.45	0-36	14	20	LoL-align	0.0357	0.2738	0.0714	0.4881
+same family	TM < 0.45	0-36	14	20	DaliLite	0.0238	0.2857	0.0714	0.5000
+same family	TM < 0.45	0-36	14	20	US-align	0.2143	0.0952	0.0000	0.2024
+same family	TM < 0.45	37-104	8	14	search	0.4583	0.0000	0.0000	0.0000
+same family	TM < 0.45	37-104	8	14	aligner	0.1250	0.3333	0.0833	0.6667
+same family	TM < 0.45	37-104	8	14	Foldseek	0.3125	0.1458	0.0000	0.3333
+same family	TM < 0.45	37-104	8	14	LoL-align	0.2500	0.2083	0.0000	0.5000
+same family	TM < 0.45	37-104	8	14	DaliLite	0.0000	0.4583	0.1250	0.7917
+same family	TM < 0.45	37-104	8	14	US-align	0.1250	0.3333	-0.1667	0.7500
+same family	TM < 0.45	105-408	14	33	search	0.5829	0.0000	0.0000	0.0000
+same family	TM < 0.45	105-408	14	33	aligner	0.1114	0.4715	0.2347	0.7113
+same family	TM < 0.45	105-408	14	33	Foldseek	0.0923	0.4906	0.2551	0.7321
+same family	TM < 0.45	105-408	14	33	LoL-align	0.2530	0.3299	0.1071	0.5595
+same family	TM < 0.45	105-408	14	33	DaliLite	0.0816	0.5013	0.2449	0.7679
+same family	TM < 0.45	105-408	14	33	US-align	0.0714	0.5115	0.1837	0.7972
+same family	TM < 0.45	>408	28	1367	search	0.5307	0.0000	0.0000	0.0000
+same family	TM < 0.45	>408	28	1367	aligner	0.1906	0.3401	0.1892	0.4988
+same family	TM < 0.45	>408	28	1367	Foldseek	0.1519	0.3788	0.2348	0.5328
+same family	TM < 0.45	>408	28	1367	LoL-align	0.2871	0.2436	0.1049	0.3928
+same family	TM < 0.45	>408	28	1367	DaliLite	0.1369	0.3938	0.2358	0.5566
+same family	TM < 0.45	>408	28	1367	US-align	0.1202	0.4105	0.2569	0.5733
+same family	TM 0.45-0.55	11-36	5	9	search	0.8000	0.0000	0.0000	0.0000
+same family	TM 0.45-0.55	11-36	5	9	aligner	0.6800	0.1200	0.0000	0.3600
+same family	TM 0.45-0.55	11-36	5	9	Foldseek	0.6000	0.2000	0.0000	0.6000
+same family	TM 0.45-0.55	11-36	5	9	LoL-align	0.7600	0.0400	-0.5600	0.6000
+same family	TM 0.45-0.55	11-36	5	9	DaliLite	0.6800	0.1200	0.0000	0.3600
+same family	TM 0.45-0.55	11-36	5	9	US-align	1.0000	-0.2000	-0.6000	0.0000
+same family	TM 0.45-0.55	0-36	6	10	search	0.8333	0.0000	0.0000	0.0000
+same family	TM 0.45-0.55	0-36	6	10	aligner	0.7333	0.1000	0.0000	0.3000
+same family	TM 0.45-0.55	0-36	6	10	Foldseek	0.6667	0.1667	0.0000	0.5000
+same family	TM 0.45-0.55	0-36	6	10	LoL-align	0.8000	0.0333	-0.4667	0.5000
+same family	TM 0.45-0.55	0-36	6	10	DaliLite	0.7333	0.1000	0.0000	0.3000
+same family	TM 0.45-0.55	0-36	6	10	US-align	1.0000	-0.1667	-0.5000	0.0000
+same family	TM 0.45-0.55	37-104	5	7	search	0.8000	0.0000	0.0000	0.0000
+same family	TM 0.45-0.55	37-104	5	7	aligner	0.4000	0.4000	0.0000	0.8000
+same family	TM 0.45-0.55	37-104	5	7	Foldseek	0.7000	0.1000	0.0000	0.3000
+same family	TM 0.45-0.55	37-104	5	7	LoL-align	0.8000	0.0000	0.0000	0.0000
+same family	TM 0.45-0.55	37-104	5	7	DaliLite	0.2000	0.6000	0.2000	1.0000
+same family	TM 0.45-0.55	37-104	5	7	US-align	1.0000	-0.2000	-0.6000	0.0000
+same family	TM 0.45-0.55	105-408	11	25	search	0.9091	0.0000	0.0000	0.0000
+same family	TM 0.45-0.55	105-408	11	25	aligner	0.6818	0.2273	0.0000	0.4545
+same family	TM 0.45-0.55	105-408	11	25	Foldseek	0.6742	0.2348	0.0682	0.4394
+same family	TM 0.45-0.55	105-408	11	25	LoL-align	0.7727	0.1364	0.0000	0.3193
+same family	TM 0.45-0.55	105-408	11	25	DaliLite	0.5909	0.3182	0.0909	0.5909
+same family	TM 0.45-0.55	105-408	11	25	US-align	1.0000	-0.0909	-0.2727	0.0000
+same family	TM 0.45-0.55	>408	24	465	search	0.9375	0.0000	0.0000	0.0000
+same family	TM 0.45-0.55	>408	24	465	aligner	0.7489	0.1886	0.0886	0.3028
+same family	TM 0.45-0.55	>408	24	465	Foldseek	0.8334	0.1041	-0.0242	0.2134
+same family	TM 0.45-0.55	>408	24	465	LoL-align	0.9359	0.0016	-0.1087	0.0772
+same family	TM 0.45-0.55	>408	24	465	DaliLite	0.6640	0.2735	0.1413	0.4185
+same family	TM 0.45-0.55	>408	24	465	US-align	1.0000	-0.0625	-0.1620	-0.0015
+same family	TM >= 0.55	0-10	7	34	search	0.8571	0.0000	0.0000	0.0000
+same family	TM >= 0.55	0-10	7	34	aligner	0.8571	0.0000	0.0000	0.0000
+same family	TM >= 0.55	0-10	7	34	Foldseek	1.0000	-0.1429	-0.4286	0.0000
+same family	TM >= 0.55	0-10	7	34	LoL-align	1.0000	-0.1429	-0.4286	0.0000
+same family	TM >= 0.55	0-10	7	34	DaliLite	0.8571	0.0000	0.0000	0.0000
+same family	TM >= 0.55	0-10	7	34	US-align	1.0000	-0.1429	-0.4286	0.0000
+same family	TM >= 0.55	11-36	16	40	search	1.0000	0.0000	0.0000	0.0000
+same family	TM >= 0.55	11-36	16	40	aligner	0.9375	0.0625	0.0000	0.1875
+same family	TM >= 0.55	11-36	16	40	Foldseek	1.0000	0.0000	0.0000	0.0000
+same family	TM >= 0.55	11-36	16	40	LoL-align	1.0000	0.0000	0.0000	0.0000
+same family	TM >= 0.55	11-36	16	40	DaliLite	0.9375	0.0625	0.0000	0.1875
+same family	TM >= 0.55	11-36	16	40	US-align	1.0000	0.0000	0.0000	0.0000
+same family	TM >= 0.55	0-36	23	74	search	0.9565	0.0000	0.0000	0.0000
+same family	TM >= 0.55	0-36	23	74	aligner	0.9130	0.0435	0.0000	0.1304
+same family	TM >= 0.55	0-36	23	74	Foldseek	1.0000	-0.0435	-0.1304	0.0000
+same family	TM >= 0.55	0-36	23	74	LoL-align	1.0000	-0.0435	-0.1304	0.0000
+same family	TM >= 0.55	0-36	23	74	DaliLite	0.9130	0.0435	0.0000	0.1304
+same family	TM >= 0.55	0-36	23	74	US-align	1.0000	-0.0435	-0.1304	0.0000
+same family	TM >= 0.55	37-104	22	37	search	0.9773	0.0000	0.0000	0.0000
+same family	TM >= 0.55	37-104	22	37	aligner	0.9773	0.0000	0.0000	0.0000
+same family	TM >= 0.55	37-104	22	37	Foldseek	0.9545	0.0227	0.0000	0.0682
+same family	TM >= 0.55	37-104	22	37	LoL-align	0.9773	0.0000	0.0000	0.0000
+same family	TM >= 0.55	37-104	22	37	DaliLite	0.9773	0.0000	0.0000	0.0000
+same family	TM >= 0.55	37-104	22	37	US-align	1.0000	-0.0227	-0.0682	0.0000
+same family	TM >= 0.55	105-408	24	100	search	1.0000	0.0000	0.0000	0.0000
+same family	TM >= 0.55	105-408	24	100	aligner	1.0000	0.0000	0.0000	0.0000
+same family	TM >= 0.55	105-408	24	100	Foldseek	0.9861	0.0139	0.0000	0.0417
+same family	TM >= 0.55	105-408	24	100	LoL-align	1.0000	0.0000	0.0000	0.0000
+same family	TM >= 0.55	105-408	24	100	DaliLite	0.9861	0.0139	0.0000	0.0417
+same family	TM >= 0.55	105-408	24	100	US-align	1.0000	0.0000	0.0000	0.0000
+same family	TM >= 0.55	>408	32	463	search	0.9988	0.0000	0.0000	0.0000
+same family	TM >= 0.55	>408	32	463	aligner	0.9983	0.0006	0.0000	0.0017
+same family	TM >= 0.55	>408	32	463	Foldseek	0.9827	0.0162	0.0017	0.0366
+same family	TM >= 0.55	>408	32	463	LoL-align	1.0000	-0.0012	-0.0035	0.0000
+same family	TM >= 0.55	>408	32	463	DaliLite	0.9850	0.0139	0.0006	0.0361
+same family	TM >= 0.55	>408	32	463	US-align	1.0000	-0.0012	-0.0035	0.0000
+any relative	all	0-10	23	113	search	0.5725	0.0000	0.0000	0.0000
+any relative	all	0-10	23	113	aligner	0.5145	0.0580	-0.0290	0.1739
+any relative	all	0-10	23	113	Foldseek	0.6159	-0.0435	-0.2174	0.1159
+any relative	all	0-10	23	113	LoL-align	0.5580	0.0145	-0.1159	0.1594
+any relative	all	0-10	23	113	DaliLite	0.5145	0.0580	-0.0290	0.1739
+any relative	all	0-10	23	113	US-align	0.6014	-0.0290	-0.1304	0.0435
+any relative	all	11-36	40	154	search	0.7450	0.0000	0.0000	0.0000
+any relative	all	11-36	40	154	aligner	0.7098	0.0352	-0.0917	0.1619
+any relative	all	11-36	40	154	Foldseek	0.7165	0.0285	-0.0449	0.1051
+any relative	all	11-36	40	154	LoL-align	0.8121	-0.0671	-0.1855	0.0367
+any relative	all	11-36	40	154	DaliLite	0.6335	0.1115	-0.0093	0.2384
+any relative	all	11-36	40	154	US-align	0.7967	-0.0517	-0.1575	0.0375
+any relative	all	0-36	63	267	search	0.6820	0.0000	0.0000	0.0000
+any relative	all	0-36	63	267	aligner	0.6385	0.0435	-0.0457	0.1302
+any relative	all	0-36	63	267	Foldseek	0.6798	0.0022	-0.0757	0.0805
+any relative	all	0-36	63	267	LoL-align	0.7193	-0.0373	-0.1252	0.0449
+any relative	all	0-36	63	267	DaliLite	0.5900	0.0920	0.0048	0.1793
+any relative	all	0-36	63	267	US-align	0.7254	-0.0434	-0.1201	0.0175
+any relative	all	37-104	49	299	search	0.7548	0.0000	0.0000	0.0000
+any relative	all	37-104	49	299	aligner	0.6442	0.1106	0.0265	0.1987
+any relative	all	37-104	49	299	Foldseek	0.6664	0.0883	0.0109	0.1613
+any relative	all	37-104	49	299	LoL-align	0.6647	0.0901	0.0086	0.1714
+any relative	all	37-104	49	299	DaliLite	0.6118	0.1430	0.0532	0.2370
+any relative	all	37-104	49	299	US-align	0.6937	0.0611	-0.0378	0.1613
+any relative	all	105-408	52	1112	search	0.7161	0.0000	0.0000	0.0000
+any relative	all	105-408	52	1112	aligner	0.5604	0.1557	0.0929	0.2276
+any relative	all	105-408	52	1112	Foldseek	0.5056	0.2104	0.1355	0.2879
+any relative	all	105-408	52	1112	LoL-align	0.6151	0.1009	0.0547	0.1567
+any relative	all	105-408	52	1112	DaliLite	0.5226	0.1935	0.1156	0.2778
+any relative	all	105-408	52	1112	US-align	0.6132	0.1028	0.0112	0.1931
+any relative	all	>408	46	19370	search	0.6963	0.0000	0.0000	0.0000
+any relative	all	>408	46	19370	aligner	0.4217	0.2746	0.2116	0.3435
+any relative	all	>408	46	19370	Foldseek	0.4197	0.2766	0.2190	0.3404
+any relative	all	>408	46	19370	LoL-align	0.4639	0.2324	0.1641	0.3093
+any relative	all	>408	46	19370	DaliLite	0.3610	0.3353	0.2621	0.4110
+any relative	all	>408	46	19370	US-align	0.4531	0.2432	0.1837	0.3063
+any relative	TM < 0.45	0-10	12	17	search	0.2083	0.0000	0.0000	0.0000
+any relative	TM < 0.45	0-10	12	17	aligner	0.0417	0.1667	0.0000	0.4167
+any relative	TM < 0.45	0-10	12	17	Foldseek	0.1667	0.0417	-0.2500	0.3333
+any relative	TM < 0.45	0-10	12	17	LoL-align	0.0417	0.1667	0.0000	0.4167
+any relative	TM < 0.45	0-10	12	17	DaliLite	0.0417	0.1667	0.0000	0.4167
+any relative	TM < 0.45	0-10	12	17	US-align	0.1250	0.0833	0.0000	0.2083
+any relative	TM < 0.45	11-36	17	40	search	0.4314	0.0000	0.0000	0.0000
+any relative	TM < 0.45	11-36	17	40	aligner	0.2373	0.1941	-0.0882	0.4588
+any relative	TM < 0.45	11-36	17	40	Foldseek	0.2500	0.1814	0.0049	0.3725
+any relative	TM < 0.45	11-36	17	40	LoL-align	0.3373	0.0941	-0.1696	0.3480
+any relative	TM < 0.45	11-36	17	40	DaliLite	0.1608	0.2706	-0.0088	0.5443
+any relative	TM < 0.45	11-36	17	40	US-align	0.2304	0.2010	0.0490	0.3578
+any relative	TM < 0.45	0-36	29	57	search	0.3391	0.0000	0.0000	0.0000
+any relative	TM < 0.45	0-36	29	57	aligner	0.1563	0.1828	0.0000	0.3655
+any relative	TM < 0.45	0-36	29	57	Foldseek	0.2155	0.1236	-0.0316	0.2931
+any relative	TM < 0.45	0-36	29	57	LoL-align	0.2149	0.1241	-0.0506	0.2989
+any relative	TM < 0.45	0-36	29	57	DaliLite	0.1115	0.2276	0.0500	0.4224
+any relative	TM < 0.45	0-36	29	57	US-align	0.1868	0.1523	0.0489	0.2616
+any relative	TM < 0.45	37-104	27	123	search	0.4437	0.0000	0.0000	0.0000
+any relative	TM < 0.45	37-104	27	123	aligner	0.1775	0.2662	0.0843	0.4444
+any relative	TM < 0.45	37-104	27	123	Foldseek	0.2179	0.2257	0.0673	0.3906
+any relative	TM < 0.45	37-104	27	123	LoL-align	0.1898	0.2539	0.0757	0.4406
+any relative	TM < 0.45	37-104	27	123	DaliLite	0.1151	0.3286	0.1297	0.5197
+any relative	TM < 0.45	37-104	27	123	US-align	0.1540	0.2897	0.0522	0.5073
+any relative	TM < 0.45	105-408	35	423	search	0.4856	0.0000	0.0000	0.0000
+any relative	TM < 0.45	105-408	35	423	aligner	0.1856	0.2999	0.1916	0.4202
+any relative	TM < 0.45	105-408	35	423	Foldseek	0.1668	0.3187	0.2107	0.4398
+any relative	TM < 0.45	105-408	35	423	LoL-align	0.2841	0.2015	0.1108	0.3040
+any relative	TM < 0.45	105-408	35	423	DaliLite	0.1436	0.3420	0.2231	0.4732
+any relative	TM < 0.45	105-408	35	423	US-align	0.1314	0.3541	0.1810	0.5258
+any relative	TM < 0.45	>408	42	12722	search	0.5377	0.0000	0.0000	0.0000
+any relative	TM < 0.45	>408	42	12722	aligner	0.1201	0.4176	0.3205	0.5059
+any relative	TM < 0.45	>408	42	12722	Foldseek	0.1409	0.3968	0.3057	0.4812
+any relative	TM < 0.45	>408	42	12722	LoL-align	0.1712	0.3665	0.2661	0.4631
+any relative	TM < 0.45	>408	42	12722	DaliLite	0.0937	0.4440	0.3401	0.5395
+any relative	TM < 0.45	>408	42	12722	US-align	0.0933	0.4444	0.3546	0.5277
+any relative	TM 0.45-0.55	0-10	3	3	search	0.6667	0.0000	0.0000	0.0000
+any relative	TM 0.45-0.55	0-10	3	3	aligner	1.0000	-0.3333	-1.0000	0.0000
+any relative	TM 0.45-0.55	0-10	3	3	Foldseek	1.0000	-0.3333	-1.0000	0.0000
+any relative	TM 0.45-0.55	0-10	3	3	LoL-align	1.0000	-0.3333	-1.0000	0.0000
+any relative	TM 0.45-0.55	0-10	3	3	DaliLite	1.0000	-0.3333	-1.0000	0.0000
+any relative	TM 0.45-0.55	0-10	3	3	US-align	1.0000	-0.3333	-1.0000	0.0000
+any relative	TM 0.45-0.55	11-36	17	36	search	0.8235	0.0000	0.0000	0.0000
+any relative	TM 0.45-0.55	11-36	17	36	aligner	0.7132	0.1103	-0.0882	0.3017
+any relative	TM 0.45-0.55	11-36	17	36	Foldseek	0.7132	0.1103	0.0000	0.2500
+any relative	TM 0.45-0.55	11-36	17	36	LoL-align	0.9240	-0.1005	-0.3235	0.0980
+any relative	TM 0.45-0.55	11-36	17	36	DaliLite	0.6176	0.2059	-0.0294	0.4412
+any relative	TM 0.45-0.55	11-36	17	36	US-align	1.0000	-0.1765	-0.3529	0.0000
+any relative	TM 0.45-0.55	0-36	20	39	search	0.8000	0.0000	0.0000	0.0000
+any relative	TM 0.45-0.55	0-36	20	39	aligner	0.7562	0.0437	-0.1562	0.2314
+any relative	TM 0.45-0.55	0-36	20	39	Foldseek	0.7562	0.0437	-0.1063	0.1939
+any relative	TM 0.45-0.55	0-36	20	39	LoL-align	0.9354	-0.1354	-0.3438	0.0563
+any relative	TM 0.45-0.55	0-36	20	39	DaliLite	0.6750	0.1250	-0.1000	0.3500
+any relative	TM 0.45-0.55	0-36	20	39	US-align	1.0000	-0.2000	-0.4000	-0.0500
+any relative	TM 0.45-0.55	37-104	19	67	search	0.8289	0.0000	0.0000	0.0000
+any relative	TM 0.45-0.55	37-104	19	67	aligner	0.6638	0.1652	-0.0526	0.3757
+any relative	TM 0.45-0.55	37-104	19	67	Foldseek	0.6444	0.1845	-0.0176	0.3728
+any relative	TM 0.45-0.55	37-104	19	67	LoL-align	0.7314	0.0975	-0.1393	0.3158
+any relative	TM 0.45-0.55	37-104	19	67	DaliLite	0.5541	0.2748	0.1053	0.4518
+any relative	TM 0.45-0.55	37-104	19	67	US-align	1.0000	-0.1711	-0.3293	-0.0395
+any relative	TM 0.45-0.55	105-408	26	303	search	0.9382	0.0000	0.0000	0.0000
+any relative	TM 0.45-0.55	105-408	26	303	aligner	0.7864	0.1518	0.0760	0.2417
+any relative	TM 0.45-0.55	105-408	26	303	Foldseek	0.5768	0.3614	0.2425	0.4999
+any relative	TM 0.45-0.55	105-408	26	303	LoL-align	0.8229	0.1153	0.0338	0.2221
+any relative	TM 0.45-0.55	105-408	26	303	DaliLite	0.6828	0.2554	0.1213	0.4053
+any relative	TM 0.45-0.55	105-408	26	303	US-align	1.0000	-0.0618	-0.1538	0.0000
+any relative	TM 0.45-0.55	>408	39	4219	search	0.9459	0.0000	0.0000	0.0000
+any relative	TM 0.45-0.55	>408	39	4219	aligner	0.6748	0.2711	0.1790	0.3637
+any relative	TM 0.45-0.55	>408	39	4219	Foldseek	0.6979	0.2479	0.1444	0.3398
+any relative	TM 0.45-0.55	>408	39	4219	LoL-align	0.9129	0.0330	-0.0404	0.0809
+any relative	TM 0.45-0.55	>408	39	4219	DaliLite	0.5668	0.3791	0.2762	0.4805
+any relative	TM 0.45-0.55	>408	39	4219	US-align	1.0000	-0.0541	-0.1192	-0.0150
+any relative	TM >= 0.55	0-10	13	93	search	0.9231	0.0000	0.0000	0.0000
+any relative	TM >= 0.55	0-10	13	93	aligner	0.9231	0.0000	0.0000	0.0000
+any relative	TM >= 0.55	0-10	13	93	Foldseek	1.0000	-0.0769	-0.2308	0.0000
+any relative	TM >= 0.55	0-10	13	93	LoL-align	1.0000	-0.0769	-0.2308	0.0000
+any relative	TM >= 0.55	0-10	13	93	DaliLite	0.9231	0.0000	0.0000	0.0000
+any relative	TM >= 0.55	0-10	13	93	US-align	1.0000	-0.0769	-0.2308	0.0000
+any relative	TM >= 0.55	11-36	26	78	search	0.9231	0.0000	0.0000	0.0000
+any relative	TM >= 0.55	11-36	26	78	aligner	0.9615	-0.0385	-0.1538	0.0769
+any relative	TM >= 0.55	11-36	26	78	Foldseek	0.9492	-0.0261	-0.1154	0.0256
+any relative	TM >= 0.55	11-36	26	78	LoL-align	0.9957	-0.0726	-0.1923	0.0085
+any relative	TM >= 0.55	11-36	26	78	DaliLite	0.9137	0.0094	-0.1124	0.1282
+any relative	TM >= 0.55	11-36	26	78	US-align	1.0000	-0.0769	-0.1923	0.0000
+any relative	TM >= 0.55	0-36	39	171	search	0.9231	0.0000	0.0000	0.0000
+any relative	TM >= 0.55	0-36	39	171	aligner	0.9487	-0.0256	-0.1026	0.0513
+any relative	TM >= 0.55	0-36	39	171	Foldseek	0.9661	-0.0431	-0.1239	0.0125
+any relative	TM >= 0.55	0-36	39	171	LoL-align	0.9972	-0.0741	-0.1538	0.0028
+any relative	TM >= 0.55	0-36	39	171	DaliLite	0.9168	0.0062	-0.0769	0.0917
+any relative	TM >= 0.55	0-36	39	171	US-align	1.0000	-0.0769	-0.1538	0.0000
+any relative	TM >= 0.55	37-104	35	109	search	0.9886	0.0000	0.0000	0.0000
+any relative	TM >= 0.55	37-104	35	109	aligner	0.9886	0.0000	0.0000	0.0000
+any relative	TM >= 0.55	37-104	35	109	Foldseek	0.9532	0.0354	0.0000	0.0993
+any relative	TM >= 0.55	37-104	35	109	LoL-align	0.9886	0.0000	0.0000	0.0000
+any relative	TM >= 0.55	37-104	35	109	DaliLite	0.9886	0.0000	0.0000	0.0000
+any relative	TM >= 0.55	37-104	35	109	US-align	1.0000	-0.0114	-0.0343	0.0000
+any relative	TM >= 0.55	105-408	36	386	search	1.0000	0.0000	0.0000	0.0000
+any relative	TM >= 0.55	105-408	36	386	aligner	0.9931	0.0069	0.0000	0.0208
+any relative	TM >= 0.55	105-408	36	386	Foldseek	0.9574	0.0426	0.0021	0.1073
+any relative	TM >= 0.55	105-408	36	386	LoL-align	0.9998	0.0002	0.0000	0.0005
+any relative	TM >= 0.55	105-408	36	386	DaliLite	0.9868	0.0132	0.0000	0.0370
+any relative	TM >= 0.55	105-408	36	386	US-align	1.0000	0.0000	0.0000	0.0000
+any relative	TM >= 0.55	>408	38	2429	search	0.9996	0.0000	0.0000	0.0000
+any relative	TM >= 0.55	>408	38	2429	aligner	0.9941	0.0055	0.0001	0.0135
+any relative	TM >= 0.55	>408	38	2429	Foldseek	0.9756	0.0240	0.0094	0.0418
+any relative	TM >= 0.55	>408	38	2429	LoL-align	0.9721	0.0275	0.0000	0.0813
+any relative	TM >= 0.55	>408	38	2429	DaliLite	0.9406	0.0590	0.0158	0.1211
+any relative	TM >= 0.55	>408	38	2429	US-align	1.0000	-0.0004	-0.0012	0.0000

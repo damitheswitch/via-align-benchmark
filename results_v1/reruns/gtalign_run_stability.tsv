@@ -1,0 +1,3 @@
+setting	domains	hard_pairs	directed_pairs_in_both	share_changed	median_change_if_changed	largest_change	recall_first_run	recall_corrected_run	hard_hits_that_differ
+main	995	7032	990025	0.4401	0.0066	0.1559	0.36931	0.36917	15
+default	995	7032	143238	0.17754	0.0034	0.1938	0.34059	0.33675	149

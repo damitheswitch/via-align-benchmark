@@ -1,0 +1,9 @@
+tool	budget	allowed	above_threshold	tied_at_threshold	threshold	share_of_ties
+via aligner (Z)	0.5% FPR	7126	7121	91	4.1300	0.0549
+via aligner (Z)	1% FPR	14252	14116	139	3.4200	0.9784
+DaliLite (Z)	0.5% FPR	7126	6581	634	4.9000	0.8596
+DaliLite (Z)	1% FPR	14252	13223	1274	4.2000	0.8077
+Foldseek (bits)	0.5% FPR	7126	6222	1110	21.0000	0.8144
+Foldseek (bits)	1% FPR	14252	12726	2677	17.0000	0.5700
+LoL-align mode 1 (bits)	0.5% FPR	7126	7120	9	0.9245	0.6667
+LoL-align mode 1 (bits)	1% FPR	14252	14246	15	0.8576	0.4000

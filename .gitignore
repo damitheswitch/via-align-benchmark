@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.tar.gz
+*.m8
+*.bca
+.DS_Store

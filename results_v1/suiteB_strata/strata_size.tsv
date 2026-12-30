@@ -1,0 +1,5 @@
+size	pairs	H-groups	via search	via aligner	Foldseek	Foldseek iterative 3	US-align	DaliLite	search-aligner	search-FS	aligner-FS
+2-3	62	41	0.839	0.581	0.565	0.597	0.532	0.532	[3.3, 45.2]	[13.6, 42.0]	[-16.2, 18.5]
+4-10	166	13	0.693	0.386	0.446	0.41	0.386	0.367	[18.7, 47.5]	[14.0, 36.1]	[-15.5, 1.1]
+11-30	654	5	0.55	0.339	0.335	0.329	0.209	0.274	[10.9, 35.5]	[5.4, 40.3]	[-5.9, 6.5]
+>30	444	1	0.811	0.227	0.414	0.428	0.473	0.133	(<5 groups)	(<5 groups)	(<5 groups)

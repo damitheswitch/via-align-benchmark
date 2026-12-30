@@ -1,0 +1,181 @@
+at	measure	tool	recall	search_minus	lo	hi
+0.25%	pooled	via search (score+z)	0.53719	0.00000	0.00000	0.00000
+0.25%	mean over H-groups	via search (score+z)	0.65874	0.00000	0.00000	0.00000
+0.25%	without H-group 11.1	via search (score+z)	0.53695	0.00000	0.00000	0.00000
+0.25%	pooled	via aligner (Z)	0.28199	0.25519	0.15931	0.40330
+0.25%	mean over H-groups	via aligner (Z)	0.49184	0.16690	0.11837	0.22865
+0.25%	without H-group 11.1	via aligner (Z)	0.33190	0.20506	0.14238	0.30545
+0.25%	pooled	Foldseek (bits)	0.32832	0.20886	0.13900	0.31953
+0.25%	mean over H-groups	Foldseek (bits)	0.48355	0.17519	0.12874	0.21942
+0.25%	without H-group 11.1	Foldseek (bits)	0.33747	0.19948	0.14327	0.28328
+0.25%	pooled	Foldseek iterative 0 (bits)	0.37748	0.15971	0.09672	0.26391
+0.25%	mean over H-groups	Foldseek iterative 0 (bits)	0.46187	0.19687	0.14649	0.24547
+0.25%	without H-group 11.1	Foldseek iterative 0 (bits)	0.37257	0.16439	0.11162	0.25957
+0.25%	pooled	Foldseek TM mode (mean TM)	0.32317	0.21402	0.13617	0.31452
+0.25%	mean over H-groups	Foldseek TM mode (mean TM)	0.51248	0.14626	0.09867	0.21268
+0.25%	without H-group 11.1	Foldseek TM mode (mean TM)	0.30796	0.22900	0.16403	0.30747
+0.25%	pooled	US-align (TM, longer)	0.29024	0.24695	0.16767	0.34981
+0.25%	mean over H-groups	US-align (TM, longer)	0.44613	0.21261	0.16263	0.27054
+0.25%	without H-group 11.1	US-align (TM, longer)	0.26840	0.26855	0.20106	0.34948
+0.25%	pooled	DaliLite (Z)	0.25091	0.28628	0.17612	0.44609
+0.25%	mean over H-groups	DaliLite (Z)	0.45059	0.20815	0.15189	0.26155
+0.25%	without H-group 11.1	DaliLite (Z)	0.30416	0.23279	0.16576	0.33968
+0.25%	pooled	Reseek 3.01 (-log10 P)	0.21125	0.32594	0.23803	0.43308
+0.25%	mean over H-groups	Reseek 3.01 (-log10 P)	0.40359	0.25515	0.19824	0.31140
+0.25%	without H-group 11.1	Reseek 3.01 (-log10 P)	0.20461	0.33234	0.24878	0.40989
+0.25%	pooled	search stage, pair score only	0.48505	0.05213	0.01181	0.11935
+0.25%	mean over H-groups	search stage, pair score only	0.65390	0.00484	-0.00989	0.01704
+0.25%	without H-group 11.1	search stage, pair score only	0.50825	0.02870	0.00832	0.04536
+0.25%	pooled	GTalign (TM, longer)	0.29057	0.24662	0.16750	0.34663
+0.25%	mean over H-groups	GTalign (TM, longer)	0.44139	0.21735	0.16322	0.27462
+0.25%	without H-group 11.1	GTalign (TM, longer)	0.26922	0.26773	0.20192	0.34659
+0.25%	pooled	GTalign default (TM, longer)	0.26783	0.26935	0.19452	0.37230
+0.25%	mean over H-groups	GTalign default (TM, longer)	0.42536	0.23338	0.17910	0.29311
+0.25%	without H-group 11.1	GTalign default (TM, longer)	0.25532	0.28164	0.21905	0.35750
+0.25%	pooled	LoL-align mode 0 (bits)	0.35914	0.17805	0.10704	0.28822
+0.25%	mean over H-groups	LoL-align mode 0 (bits)	0.52494	0.13380	0.08932	0.18241
+0.25%	without H-group 11.1	LoL-align mode 0 (bits)	0.36208	0.17487	0.11977	0.26253
+0.434%	pooled	via search (score+z)	0.63799	0.00000	0.00000	0.00000
+0.434%	mean over H-groups	via search (score+z)	0.68549	0.00000	0.00000	0.00000
+0.434%	without H-group 11.1	via search (score+z)	0.59390	0.00000	0.00000	0.00000
+0.434%	pooled	via aligner (Z)	0.33223	0.30576	0.14777	0.41746
+0.434%	mean over H-groups	via aligner (Z)	0.53790	0.14759	0.08955	0.19544
+0.434%	without H-group 11.1	via aligner (Z)	0.38208	0.21182	0.12112	0.31268
+0.434%	pooled	Foldseek (bits)	0.36646	0.27152	0.15085	0.34094
+0.434%	mean over H-groups	Foldseek (bits)	0.51759	0.16790	0.11554	0.20032
+0.434%	without H-group 11.1	Foldseek (bits)	0.37286	0.22104	0.14180	0.29442
+0.434%	pooled	Foldseek iterative 0 (bits)	0.42744	0.21055	0.11259	0.28194
+0.434%	mean over H-groups	Foldseek iterative 0 (bits)	0.50942	0.17607	0.13350	0.22723
+0.434%	without H-group 11.1	Foldseek iterative 0 (bits)	0.41836	0.17554	0.09992	0.26993
+0.434%	pooled	Foldseek TM mode (mean TM)	0.37948	0.25850	0.16670	0.31324
+0.434%	mean over H-groups	Foldseek TM mode (mean TM)	0.57036	0.11513	0.06599	0.15930
+0.434%	without H-group 11.1	Foldseek TM mode (mean TM)	0.35599	0.23792	0.16158	0.30998
+0.434%	pooled	US-align (TM, longer)	0.33668	0.30131	0.21652	0.34702
+0.434%	mean over H-groups	US-align (TM, longer)	0.47759	0.20790	0.15373	0.25712
+0.434%	without H-group 11.1	US-align (TM, longer)	0.30587	0.28803	0.21677	0.35534
+0.434%	pooled	DaliLite (Z)	0.29756	0.34042	0.17075	0.47428
+0.434%	mean over H-groups	DaliLite (Z)	0.49044	0.19505	0.13604	0.24494
+0.434%	without H-group 11.1	DaliLite (Z)	0.35457	0.23933	0.14869	0.34886
+0.434%	pooled	Reseek 3.01 (-log10 P)	0.24250	0.39549	0.28983	0.43915
+0.434%	mean over H-groups	Reseek 3.01 (-log10 P)	0.41569	0.26979	0.21199	0.31475
+0.434%	without H-group 11.1	Reseek 3.01 (-log10 P)	0.22164	0.37227	0.28507	0.41291
+0.434%	pooled	search stage, pair score only	0.56350	0.07449	-0.00268	0.10847
+0.434%	mean over H-groups	search stage, pair score only	0.67972	0.00577	-0.02039	0.01391
+0.434%	without H-group 11.1	search stage, pair score only	0.55911	0.03480	-0.00781	0.04805
+0.434%	pooled	GTalign (TM, longer)	0.33863	0.29935	0.21488	0.34936
+0.434%	mean over H-groups	GTalign (TM, longer)	0.47546	0.21003	0.15555	0.25981
+0.434%	without H-group 11.1	GTalign (TM, longer)	0.30922	0.28468	0.21533	0.35490
+0.434%	pooled	GTalign default (TM, longer)	0.31010	0.32789	0.23432	0.38148
+0.434%	mean over H-groups	GTalign default (TM, longer)	0.45426	0.23123	0.17421	0.28333
+0.434%	without H-group 11.1	GTalign default (TM, longer)	0.29219	0.30171	0.23012	0.36706
+0.434%	pooled	LoL-align mode 0 (bits)	0.42608	0.21190	0.10767	0.27955
+0.434%	mean over H-groups	LoL-align mode 0 (bits)	0.56609	0.11940	0.06838	0.15788
+0.434%	without H-group 11.1	LoL-align mode 0 (bits)	0.42223	0.17167	0.09298	0.26007
+0.5%	pooled	via search (score+z)	0.63799	0.00000	0.00000	0.00000
+0.5%	mean over H-groups	via search (score+z)	0.68549	0.00000	0.00000	0.00000
+0.5%	without H-group 11.1	via search (score+z)	0.59390	0.00000	0.00000	0.00000
+0.5%	pooled	via aligner (Z)	0.34883	0.28916	0.13996	0.40165
+0.5%	mean over H-groups	via aligner (Z)	0.55348	0.13201	0.07745	0.18116
+0.5%	without H-group 11.1	via aligner (Z)	0.39747	0.19643	0.10940	0.30126
+0.5%	pooled	Foldseek (bits)	0.38116	0.25682	0.14491	0.33706
+0.5%	mean over H-groups	Foldseek (bits)	0.53262	0.15287	0.10989	0.19433
+0.5%	without H-group 11.1	Foldseek (bits)	0.38714	0.20677	0.13176	0.29295
+0.5%	pooled	Foldseek iterative 0 (bits)	0.43889	0.19910	0.10404	0.27972
+0.5%	mean over H-groups	Foldseek iterative 0 (bits)	0.51912	0.16637	0.12565	0.21823
+0.5%	without H-group 11.1	Foldseek iterative 0 (bits)	0.42862	0.16528	0.08997	0.26809
+0.5%	pooled	Foldseek TM mode (mean TM)	0.39391	0.24407	0.16536	0.30621
+0.5%	mean over H-groups	Foldseek TM mode (mean TM)	0.58384	0.10165	0.05477	0.15256
+0.5%	without H-group 11.1	Foldseek TM mode (mean TM)	0.36833	0.22558	0.15269	0.30474
+0.5%	pooled	US-align (TM, longer)	0.34959	0.28840	0.21688	0.34396
+0.5%	mean over H-groups	US-align (TM, longer)	0.48695	0.19854	0.14653	0.25145
+0.5%	without H-group 11.1	US-align (TM, longer)	0.31703	0.27688	0.21175	0.34955
+0.5%	pooled	DaliLite (Z)	0.30570	0.33228	0.15877	0.46239
+0.5%	mean over H-groups	DaliLite (Z)	0.49957	0.18592	0.12484	0.23355
+0.5%	without H-group 11.1	DaliLite (Z)	0.36283	0.23108	0.13780	0.34089
+0.5%	pooled	Reseek 3.01 (-log10 P)	0.25319	0.38480	0.30266	0.43242
+0.5%	mean over H-groups	Reseek 3.01 (-log10 P)	0.41831	0.26718	0.21324	0.31380
+0.5%	without H-group 11.1	Reseek 3.01 (-log10 P)	0.22818	0.36572	0.29290	0.40916
+0.5%	pooled	search stage, pair score only	0.58390	0.05409	-0.01618	0.09887
+0.5%	mean over H-groups	search stage, pair score only	0.68870	-0.00321	-0.02845	0.01246
+0.5%	without H-group 11.1	search stage, pair score only	0.57175	0.02216	-0.02155	0.04559
+0.5%	pooled	GTalign (TM, longer)	0.35089	0.28709	0.21493	0.34351
+0.5%	mean over H-groups	GTalign (TM, longer)	0.48548	0.20001	0.14787	0.25435
+0.5%	without H-group 11.1	GTalign (TM, longer)	0.31911	0.27480	0.21102	0.34729
+0.5%	pooled	GTalign default (TM, longer)	0.32317	0.31482	0.23156	0.37389
+0.5%	mean over H-groups	GTalign default (TM, longer)	0.46225	0.22324	0.16735	0.27459
+0.5%	without H-group 11.1	GTalign default (TM, longer)	0.30357	0.29033	0.22470	0.36332
+0.5%	pooled	LoL-align mode 0 (bits)	0.44377	0.19422	0.09973	0.26600
+0.5%	mean over H-groups	LoL-align mode 0 (bits)	0.58034	0.10515	0.06184	0.14886
+0.5%	without H-group 11.1	LoL-align mode 0 (bits)	0.43911	0.15480	0.07625	0.24932
+1%	pooled	via search (score+z)	0.63799	0.00000	0.00000	0.00000
+1%	mean over H-groups	via search (score+z)	0.68549	0.00000	0.00000	0.00000
+1%	without H-group 11.1	via search (score+z)	0.59390	0.00000	0.00000	0.00000
+1%	pooled	via aligner (Z)	0.43482	0.20317	0.06717	0.31898
+1%	mean over H-groups	via aligner (Z)	0.60747	0.07802	0.02556	0.12039
+1%	without H-group 11.1	via aligner (Z)	0.47561	0.11829	0.02371	0.23453
+1%	pooled	Foldseek (bits)	0.44751	0.19047	0.08088	0.27945
+1%	mean over H-groups	Foldseek (bits)	0.56855	0.11694	0.07595	0.15263
+1%	without H-group 11.1	Foldseek (bits)	0.45071	0.14320	0.06459	0.25051
+1%	pooled	Foldseek iterative 0 (bits)	0.49677	0.14121	0.04500	0.22602
+1%	mean over H-groups	Foldseek iterative 0 (bits)	0.54976	0.13573	0.09564	0.17659
+1%	without H-group 11.1	Foldseek iterative 0 (bits)	0.48067	0.11323	0.02748	0.23029
+1%	pooled	Foldseek TM mode (mean TM)	0.46693	0.17105	0.09941	0.24835
+1%	mean over H-groups	Foldseek TM mode (mean TM)	0.62113	0.06436	0.01821	0.11136
+1%	without H-group 11.1	Foldseek TM mode (mean TM)	0.43480	0.15911	0.08984	0.25779
+1%	pooled	US-align (TM, longer)	0.41740	0.22058	0.16589	0.28306
+1%	mean over H-groups	US-align (TM, longer)	0.54213	0.14336	0.09381	0.20447
+1%	without H-group 11.1	US-align (TM, longer)	0.37613	0.21777	0.15543	0.30028
+1%	pooled	DaliLite (Z)	0.37997	0.25802	0.10074	0.38699
+1%	mean over H-groups	DaliLite (Z)	0.56500	0.12049	0.06781	0.17270
+1%	without H-group 11.1	DaliLite (Z)	0.43561	0.15829	0.05667	0.28352
+1%	pooled	Reseek 3.01 (-log10 P)	0.30733	0.33066	0.28065	0.37423
+1%	mean over H-groups	Reseek 3.01 (-log10 P)	0.43774	0.24775	0.19642	0.29831
+1%	without H-group 11.1	Reseek 3.01 (-log10 P)	0.25747	0.33643	0.26931	0.37972
+1%	pooled	search stage, pair score only	0.68719	-0.04921	-0.10212	0.00472
+1%	mean over H-groups	search stage, pair score only	0.72138	-0.03589	-0.06751	-0.01130
+1%	without H-group 11.1	search stage, pair score only	0.64216	-0.04825	-0.10288	-0.00710
+1%	pooled	GTalign (TM, longer)	0.41974	0.21825	0.16261	0.28054
+1%	mean over H-groups	GTalign (TM, longer)	0.53518	0.15031	0.09016	0.20546
+1%	without H-group 11.1	GTalign (TM, longer)	0.37978	0.21413	0.15433	0.29627
+1%	pooled	GTalign default (TM, longer)	0.38230	0.25568	0.17967	0.32212
+1%	mean over H-groups	GTalign default (TM, longer)	0.51308	0.17241	0.11461	0.22814
+1%	without H-group 11.1	GTalign default (TM, longer)	0.35955	0.23435	0.17037	0.31631
+1%	pooled	LoL-align mode 0 (bits)	0.52270	0.11528	0.01562	0.20012
+1%	mean over H-groups	LoL-align mode 0 (bits)	0.64172	0.04377	0.00585	0.09442
+1%	without H-group 11.1	LoL-align mode 0 (bits)	0.51710	0.07680	-0.01817	0.18732
+0.25%	pooled	Foldseek iterative 3 (bits)	0.35757	0.17962	0.11114	0.28477
+0.25%	mean over H-groups	Foldseek iterative 3 (bits)	0.46717	0.19157	0.14651	0.24641
+0.25%	without H-group 11.1	Foldseek iterative 3 (bits)	0.35390	0.18305	0.12645	0.26928
+0.25%	pooled	Reseek 2.6 (AQ)	0.09472	0.44247	0.34567	0.56594
+0.25%	mean over H-groups	Reseek 2.6 (AQ)	0.32199	0.33675	0.27058	0.39671
+0.25%	without H-group 11.1	Reseek 2.6 (AQ)	0.10706	0.42989	0.34451	0.53075
+0.434%	pooled	Foldseek iterative 3 (bits)	0.40021	0.23778	0.14099	0.30099
+0.434%	mean over H-groups	Foldseek iterative 3 (bits)	0.49200	0.19349	0.14338	0.23461
+0.434%	without H-group 11.1	Foldseek iterative 3 (bits)	0.39212	0.20178	0.13108	0.28688
+0.434%	pooled	Reseek 2.6 (AQ)	0.10422	0.53377	0.41240	0.61659
+0.434%	mean over H-groups	Reseek 2.6 (AQ)	0.34403	0.34146	0.28197	0.39823
+0.434%	without H-group 11.1	Reseek 2.6 (AQ)	0.11859	0.47532	0.39117	0.54474
+0.5%	pooled	Foldseek iterative 3 (bits)	0.41160	0.22639	0.13689	0.29743
+0.5%	mean over H-groups	Foldseek iterative 3 (bits)	0.50449	0.18100	0.13710	0.22928
+0.5%	without H-group 11.1	Foldseek iterative 3 (bits)	0.40201	0.19190	0.12581	0.28585
+0.5%	pooled	Reseek 2.6 (AQ)	0.10714	0.53084	0.42335	0.61716
+0.5%	mean over H-groups	Reseek 2.6 (AQ)	0.34688	0.33861	0.27999	0.39259
+0.5%	without H-group 11.1	Reseek 2.6 (AQ)	0.12186	0.47204	0.40211	0.54146
+1%	pooled	Foldseek iterative 3 (bits)	0.46021	0.17778	0.08347	0.24573
+1%	mean over H-groups	Foldseek iterative 3 (bits)	0.54227	0.14322	0.09341	0.17926
+1%	without H-group 11.1	Foldseek iterative 3 (bits)	0.44677	0.14714	0.06735	0.24414
+1%	pooled	Reseek 2.6 (AQ)	0.12895	0.50903	0.41360	0.59553
+1%	mean over H-groups	Reseek 2.6 (AQ)	0.37985	0.30564	0.24786	0.35966
+1%	without H-group 11.1	Reseek 2.6 (AQ)	0.14773	0.44617	0.39226	0.50751
+0.25%	pooled	LoL-align mode 1 (bits)	0.36337	0.17382	0.10522	0.28289
+0.25%	mean over H-groups	LoL-align mode 1 (bits)	0.52525	0.13349	0.09018	0.18396
+0.25%	without H-group 11.1	LoL-align mode 1 (bits)	0.36520	0.17175	0.11876	0.26205
+0.434%	pooled	LoL-align mode 1 (bits)	0.43221	0.20577	0.10176	0.27255
+0.434%	mean over H-groups	LoL-align mode 1 (bits)	0.57478	0.11071	0.05944	0.15555
+0.434%	without H-group 11.1	LoL-align mode 1 (bits)	0.42602	0.16788	0.08671	0.26075
+0.5%	pooled	LoL-align mode 1 (bits)	0.45023	0.18776	0.09298	0.26198
+0.5%	mean over H-groups	LoL-align mode 1 (bits)	0.59062	0.09487	0.05105	0.14486
+0.5%	without H-group 11.1	LoL-align mode 1 (bits)	0.44312	0.15078	0.06915	0.25261
+1%	pooled	LoL-align mode 1 (bits)	0.52710	0.11089	0.01043	0.19821
+1%	mean over H-groups	LoL-align mode 1 (bits)	0.64084	0.04465	-0.00444	0.09139
+1%	without H-group 11.1	LoL-align mode 1 (bits)	0.51881	0.07509	-0.02187	0.19223

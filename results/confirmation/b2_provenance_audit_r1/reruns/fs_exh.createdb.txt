@@ -1,0 +1,6 @@
+createdb /tmp/b2aud.rZs8/q40 /tmp/b2aud.rZs8/tmp_fs_exh/2658456068587380668/query --gpu 0 --chain-name-mode 0 --model-na
+Ignore 0 out of 40.
+Too short: 0, incorrect: 0, not proteins: 0.
+createdb ~/vabench/data/b2fix/dom /tmp/b2aud.rZs8/tmp_fs_exh/2658456068587380668/target --gpu 0 --chain-name-mo
+Ignore 0 out of 1708.
+Too short: 0, incorrect: 0, not proteins: 0.

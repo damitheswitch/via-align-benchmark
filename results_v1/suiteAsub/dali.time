@@ -1,0 +1,28 @@
+[dali_pairs] 15177 structures, NCPU=22
+import_wall_user_sys_s  442.410 5497.640 3035.093
+compare_wall_user_sys_s 6128.062 100548.470 1154.602
+ncpu 22 queries 30 pairs 455310
+[dali_pairs] wrote ~/vabench/results/suiteAsub/dali/dali_results.tsv
+	Command being timed: "bash $BENCH_ROOT/scripts/dali_pairs.sh ~/vabench/data/scope/dom ~/vabench/results/suiteAsub/dali_pairs.tsv ~/vabench/results/suiteAsub/dali 22"
+	User time (seconds): 106320.17
+	System time (seconds): 4422.34
+	Percent of CPU this job got: 1570%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:57:33
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 83248
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 5485
+	Minor (reclaiming a frame) page faults: 157776835
+	Voluntary context switches: 1918063
+	Involuntary context switches: 834547
+	Swaps: 0
+	File system inputs: 29688
+	File system outputs: 18350720
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

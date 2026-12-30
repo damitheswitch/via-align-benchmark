@@ -1,0 +1,631 @@
+test	known	similarity	cut	groups	pairs	tool	recall	lead	lo	hi
+main	1-36	all	0.5% FPR	232	321	search	0.75431	0.00000	0.00000	0.00000
+main	1-36	all	0.5% FPR	232	321	LoL-align	0.69397	0.06034	0.01449	0.10000
+main	1-36	all	0.5% FPR	232	321	Foldseek	0.64511	0.10920	0.06080	0.15022
+main	1-36	all	0.5% FPR	232	321	US-align	0.66882	0.08549	0.02541	0.13062
+main	1-36	all	0.5% FPR	232	321	via aligner	0.65230	0.10201	0.04515	0.15790
+main	1-36	TM < 0.45	0.5% FPR	74	95	search	0.31757	0.00000	0.00000	0.00000
+main	1-36	TM < 0.45	0.5% FPR	74	95	LoL-align	0.14189	0.17568	0.05702	0.25885
+main	1-36	TM < 0.45	0.5% FPR	74	95	Foldseek	0.23874	0.07883	-0.03077	0.16418
+main	1-36	TM < 0.45	0.5% FPR	74	95	US-align	0.00000	0.31757	0.19511	0.41765
+main	1-36	TM < 0.45	0.5% FPR	74	95	via aligner	0.15315	0.16441	0.04000	0.24360
+main	1-36	TM 0.45-0.55	0.5% FPR	65	76	search	0.81538	0.00000	0.00000	0.00000
+main	1-36	TM 0.45-0.55	0.5% FPR	65	76	LoL-align	0.76923	0.04615	-0.04168	0.15541
+main	1-36	TM 0.45-0.55	0.5% FPR	65	76	Foldseek	0.53333	0.28205	0.18287	0.39590
+main	1-36	TM 0.45-0.55	0.5% FPR	65	76	US-align	0.78974	0.02564	-0.14754	0.19757
+main	1-36	TM 0.45-0.55	0.5% FPR	65	76	via aligner	0.56923	0.24615	0.10833	0.41550
+main	1-36	TM >= 0.55	0.5% FPR	122	150	search	0.98361	0.00000	0.00000	0.00000
+main	1-36	TM >= 0.55	0.5% FPR	122	150	LoL-align	0.98361	0.00000	-0.01869	0.00870
+main	1-36	TM >= 0.55	0.5% FPR	122	150	Foldseek	0.93443	0.04918	0.00943	0.09402
+main	1-36	TM >= 0.55	0.5% FPR	122	150	US-align	1.00000	-0.01639	-0.04840	0.00000
+main	1-36	TM >= 0.55	0.5% FPR	122	150	via aligner	0.98361	0.00000	-0.03126	0.03637
+other FPR	1-36	all	0.1% FPR	232	321	search	0.67601	0.00000	0.00000	0.00000
+other FPR	1-36	all	0.1% FPR	232	321	LoL-align	0.56753	0.10848	0.06147	0.16238
+other FPR	1-36	all	0.1% FPR	232	321	Foldseek	0.57471	0.10129	0.06074	0.15477
+other FPR	1-36	all	0.1% FPR	232	321	US-align	0.48994	0.18606	0.11833	0.24236
+other FPR	1-36	all	0.1% FPR	232	321	via aligner	0.50503	0.17098	0.11088	0.23452
+other FPR	1-36	TM < 0.45	0.1% FPR	74	95	search	0.21622	0.00000	0.00000	0.00000
+other FPR	1-36	TM < 0.45	0.1% FPR	74	95	LoL-align	0.03378	0.18243	0.09859	0.27923
+other FPR	1-36	TM < 0.45	0.1% FPR	74	95	Foldseek	0.12162	0.09459	0.01333	0.19786
+other FPR	1-36	TM < 0.45	0.1% FPR	74	95	US-align	0.00000	0.21622	0.12879	0.32609
+other FPR	1-36	TM < 0.45	0.1% FPR	74	95	via aligner	0.07432	0.14189	0.06080	0.25000
+other FPR	1-36	all	0.25% FPR	232	321	search	0.71624	0.00000	0.00000	0.00000
+other FPR	1-36	all	0.25% FPR	232	321	LoL-align	0.63721	0.07902	0.03068	0.12947
+other FPR	1-36	all	0.25% FPR	232	321	Foldseek	0.60920	0.10704	0.05670	0.15139
+other FPR	1-36	all	0.25% FPR	232	321	US-align	0.61063	0.10560	0.05650	0.17618
+other FPR	1-36	all	0.25% FPR	232	321	via aligner	0.59483	0.12141	0.07207	0.19201
+other FPR	1-36	TM < 0.45	0.25% FPR	74	95	search	0.25000	0.00000	0.00000	0.00000
+other FPR	1-36	TM < 0.45	0.25% FPR	74	95	LoL-align	0.07432	0.17568	0.07870	0.26762
+other FPR	1-36	TM < 0.45	0.25% FPR	74	95	Foldseek	0.20045	0.04955	-0.05265	0.12993
+other FPR	1-36	TM < 0.45	0.25% FPR	74	95	US-align	0.00000	0.25000	0.15385	0.36042
+other FPR	1-36	TM < 0.45	0.25% FPR	74	95	via aligner	0.12613	0.12387	0.03509	0.22537
+other FPR	1-36	all	1% FPR	232	321	search	0.76437	0.00000	0.00000	0.00000
+other FPR	1-36	all	1% FPR	232	321	LoL-align	0.74210	0.02227	-0.01401	0.06352
+other FPR	1-36	all	1% FPR	232	321	Foldseek	0.66667	0.09770	0.05376	0.13587
+other FPR	1-36	all	1% FPR	232	321	US-align	0.73851	0.02586	-0.01912	0.07039
+other FPR	1-36	all	1% FPR	232	321	via aligner	0.70187	0.06250	0.01679	0.10777
+other FPR	1-36	TM < 0.45	1% FPR	74	95	search	0.33108	0.00000	0.00000	0.00000
+other FPR	1-36	TM < 0.45	1% FPR	74	95	LoL-align	0.25450	0.07658	-0.01389	0.16667
+other FPR	1-36	TM < 0.45	1% FPR	74	95	Foldseek	0.25225	0.07883	-0.01580	0.16000
+other FPR	1-36	TM < 0.45	1% FPR	74	95	US-align	0.06081	0.27027	0.12838	0.39337
+other FPR	1-36	TM < 0.45	1% FPR	74	95	via aligner	0.21622	0.11486	0.01620	0.21234
+own cut-off per query	1-36	all	0 false hits	232	321	search	0.71911	0.00000	0.00000	0.00000
+own cut-off per query	1-36	all	0 false hits	232	321	LoL-align	0.68319	0.03592	0.00403	0.06726
+own cut-off per query	1-36	all	0 false hits	232	321	Foldseek	0.63218	0.08693	0.04530	0.13034
+own cut-off per query	1-36	all	0 false hits	232	321	US-align	0.66523	0.05388	0.01367	0.09852
+own cut-off per query	1-36	all	0 false hits	232	321	via aligner	0.67744	0.04167	0.00783	0.07813
+own cut-off per query	1-36	TM < 0.45	0 false hits	74	95	search	0.27703	0.00000	0.00000	0.00000
+own cut-off per query	1-36	TM < 0.45	0 false hits	74	95	LoL-align	0.24775	0.02928	-0.04792	0.10920
+own cut-off per query	1-36	TM < 0.45	0 false hits	74	95	Foldseek	0.23198	0.04505	-0.05173	0.14729
+own cut-off per query	1-36	TM < 0.45	0 false hits	74	95	US-align	0.13964	0.13739	0.04674	0.23810
+own cut-off per query	1-36	TM < 0.45	0 false hits	74	95	via aligner	0.25225	0.02477	-0.03484	0.09205
+own cut-off per query	1-36	all	4 false hits	232	321	search	0.76868	0.00000	0.00000	0.00000
+own cut-off per query	1-36	all	4 false hits	232	321	LoL-align	0.74641	0.02227	-0.00889	0.05417
+own cut-off per query	1-36	all	4 false hits	232	321	Foldseek	0.68822	0.08046	0.03539	0.12816
+own cut-off per query	1-36	all	4 false hits	232	321	US-align	0.75000	0.01868	-0.02290	0.06100
+own cut-off per query	1-36	all	4 false hits	232	321	via aligner	0.75216	0.01652	-0.02153	0.05728
+own cut-off per query	1-36	TM < 0.45	4 false hits	74	95	search	0.35811	0.00000	0.00000	0.00000
+own cut-off per query	1-36	TM < 0.45	4 false hits	74	95	LoL-align	0.31982	0.03829	-0.02741	0.10476
+own cut-off per query	1-36	TM < 0.45	4 false hits	74	95	Foldseek	0.31982	0.03829	-0.05483	0.13612
+own cut-off per query	1-36	TM < 0.45	4 false hits	74	95	US-align	0.27027	0.08784	-0.00758	0.18675
+own cut-off per query	1-36	TM < 0.45	4 false hits	74	95	via aligner	0.33784	0.02027	-0.07304	0.11844
+one target per group	1-36	all	0.5% FPR	232	321	search	0.75431	0.00000	0.00000	0.00000
+one target per group	1-36	all	0.5% FPR	232	321	LoL-align	0.69397	0.06034	0.01449	0.10000
+one target per group	1-36	all	0.5% FPR	232	321	Foldseek	0.64511	0.10920	0.06080	0.15022
+one target per group	1-36	all	0.5% FPR	232	321	US-align	0.66882	0.08549	0.02541	0.13062
+one target per group	1-36	all	0.5% FPR	232	321	via aligner	0.65230	0.10201	0.04515	0.15790
+one target per group	1-36	TM < 0.45	0.5% FPR	74	95	search	0.31757	0.00000	0.00000	0.00000
+one target per group	1-36	TM < 0.45	0.5% FPR	74	95	LoL-align	0.14189	0.17568	0.05702	0.25885
+one target per group	1-36	TM < 0.45	0.5% FPR	74	95	Foldseek	0.23874	0.07883	-0.03077	0.16418
+one target per group	1-36	TM < 0.45	0.5% FPR	74	95	US-align	0.00000	0.31757	0.19511	0.41765
+one target per group	1-36	TM < 0.45	0.5% FPR	74	95	via aligner	0.15315	0.16441	0.04000	0.24360
+other F-group only	1-36	all	0.5% FPR	167	234	search	0.69860	0.00000	0.00000	0.00000
+other F-group only	1-36	all	0.5% FPR	167	234	LoL-align	0.62375	0.07485	0.01230	0.12478
+other F-group only	1-36	all	0.5% FPR	167	234	Foldseek	0.55090	0.14770	0.08901	0.20076
+other F-group only	1-36	all	0.5% FPR	167	234	US-align	0.59780	0.10080	0.02438	0.15999
+other F-group only	1-36	all	0.5% FPR	167	234	via aligner	0.57685	0.12176	0.04395	0.19274
+other F-group only	1-36	TM < 0.45	0.5% FPR	66	85	search	0.32576	0.00000	0.00000	0.00000
+other F-group only	1-36	TM < 0.45	0.5% FPR	66	85	LoL-align	0.13889	0.18687	0.05796	0.27707
+other F-group only	1-36	TM < 0.45	0.5% FPR	66	85	Foldseek	0.20707	0.11869	0.00979	0.20116
+other F-group only	1-36	TM < 0.45	0.5% FPR	66	85	US-align	0.00000	0.32576	0.19564	0.42982
+other F-group only	1-36	TM < 0.45	0.5% FPR	66	85	via aligner	0.15152	0.17424	0.03622	0.25962
+main	1-10	all	0.5% FPR	103	130	search	0.76699	0.00000	0.00000	0.00000
+main	1-10	all	0.5% FPR	103	130	LoL-align	0.70712	0.05987	-0.00660	0.11975
+main	1-10	all	0.5% FPR	103	130	Foldseek	0.66667	0.10032	0.02498	0.16829
+main	1-10	all	0.5% FPR	103	130	US-align	0.73786	0.02913	-0.04808	0.09597
+main	1-10	all	0.5% FPR	103	130	via aligner	0.67152	0.09547	0.02104	0.16670
+main	1-10	TM < 0.45	0.5% FPR	25	30	search	0.22000	0.00000	0.00000	0.00000
+main	1-10	TM < 0.45	0.5% FPR	25	30	LoL-align	0.06000	0.16000	-0.03846	0.31818
+main	1-10	TM < 0.45	0.5% FPR	25	30	Foldseek	0.16000	0.06000	-0.16000	0.23333
+main	1-10	TM < 0.45	0.5% FPR	25	30	US-align	0.00000	0.22000	0.04762	0.37500
+main	1-10	TM < 0.45	0.5% FPR	25	30	via aligner	0.06000	0.16000	0.00000	0.31585
+main	1-10	TM 0.45-0.55	0.5% FPR	29	30	search	0.75862	0.00000	0.00000	0.00000
+main	1-10	TM 0.45-0.55	0.5% FPR	29	30	LoL-align	0.65517	0.10345	-0.07407	0.29032
+main	1-10	TM 0.45-0.55	0.5% FPR	29	30	Foldseek	0.44828	0.31034	0.13886	0.48276
+main	1-10	TM 0.45-0.55	0.5% FPR	29	30	US-align	0.81034	-0.05172	-0.28000	0.20312
+main	1-10	TM 0.45-0.55	0.5% FPR	29	30	via aligner	0.51724	0.24138	0.00000	0.47619
+main	1-10	TM >= 0.55	0.5% FPR	59	70	search	1.00000	0.00000	0.00000	0.00000
+main	1-10	TM >= 0.55	0.5% FPR	59	70	LoL-align	1.00000	0.00000	0.00000	0.00000
+main	1-10	TM >= 0.55	0.5% FPR	59	70	Foldseek	0.96610	0.03390	0.00000	0.08776
+main	1-10	TM >= 0.55	0.5% FPR	59	70	US-align	1.00000	0.00000	0.00000	0.00000
+main	1-10	TM >= 0.55	0.5% FPR	59	70	via aligner	0.98305	0.01695	0.00000	0.05769
+other FPR	1-10	all	0.1% FPR	103	130	search	0.68608	0.00000	0.00000	0.00000
+other FPR	1-10	all	0.1% FPR	103	130	LoL-align	0.61489	0.07120	0.00750	0.13636
+other FPR	1-10	all	0.1% FPR	103	130	Foldseek	0.62460	0.06149	-0.00164	0.12188
+other FPR	1-10	all	0.1% FPR	103	130	US-align	0.53722	0.14887	0.05382	0.21246
+other FPR	1-10	all	0.1% FPR	103	130	via aligner	0.56149	0.12460	0.05493	0.20290
+other FPR	1-10	TM < 0.45	0.1% FPR	25	30	search	0.08000	0.00000	0.00000	0.00000
+other FPR	1-10	TM < 0.45	0.1% FPR	25	30	LoL-align	0.00000	0.08000	0.00000	0.20693
+other FPR	1-10	TM < 0.45	0.1% FPR	25	30	Foldseek	0.08000	0.00000	-0.16000	0.16000
+other FPR	1-10	TM < 0.45	0.1% FPR	25	30	US-align	0.00000	0.08000	0.00000	0.20693
+other FPR	1-10	TM < 0.45	0.1% FPR	25	30	via aligner	0.06000	0.02000	-0.05000	0.12500
+other FPR	1-10	all	0.25% FPR	103	130	search	0.73139	0.00000	0.00000	0.00000
+other FPR	1-10	all	0.25% FPR	103	130	LoL-align	0.66667	0.06472	-0.01242	0.13806
+other FPR	1-10	all	0.25% FPR	103	130	Foldseek	0.62783	0.10356	0.01584	0.16667
+other FPR	1-10	all	0.25% FPR	103	130	US-align	0.67152	0.05987	-0.01255	0.15136
+other FPR	1-10	all	0.25% FPR	103	130	via aligner	0.62783	0.10356	0.03365	0.18788
+other FPR	1-10	TM < 0.45	0.25% FPR	25	30	search	0.10000	0.00000	0.00000	0.00000
+other FPR	1-10	TM < 0.45	0.25% FPR	25	30	LoL-align	0.00000	0.10000	-0.04843	0.24000
+other FPR	1-10	TM < 0.45	0.25% FPR	25	30	Foldseek	0.08000	0.02000	-0.20000	0.16681
+other FPR	1-10	TM < 0.45	0.25% FPR	25	30	US-align	0.00000	0.10000	0.00000	0.25000
+other FPR	1-10	TM < 0.45	0.25% FPR	25	30	via aligner	0.06000	0.04000	-0.04688	0.17394
+other FPR	1-10	all	1% FPR	103	130	search	0.77670	0.00000	0.00000	0.00000
+other FPR	1-10	all	1% FPR	103	130	LoL-align	0.77023	0.00647	-0.04787	0.07966
+other FPR	1-10	all	1% FPR	103	130	Foldseek	0.68608	0.09061	0.03030	0.15037
+other FPR	1-10	all	1% FPR	103	130	US-align	0.81392	-0.03722	-0.10195	0.03253
+other FPR	1-10	all	1% FPR	103	130	via aligner	0.70874	0.06796	0.00471	0.14103
+other FPR	1-10	TM < 0.45	1% FPR	25	30	search	0.26000	0.00000	0.00000	0.00000
+other FPR	1-10	TM < 0.45	1% FPR	25	30	LoL-align	0.22000	0.04000	-0.11431	0.24003
+other FPR	1-10	TM < 0.45	1% FPR	25	30	Foldseek	0.16000	0.10000	-0.06522	0.26190
+other FPR	1-10	TM < 0.45	1% FPR	25	30	US-align	0.10000	0.16000	-0.04768	0.39476
+other FPR	1-10	TM < 0.45	1% FPR	25	30	via aligner	0.06000	0.20000	0.05000	0.38104
+own cut-off per query	1-10	all	0 false hits	103	130	search	0.73139	0.00000	0.00000	0.00000
+own cut-off per query	1-10	all	0 false hits	103	130	LoL-align	0.69579	0.03560	-0.01452	0.08890
+own cut-off per query	1-10	all	0 false hits	103	130	Foldseek	0.64725	0.08414	0.02140	0.15227
+own cut-off per query	1-10	all	0 false hits	103	130	US-align	0.70065	0.03074	-0.02358	0.08975
+own cut-off per query	1-10	all	0 false hits	103	130	via aligner	0.67961	0.05178	-0.00184	0.10834
+own cut-off per query	1-10	TM < 0.45	0 false hits	25	30	search	0.20000	0.00000	0.00000	0.00000
+own cut-off per query	1-10	TM < 0.45	0 false hits	25	30	LoL-align	0.16000	0.04000	-0.09528	0.18519
+own cut-off per query	1-10	TM < 0.45	0 false hits	25	30	Foldseek	0.12000	0.08000	-0.11122	0.27783
+own cut-off per query	1-10	TM < 0.45	0 false hits	25	30	US-align	0.08000	0.12000	0.00000	0.27273
+own cut-off per query	1-10	TM < 0.45	0 false hits	25	30	via aligner	0.18000	0.02000	-0.09685	0.14000
+own cut-off per query	1-10	all	4 false hits	103	130	search	0.78641	0.00000	0.00000	0.00000
+own cut-off per query	1-10	all	4 false hits	103	130	LoL-align	0.74434	0.04207	-0.01437	0.10034
+own cut-off per query	1-10	all	4 false hits	103	130	Foldseek	0.71521	0.07120	0.00639	0.13532
+own cut-off per query	1-10	all	4 false hits	103	130	US-align	0.77670	0.00971	-0.05074	0.07121
+own cut-off per query	1-10	all	4 false hits	103	130	via aligner	0.75728	0.02913	-0.03561	0.09481
+own cut-off per query	1-10	TM < 0.45	4 false hits	25	30	search	0.34000	0.00000	0.00000	0.00000
+own cut-off per query	1-10	TM < 0.45	4 false hits	25	30	LoL-align	0.24000	0.10000	0.00000	0.22006
+own cut-off per query	1-10	TM < 0.45	4 false hits	25	30	Foldseek	0.20000	0.14000	-0.02778	0.32054
+own cut-off per query	1-10	TM < 0.45	4 false hits	25	30	US-align	0.14000	0.20000	0.06818	0.35721
+own cut-off per query	1-10	TM < 0.45	4 false hits	25	30	via aligner	0.26000	0.08000	-0.10000	0.26190
+one target per group	1-10	all	0.5% FPR	103	130	search	0.76699	0.00000	0.00000	0.00000
+one target per group	1-10	all	0.5% FPR	103	130	LoL-align	0.70712	0.05987	-0.00660	0.11975
+one target per group	1-10	all	0.5% FPR	103	130	Foldseek	0.66667	0.10032	0.02498	0.16829
+one target per group	1-10	all	0.5% FPR	103	130	US-align	0.73786	0.02913	-0.04808	0.09597
+one target per group	1-10	all	0.5% FPR	103	130	via aligner	0.67152	0.09547	0.02104	0.16670
+one target per group	1-10	TM < 0.45	0.5% FPR	25	30	search	0.22000	0.00000	0.00000	0.00000
+one target per group	1-10	TM < 0.45	0.5% FPR	25	30	LoL-align	0.06000	0.16000	-0.03846	0.31818
+one target per group	1-10	TM < 0.45	0.5% FPR	25	30	Foldseek	0.16000	0.06000	-0.16000	0.23333
+one target per group	1-10	TM < 0.45	0.5% FPR	25	30	US-align	0.00000	0.22000	0.04762	0.37500
+one target per group	1-10	TM < 0.45	0.5% FPR	25	30	via aligner	0.06000	0.16000	0.00000	0.31585
+other F-group only	1-10	all	0.5% FPR	68	87	search	0.68627	0.00000	0.00000	0.00000
+other F-group only	1-10	all	0.5% FPR	68	87	LoL-align	0.61029	0.07598	-0.01821	0.16138
+other F-group only	1-10	all	0.5% FPR	68	87	Foldseek	0.55392	0.13235	0.03378	0.21615
+other F-group only	1-10	all	0.5% FPR	68	87	US-align	0.65686	0.02941	-0.07577	0.12502
+other F-group only	1-10	all	0.5% FPR	68	87	via aligner	0.59069	0.09559	0.00000	0.18780
+other F-group only	1-10	TM < 0.45	0.5% FPR	23	28	search	0.23913	0.00000	0.00000	0.00000
+other F-group only	1-10	TM < 0.45	0.5% FPR	23	28	LoL-align	0.06522	0.17391	-0.04167	0.35000
+other F-group only	1-10	TM < 0.45	0.5% FPR	23	28	Foldseek	0.13043	0.10870	-0.11111	0.28849
+other F-group only	1-10	TM < 0.45	0.5% FPR	23	28	US-align	0.00000	0.23913	0.05000	0.40480
+other F-group only	1-10	TM < 0.45	0.5% FPR	23	28	via aligner	0.06522	0.17391	0.00000	0.33333
+main	11-36	all	0.5% FPR	129	191	search	0.74419	0.00000	0.00000	0.00000
+main	11-36	all	0.5% FPR	129	191	LoL-align	0.68346	0.06072	0.00478	0.11191
+main	11-36	all	0.5% FPR	129	191	Foldseek	0.62791	0.11628	0.05867	0.17586
+main	11-36	all	0.5% FPR	129	191	US-align	0.61370	0.13049	0.05184	0.18966
+main	11-36	all	0.5% FPR	129	191	via aligner	0.63695	0.10724	0.03383	0.18333
+main	11-36	TM < 0.45	0.5% FPR	49	65	search	0.36735	0.00000	0.00000	0.00000
+main	11-36	TM < 0.45	0.5% FPR	49	65	LoL-align	0.18367	0.18367	0.05263	0.29368
+main	11-36	TM < 0.45	0.5% FPR	49	65	Foldseek	0.27891	0.08844	-0.01572	0.17837
+main	11-36	TM < 0.45	0.5% FPR	49	65	US-align	0.00000	0.36735	0.21694	0.50000
+main	11-36	TM < 0.45	0.5% FPR	49	65	via aligner	0.20068	0.16667	0.00396	0.28059
+main	11-36	TM 0.45-0.55	0.5% FPR	36	46	search	0.86111	0.00000	0.00000	0.00000
+main	11-36	TM 0.45-0.55	0.5% FPR	36	46	LoL-align	0.86111	0.00000	-0.08571	0.11541
+main	11-36	TM 0.45-0.55	0.5% FPR	36	46	Foldseek	0.60185	0.25926	0.13328	0.42262
+main	11-36	TM 0.45-0.55	0.5% FPR	36	46	US-align	0.77315	0.08796	-0.11250	0.26473
+main	11-36	TM 0.45-0.55	0.5% FPR	36	46	via aligner	0.61111	0.25000	0.08926	0.45354
+main	11-36	TM >= 0.55	0.5% FPR	63	80	search	0.96825	0.00000	0.00000	0.00000
+main	11-36	TM >= 0.55	0.5% FPR	63	80	LoL-align	0.96825	0.00000	-0.03705	0.01786
+main	11-36	TM >= 0.55	0.5% FPR	63	80	Foldseek	0.90476	0.06349	0.00000	0.13336
+main	11-36	TM >= 0.55	0.5% FPR	63	80	US-align	1.00000	-0.03175	-0.09434	0.00000
+main	11-36	TM >= 0.55	0.5% FPR	63	80	via aligner	0.98413	-0.01587	-0.06667	0.04412
+other FPR	11-36	all	0.1% FPR	129	191	search	0.66796	0.00000	0.00000	0.00000
+other FPR	11-36	all	0.1% FPR	129	191	LoL-align	0.52972	0.13824	0.06878	0.22015
+other FPR	11-36	all	0.1% FPR	129	191	Foldseek	0.53488	0.13307	0.07994	0.21067
+other FPR	11-36	all	0.1% FPR	129	191	US-align	0.45220	0.21576	0.13888	0.30173
+other FPR	11-36	all	0.1% FPR	129	191	via aligner	0.45995	0.20801	0.12648	0.29524
+other FPR	11-36	TM < 0.45	0.1% FPR	49	65	search	0.28571	0.00000	0.00000	0.00000
+other FPR	11-36	TM < 0.45	0.1% FPR	49	65	LoL-align	0.05102	0.23469	0.11702	0.36364
+other FPR	11-36	TM < 0.45	0.1% FPR	49	65	Foldseek	0.14286	0.14286	0.04875	0.27088
+other FPR	11-36	TM < 0.45	0.1% FPR	49	65	US-align	0.00000	0.28571	0.16277	0.43003
+other FPR	11-36	TM < 0.45	0.1% FPR	49	65	via aligner	0.08163	0.20408	0.09091	0.34783
+other FPR	11-36	all	0.25% FPR	129	191	search	0.70413	0.00000	0.00000	0.00000
+other FPR	11-36	all	0.25% FPR	129	191	LoL-align	0.61370	0.09044	0.03672	0.15609
+other FPR	11-36	all	0.25% FPR	129	191	Foldseek	0.59432	0.10982	0.05514	0.17233
+other FPR	11-36	all	0.25% FPR	129	191	US-align	0.56202	0.14212	0.07600	0.23334
+other FPR	11-36	all	0.25% FPR	129	191	via aligner	0.56848	0.13566	0.06975	0.22658
+other FPR	11-36	TM < 0.45	0.25% FPR	49	65	search	0.32653	0.00000	0.00000	0.00000
+other FPR	11-36	TM < 0.45	0.25% FPR	49	65	LoL-align	0.11224	0.21429	0.09696	0.33333
+other FPR	11-36	TM < 0.45	0.25% FPR	49	65	Foldseek	0.26190	0.06463	-0.02679	0.16667
+other FPR	11-36	TM < 0.45	0.25% FPR	49	65	US-align	0.00000	0.32653	0.19048	0.46615
+other FPR	11-36	TM < 0.45	0.25% FPR	49	65	via aligner	0.15986	0.16667	0.03947	0.29924
+other FPR	11-36	all	1% FPR	129	191	search	0.75452	0.00000	0.00000	0.00000
+other FPR	11-36	all	1% FPR	129	191	LoL-align	0.71964	0.03488	-0.01111	0.07576
+other FPR	11-36	all	1% FPR	129	191	Foldseek	0.65116	0.10336	0.04395	0.15742
+other FPR	11-36	all	1% FPR	129	191	US-align	0.67829	0.07623	0.01079	0.13333
+other FPR	11-36	all	1% FPR	129	191	via aligner	0.69638	0.05814	-0.00473	0.11205
+other FPR	11-36	TM < 0.45	1% FPR	49	65	search	0.36735	0.00000	0.00000	0.00000
+other FPR	11-36	TM < 0.45	1% FPR	49	65	LoL-align	0.27211	0.09524	-0.02382	0.19697
+other FPR	11-36	TM < 0.45	1% FPR	49	65	Foldseek	0.29932	0.06803	-0.04334	0.16240
+other FPR	11-36	TM < 0.45	1% FPR	49	65	US-align	0.04082	0.32653	0.16667	0.45660
+other FPR	11-36	TM < 0.45	1% FPR	49	65	via aligner	0.29592	0.07143	-0.04286	0.18940
+own cut-off per query	11-36	all	0 false hits	129	191	search	0.70930	0.00000	0.00000	0.00000
+own cut-off per query	11-36	all	0 false hits	129	191	LoL-align	0.67313	0.03618	-0.00513	0.08030
+own cut-off per query	11-36	all	0 false hits	129	191	Foldseek	0.62016	0.08915	0.03280	0.14919
+own cut-off per query	11-36	all	0 false hits	129	191	US-align	0.63695	0.07235	0.01421	0.13543
+own cut-off per query	11-36	all	0 false hits	129	191	via aligner	0.67571	0.03359	-0.00807	0.08030
+own cut-off per query	11-36	TM < 0.45	0 false hits	49	65	search	0.31633	0.00000	0.00000	0.00000
+own cut-off per query	11-36	TM < 0.45	0 false hits	49	65	LoL-align	0.29252	0.02381	-0.06977	0.12302
+own cut-off per query	11-36	TM < 0.45	0 false hits	49	65	Foldseek	0.28912	0.02721	-0.08333	0.13966
+own cut-off per query	11-36	TM < 0.45	0 false hits	49	65	US-align	0.17007	0.14626	0.01664	0.28527
+own cut-off per query	11-36	TM < 0.45	0 false hits	49	65	via aligner	0.28912	0.02721	-0.04167	0.10609
+own cut-off per query	11-36	all	4 false hits	129	191	search	0.75452	0.00000	0.00000	0.00000
+own cut-off per query	11-36	all	4 false hits	129	191	LoL-align	0.74806	0.00646	-0.02564	0.03995
+own cut-off per query	11-36	all	4 false hits	129	191	Foldseek	0.66667	0.08786	0.02361	0.15433
+own cut-off per query	11-36	all	4 false hits	129	191	US-align	0.72868	0.02584	-0.03008	0.08475
+own cut-off per query	11-36	all	4 false hits	129	191	via aligner	0.74806	0.00646	-0.03659	0.05314
+own cut-off per query	11-36	TM < 0.45	4 false hits	49	65	search	0.36735	0.00000	0.00000	0.00000
+own cut-off per query	11-36	TM < 0.45	4 false hits	49	65	LoL-align	0.36054	0.00680	-0.07333	0.09009
+own cut-off per query	11-36	TM < 0.45	4 false hits	49	65	Foldseek	0.38095	-0.01361	-0.12148	0.09524
+own cut-off per query	11-36	TM < 0.45	4 false hits	49	65	US-align	0.33673	0.03061	-0.09185	0.16340
+own cut-off per query	11-36	TM < 0.45	4 false hits	49	65	via aligner	0.37755	-0.01020	-0.10993	0.09481
+one target per group	11-36	all	0.5% FPR	129	191	search	0.74419	0.00000	0.00000	0.00000
+one target per group	11-36	all	0.5% FPR	129	191	LoL-align	0.68346	0.06072	0.00478	0.11191
+one target per group	11-36	all	0.5% FPR	129	191	Foldseek	0.62791	0.11628	0.05867	0.17586
+one target per group	11-36	all	0.5% FPR	129	191	US-align	0.61370	0.13049	0.05184	0.18966
+one target per group	11-36	all	0.5% FPR	129	191	via aligner	0.63695	0.10724	0.03383	0.18333
+one target per group	11-36	TM < 0.45	0.5% FPR	49	65	search	0.36735	0.00000	0.00000	0.00000
+one target per group	11-36	TM < 0.45	0.5% FPR	49	65	LoL-align	0.18367	0.18367	0.05263	0.29368
+one target per group	11-36	TM < 0.45	0.5% FPR	49	65	Foldseek	0.27891	0.08844	-0.01572	0.17837
+one target per group	11-36	TM < 0.45	0.5% FPR	49	65	US-align	0.00000	0.36735	0.21694	0.50000
+one target per group	11-36	TM < 0.45	0.5% FPR	49	65	via aligner	0.20068	0.16667	0.00396	0.28059
+other F-group only	11-36	all	0.5% FPR	99	147	search	0.70707	0.00000	0.00000	0.00000
+other F-group only	11-36	all	0.5% FPR	99	147	LoL-align	0.63300	0.07407	0.00392	0.13484
+other F-group only	11-36	all	0.5% FPR	99	147	Foldseek	0.54882	0.15825	0.08928	0.23119
+other F-group only	11-36	all	0.5% FPR	99	147	US-align	0.55724	0.14983	0.05178	0.22354
+other F-group only	11-36	all	0.5% FPR	99	147	via aligner	0.56734	0.13973	0.04361	0.24057
+other F-group only	11-36	TM < 0.45	0.5% FPR	43	57	search	0.37209	0.00000	0.00000	0.00000
+other F-group only	11-36	TM < 0.45	0.5% FPR	43	57	LoL-align	0.17829	0.19380	0.04878	0.30954
+other F-group only	11-36	TM < 0.45	0.5% FPR	43	57	Foldseek	0.24806	0.12403	0.02439	0.21707
+other F-group only	11-36	TM < 0.45	0.5% FPR	43	57	US-align	0.00000	0.37209	0.21111	0.51190
+other F-group only	11-36	TM < 0.45	0.5% FPR	43	57	via aligner	0.19767	0.17442	-0.00417	0.29412
+main	37-104	all	0.5% FPR	97	172	search	0.79725	0.00000	0.00000	0.00000
+main	37-104	all	0.5% FPR	97	172	LoL-align	0.70275	0.09450	0.02272	0.15566
+main	37-104	all	0.5% FPR	97	172	Foldseek	0.61512	0.18213	0.11648	0.25405
+main	37-104	all	0.5% FPR	97	172	US-align	0.64089	0.15636	0.08160	0.22784
+main	37-104	all	0.5% FPR	97	172	via aligner	0.61856	0.17869	0.09434	0.25654
+main	37-104	TM < 0.45	0.5% FPR	44	60	search	0.51136	0.00000	0.00000	0.00000
+main	37-104	TM < 0.45	0.5% FPR	44	60	LoL-align	0.23106	0.28030	0.10503	0.42756
+main	37-104	TM < 0.45	0.5% FPR	44	60	Foldseek	0.15152	0.35985	0.20913	0.51163
+main	37-104	TM < 0.45	0.5% FPR	44	60	US-align	0.00000	0.51136	0.34813	0.65873
+main	37-104	TM < 0.45	0.5% FPR	44	60	via aligner	0.13258	0.37879	0.19167	0.53546
+main	37-104	TM 0.45-0.55	0.5% FPR	31	40	search	0.92473	0.00000	0.00000	0.00000
+main	37-104	TM 0.45-0.55	0.5% FPR	31	40	LoL-align	0.84946	0.07527	-0.04631	0.20840
+main	37-104	TM 0.45-0.55	0.5% FPR	31	40	Foldseek	0.61290	0.31183	0.16667	0.49275
+main	37-104	TM 0.45-0.55	0.5% FPR	31	40	US-align	0.88710	0.03763	-0.11542	0.21155
+main	37-104	TM 0.45-0.55	0.5% FPR	31	40	via aligner	0.61290	0.31183	0.14061	0.48387
+main	37-104	TM >= 0.55	0.5% FPR	52	72	search	1.00000	0.00000	0.00000	0.00000
+main	37-104	TM >= 0.55	0.5% FPR	52	72	LoL-align	1.00000	0.00000	0.00000	0.00000
+main	37-104	TM >= 0.55	0.5% FPR	52	72	Foldseek	0.96154	0.03846	0.00000	0.10209
+main	37-104	TM >= 0.55	0.5% FPR	52	72	US-align	1.00000	0.00000	0.00000	0.00000
+main	37-104	TM >= 0.55	0.5% FPR	52	72	via aligner	1.00000	0.00000	0.00000	0.00000
+other FPR	37-104	all	0.1% FPR	97	172	search	0.68557	0.00000	0.00000	0.00000
+other FPR	37-104	all	0.1% FPR	97	172	LoL-align	0.53436	0.15120	0.05718	0.23333
+other FPR	37-104	all	0.1% FPR	97	172	Foldseek	0.54467	0.14089	0.07059	0.21386
+other FPR	37-104	all	0.1% FPR	97	172	US-align	0.45704	0.22852	0.12588	0.31648
+other FPR	37-104	all	0.1% FPR	97	172	via aligner	0.47251	0.21306	0.12727	0.31617
+other FPR	37-104	TM < 0.45	0.1% FPR	44	60	search	0.27652	0.00000	0.00000	0.00000
+other FPR	37-104	TM < 0.45	0.1% FPR	44	60	LoL-align	0.06439	0.21212	0.08011	0.37410
+other FPR	37-104	TM < 0.45	0.1% FPR	44	60	Foldseek	0.09470	0.18182	0.06977	0.34484
+other FPR	37-104	TM < 0.45	0.1% FPR	44	60	US-align	0.00000	0.27652	0.14930	0.44597
+other FPR	37-104	TM < 0.45	0.1% FPR	44	60	via aligner	0.03030	0.24621	0.09998	0.40686
+other FPR	37-104	all	0.25% FPR	97	172	search	0.75601	0.00000	0.00000	0.00000
+other FPR	37-104	all	0.25% FPR	97	172	LoL-align	0.64261	0.11340	0.04500	0.16667
+other FPR	37-104	all	0.25% FPR	97	172	Foldseek	0.57732	0.17869	0.11009	0.25275
+other FPR	37-104	all	0.25% FPR	97	172	US-align	0.59966	0.15636	0.08704	0.24588
+other FPR	37-104	all	0.25% FPR	97	172	via aligner	0.57388	0.18213	0.10856	0.27012
+other FPR	37-104	TM < 0.45	0.25% FPR	44	60	search	0.42424	0.00000	0.00000	0.00000
+other FPR	37-104	TM < 0.45	0.25% FPR	44	60	LoL-align	0.11742	0.30682	0.14706	0.46512
+other FPR	37-104	TM < 0.45	0.25% FPR	44	60	Foldseek	0.10606	0.31818	0.17021	0.48096
+other FPR	37-104	TM < 0.45	0.25% FPR	44	60	US-align	0.00000	0.42424	0.27640	0.57971
+other FPR	37-104	TM < 0.45	0.25% FPR	44	60	via aligner	0.09848	0.32576	0.16032	0.50000
+other FPR	37-104	all	1% FPR	97	172	search	0.83677	0.00000	0.00000	0.00000
+other FPR	37-104	all	1% FPR	97	172	LoL-align	0.76117	0.07560	0.01433	0.14397
+other FPR	37-104	all	1% FPR	97	172	Foldseek	0.64089	0.19588	0.12588	0.26171
+other FPR	37-104	all	1% FPR	97	172	US-align	0.68385	0.15292	0.09259	0.22646
+other FPR	37-104	all	1% FPR	97	172	via aligner	0.69416	0.14261	0.06116	0.22341
+other FPR	37-104	TM < 0.45	1% FPR	44	60	search	0.57955	0.00000	0.00000	0.00000
+other FPR	37-104	TM < 0.45	1% FPR	44	60	LoL-align	0.36742	0.21212	0.06348	0.37880
+other FPR	37-104	TM < 0.45	1% FPR	44	60	Foldseek	0.20833	0.37121	0.23958	0.50762
+other FPR	37-104	TM < 0.45	1% FPR	44	60	US-align	0.06818	0.51136	0.37384	0.67135
+other FPR	37-104	TM < 0.45	1% FPR	44	60	via aligner	0.29545	0.28409	0.13331	0.46496
+own cut-off per query	37-104	all	0 false hits	97	172	search	0.76289	0.00000	0.00000	0.00000
+own cut-off per query	37-104	all	0 false hits	97	172	LoL-align	0.67354	0.08935	0.03092	0.15278
+own cut-off per query	37-104	all	0 false hits	97	172	Foldseek	0.62027	0.14261	0.08333	0.20834
+own cut-off per query	37-104	all	0 false hits	97	172	US-align	0.66838	0.09450	0.03683	0.15774
+own cut-off per query	37-104	all	0 false hits	97	172	via aligner	0.68385	0.07904	0.03632	0.12746
+own cut-off per query	37-104	TM < 0.45	0 false hits	44	60	search	0.44318	0.00000	0.00000	0.00000
+own cut-off per query	37-104	TM < 0.45	0 false hits	44	60	LoL-align	0.24621	0.19697	0.08943	0.31626
+own cut-off per query	37-104	TM < 0.45	0 false hits	44	60	Foldseek	0.17424	0.26894	0.14514	0.40774
+own cut-off per query	37-104	TM < 0.45	0 false hits	44	60	US-align	0.17424	0.26894	0.14581	0.40002
+own cut-off per query	37-104	TM < 0.45	0 false hits	44	60	via aligner	0.23485	0.20833	0.09677	0.32630
+own cut-off per query	37-104	all	4 false hits	97	172	search	0.82302	0.00000	0.00000	0.00000
+own cut-off per query	37-104	all	4 false hits	97	172	LoL-align	0.76976	0.05326	-0.00379	0.11228
+own cut-off per query	37-104	all	4 false hits	97	172	Foldseek	0.68213	0.14089	0.07997	0.20532
+own cut-off per query	37-104	all	4 false hits	97	172	US-align	0.77148	0.05155	0.00362	0.10131
+own cut-off per query	37-104	all	4 false hits	97	172	via aligner	0.76460	0.05842	0.00219	0.11348
+own cut-off per query	37-104	TM < 0.45	4 false hits	44	60	search	0.57576	0.00000	0.00000	0.00000
+own cut-off per query	37-104	TM < 0.45	4 false hits	44	60	LoL-align	0.42424	0.15152	0.00694	0.29256
+own cut-off per query	37-104	TM < 0.45	4 false hits	44	60	Foldseek	0.26515	0.31061	0.16667	0.45926
+own cut-off per query	37-104	TM < 0.45	4 false hits	44	60	US-align	0.42424	0.15152	0.02137	0.27899
+own cut-off per query	37-104	TM < 0.45	4 false hits	44	60	via aligner	0.43182	0.14394	-0.01551	0.28790
+one target per group	37-104	all	0.5% FPR	97	172	search	0.79725	0.00000	0.00000	0.00000
+one target per group	37-104	all	0.5% FPR	97	172	LoL-align	0.70275	0.09450	0.02272	0.15566
+one target per group	37-104	all	0.5% FPR	97	172	Foldseek	0.61512	0.18213	0.11648	0.25405
+one target per group	37-104	all	0.5% FPR	97	172	US-align	0.64089	0.15636	0.08160	0.22784
+one target per group	37-104	all	0.5% FPR	97	172	via aligner	0.61856	0.17869	0.09434	0.25654
+one target per group	37-104	TM < 0.45	0.5% FPR	44	60	search	0.51136	0.00000	0.00000	0.00000
+one target per group	37-104	TM < 0.45	0.5% FPR	44	60	LoL-align	0.23106	0.28030	0.10503	0.42756
+one target per group	37-104	TM < 0.45	0.5% FPR	44	60	Foldseek	0.15152	0.35985	0.20913	0.51163
+one target per group	37-104	TM < 0.45	0.5% FPR	44	60	US-align	0.00000	0.51136	0.34813	0.65873
+one target per group	37-104	TM < 0.45	0.5% FPR	44	60	via aligner	0.13258	0.37879	0.19167	0.53546
+other F-group only	37-104	all	0.5% FPR	80	144	search	0.77708	0.00000	0.00000	0.00000
+other F-group only	37-104	all	0.5% FPR	80	144	LoL-align	0.67708	0.10000	0.01576	0.17522
+other F-group only	37-104	all	0.5% FPR	80	144	Foldseek	0.56875	0.20833	0.13461	0.29274
+other F-group only	37-104	all	0.5% FPR	80	144	US-align	0.59792	0.17917	0.09035	0.26471
+other F-group only	37-104	all	0.5% FPR	80	144	via aligner	0.57292	0.20417	0.10811	0.30043
+other F-group only	37-104	TM < 0.45	0.5% FPR	40	54	search	0.51250	0.00000	0.00000	0.00000
+other F-group only	37-104	TM < 0.45	0.5% FPR	40	54	LoL-align	0.25417	0.25833	0.07775	0.41887
+other F-group only	37-104	TM < 0.45	0.5% FPR	40	54	Foldseek	0.15417	0.35833	0.20634	0.52034
+other F-group only	37-104	TM < 0.45	0.5% FPR	40	54	US-align	0.00000	0.51250	0.34284	0.67461
+other F-group only	37-104	TM < 0.45	0.5% FPR	40	54	via aligner	0.14583	0.36667	0.17999	0.53596
+main	105-408	all	0.5% FPR	74	158	search	0.72523	0.00000	0.00000	0.00000
+main	105-408	all	0.5% FPR	74	158	LoL-align	0.58108	0.14414	0.08212	0.23413
+main	105-408	all	0.5% FPR	74	158	Foldseek	0.53378	0.19144	0.12499	0.28462
+main	105-408	all	0.5% FPR	74	158	US-align	0.48874	0.23649	0.15650	0.33333
+main	105-408	all	0.5% FPR	74	158	via aligner	0.49324	0.23198	0.14429	0.31771
+main	105-408	TM < 0.45	0.5% FPR	45	72	search	0.44444	0.00000	0.00000	0.00000
+main	105-408	TM < 0.45	0.5% FPR	45	72	LoL-align	0.17778	0.26667	0.15120	0.42804
+main	105-408	TM < 0.45	0.5% FPR	45	72	Foldseek	0.24815	0.19630	0.08527	0.35348
+main	105-408	TM < 0.45	0.5% FPR	45	72	US-align	0.00000	0.44444	0.31746	0.59650
+main	105-408	TM < 0.45	0.5% FPR	45	72	via aligner	0.07037	0.37407	0.22916	0.50946
+main	105-408	TM 0.45-0.55	0.5% FPR	33	38	search	0.90909	0.00000	0.00000	0.00000
+main	105-408	TM 0.45-0.55	0.5% FPR	33	38	LoL-align	0.92424	-0.01515	-0.08571	0.10345
+main	105-408	TM 0.45-0.55	0.5% FPR	33	38	Foldseek	0.66667	0.24242	0.12500	0.42107
+main	105-408	TM 0.45-0.55	0.5% FPR	33	38	US-align	0.83838	0.07071	-0.03335	0.31314
+main	105-408	TM 0.45-0.55	0.5% FPR	33	38	via aligner	0.68182	0.22727	0.06757	0.40000
+main	105-408	TM >= 0.55	0.5% FPR	28	48	search	1.00000	0.00000	0.00000	0.00000
+main	105-408	TM >= 0.55	0.5% FPR	28	48	LoL-align	0.98214	0.01786	0.00000	0.05561
+main	105-408	TM >= 0.55	0.5% FPR	28	48	Foldseek	0.89286	0.10714	0.01561	0.22727
+main	105-408	TM >= 0.55	0.5% FPR	28	48	US-align	1.00000	0.00000	0.00000	0.00000
+main	105-408	TM >= 0.55	0.5% FPR	28	48	via aligner	1.00000	0.00000	0.00000	0.05357
+other FPR	105-408	all	0.1% FPR	74	158	search	0.61937	0.00000	0.00000	0.00000
+other FPR	105-408	all	0.1% FPR	74	158	LoL-align	0.38964	0.22973	0.12499	0.31512
+other FPR	105-408	all	0.1% FPR	74	158	Foldseek	0.44144	0.17793	0.10959	0.25000
+other FPR	105-408	all	0.1% FPR	74	158	US-align	0.27928	0.34009	0.21426	0.42209
+other FPR	105-408	all	0.1% FPR	74	158	via aligner	0.34009	0.27928	0.17854	0.37207
+other FPR	105-408	TM < 0.45	0.1% FPR	45	72	search	0.24444	0.00000	0.00000	0.00000
+other FPR	105-408	TM < 0.45	0.1% FPR	45	72	LoL-align	0.05185	0.19259	0.07221	0.31746
+other FPR	105-408	TM < 0.45	0.1% FPR	45	72	Foldseek	0.09259	0.15185	0.03569	0.25610
+other FPR	105-408	TM < 0.45	0.1% FPR	45	72	US-align	0.00000	0.24444	0.12963	0.36560
+other FPR	105-408	TM < 0.45	0.1% FPR	45	72	via aligner	0.01852	0.22593	0.11111	0.33939
+other FPR	105-408	all	0.25% FPR	74	158	search	0.69369	0.00000	0.00000	0.00000
+other FPR	105-408	all	0.25% FPR	74	158	LoL-align	0.48649	0.20721	0.11111	0.28830
+other FPR	105-408	all	0.25% FPR	74	158	Foldseek	0.49550	0.19820	0.12268	0.28333
+other FPR	105-408	all	0.25% FPR	74	158	US-align	0.40541	0.28829	0.17401	0.39095
+other FPR	105-408	all	0.25% FPR	74	158	via aligner	0.45495	0.23874	0.16414	0.35419
+other FPR	105-408	TM < 0.45	0.25% FPR	45	72	search	0.37778	0.00000	0.00000	0.00000
+other FPR	105-408	TM < 0.45	0.25% FPR	45	72	LoL-align	0.10370	0.27407	0.13817	0.41922
+other FPR	105-408	TM < 0.45	0.25% FPR	45	72	Foldseek	0.17778	0.20000	0.07869	0.35375
+other FPR	105-408	TM < 0.45	0.25% FPR	45	72	US-align	0.00000	0.37778	0.24404	0.52203
+other FPR	105-408	TM < 0.45	0.25% FPR	45	72	via aligner	0.04074	0.33704	0.21137	0.48839
+other FPR	105-408	all	1% FPR	74	158	search	0.74099	0.00000	0.00000	0.00000
+other FPR	105-408	all	1% FPR	74	158	LoL-align	0.63739	0.10360	0.04167	0.18363
+other FPR	105-408	all	1% FPR	74	158	Foldseek	0.57207	0.16892	0.09282	0.24379
+other FPR	105-408	all	1% FPR	74	158	US-align	0.55631	0.18468	0.10000	0.27510
+other FPR	105-408	all	1% FPR	74	158	via aligner	0.56081	0.18018	0.09307	0.24772
+other FPR	105-408	TM < 0.45	1% FPR	45	72	search	0.47778	0.00000	0.00000	0.00000
+other FPR	105-408	TM < 0.45	1% FPR	45	72	LoL-align	0.26667	0.21111	0.08034	0.38299
+other FPR	105-408	TM < 0.45	1% FPR	45	72	Foldseek	0.27037	0.20741	0.06520	0.34354
+other FPR	105-408	TM < 0.45	1% FPR	45	72	US-align	0.04815	0.42963	0.26851	0.57357
+other FPR	105-408	TM < 0.45	1% FPR	45	72	via aligner	0.14815	0.32963	0.19522	0.44336
+own cut-off per query	105-408	all	0 false hits	74	158	search	0.67793	0.00000	0.00000	0.00000
+own cut-off per query	105-408	all	0 false hits	74	158	LoL-align	0.58108	0.09685	0.03509	0.16880
+own cut-off per query	105-408	all	0 false hits	74	158	Foldseek	0.54505	0.13288	0.06902	0.20203
+own cut-off per query	105-408	all	0 false hits	74	158	US-align	0.51577	0.16216	0.09701	0.23474
+own cut-off per query	105-408	all	0 false hits	74	158	via aligner	0.59234	0.08559	0.02991	0.14872
+own cut-off per query	105-408	TM < 0.45	0 false hits	45	72	search	0.35556	0.00000	0.00000	0.00000
+own cut-off per query	105-408	TM < 0.45	0 false hits	45	72	LoL-align	0.21481	0.14074	0.02193	0.26668
+own cut-off per query	105-408	TM < 0.45	0 false hits	45	72	Foldseek	0.23704	0.11852	0.00724	0.23335
+own cut-off per query	105-408	TM < 0.45	0 false hits	45	72	US-align	0.11111	0.24444	0.13205	0.36218
+own cut-off per query	105-408	TM < 0.45	0 false hits	45	72	via aligner	0.20370	0.15185	0.03658	0.27536
+own cut-off per query	105-408	all	4 false hits	74	158	search	0.75901	0.00000	0.00000	0.00000
+own cut-off per query	105-408	all	4 false hits	74	158	LoL-align	0.63514	0.12387	0.06710	0.18163
+own cut-off per query	105-408	all	4 false hits	74	158	Foldseek	0.61261	0.14640	0.07197	0.22139
+own cut-off per query	105-408	all	4 false hits	74	158	US-align	0.65090	0.10811	0.05238	0.16429
+own cut-off per query	105-408	all	4 false hits	74	158	via aligner	0.66667	0.09234	0.04286	0.14841
+own cut-off per query	105-408	TM < 0.45	4 false hits	45	72	search	0.53704	0.00000	0.00000	0.00000
+own cut-off per query	105-408	TM < 0.45	4 false hits	45	72	LoL-align	0.28889	0.24815	0.12151	0.38183
+own cut-off per query	105-408	TM < 0.45	4 false hits	45	72	Foldseek	0.31852	0.21852	0.07016	0.35870
+own cut-off per query	105-408	TM < 0.45	4 false hits	45	72	US-align	0.27778	0.25926	0.13333	0.38563
+own cut-off per query	105-408	TM < 0.45	4 false hits	45	72	via aligner	0.34074	0.19630	0.07576	0.32018
+one target per group	105-408	all	0.5% FPR	74	158	search	0.72523	0.00000	0.00000	0.00000
+one target per group	105-408	all	0.5% FPR	74	158	LoL-align	0.58108	0.14414	0.08212	0.23413
+one target per group	105-408	all	0.5% FPR	74	158	Foldseek	0.53378	0.19144	0.12499	0.28462
+one target per group	105-408	all	0.5% FPR	74	158	US-align	0.48874	0.23649	0.15650	0.33333
+one target per group	105-408	all	0.5% FPR	74	158	via aligner	0.49324	0.23198	0.14429	0.31771
+one target per group	105-408	TM < 0.45	0.5% FPR	45	72	search	0.44444	0.00000	0.00000	0.00000
+one target per group	105-408	TM < 0.45	0.5% FPR	45	72	LoL-align	0.17778	0.26667	0.15120	0.42804
+one target per group	105-408	TM < 0.45	0.5% FPR	45	72	Foldseek	0.24815	0.19630	0.08527	0.35348
+one target per group	105-408	TM < 0.45	0.5% FPR	45	72	US-align	0.00000	0.44444	0.31746	0.59650
+one target per group	105-408	TM < 0.45	0.5% FPR	45	72	via aligner	0.07037	0.37407	0.22916	0.50946
+other F-group only	105-408	all	0.5% FPR	67	143	search	0.72637	0.00000	0.00000	0.00000
+other F-group only	105-408	all	0.5% FPR	67	143	LoL-align	0.56716	0.15920	0.08854	0.25643
+other F-group only	105-408	all	0.5% FPR	67	143	Foldseek	0.50746	0.21891	0.14549	0.32354
+other F-group only	105-408	all	0.5% FPR	67	143	US-align	0.47015	0.25622	0.16667	0.36889
+other F-group only	105-408	all	0.5% FPR	67	143	via aligner	0.47761	0.24876	0.15278	0.35136
+other F-group only	105-408	TM < 0.45	0.5% FPR	42	68	search	0.45238	0.00000	0.00000	0.00000
+other F-group only	105-408	TM < 0.45	0.5% FPR	42	68	LoL-align	0.17063	0.28175	0.15982	0.44908
+other F-group only	105-408	TM < 0.45	0.5% FPR	42	68	Foldseek	0.23810	0.21429	0.09686	0.38211
+other F-group only	105-408	TM < 0.45	0.5% FPR	42	68	US-align	0.00000	0.45238	0.32170	0.61712
+other F-group only	105-408	TM < 0.45	0.5% FPR	42	68	via aligner	0.08333	0.36905	0.21904	0.51064
+main	>408	all	0.5% FPR	48	138	search	0.76389	0.00000	0.00000	0.00000
+main	>408	all	0.5% FPR	48	138	LoL-align	0.48958	0.27431	0.18300	0.36992
+main	>408	all	0.5% FPR	48	138	Foldseek	0.48611	0.27778	0.18918	0.37740
+main	>408	all	0.5% FPR	48	138	US-align	0.39583	0.36806	0.26388	0.47154
+main	>408	all	0.5% FPR	48	138	via aligner	0.39236	0.37153	0.26892	0.47287
+main	>408	TM < 0.45	0.5% FPR	37	77	search	0.61261	0.00000	0.00000	0.00000
+main	>408	TM < 0.45	0.5% FPR	37	77	LoL-align	0.16667	0.44595	0.29628	0.58572
+main	>408	TM < 0.45	0.5% FPR	37	77	Foldseek	0.24775	0.36486	0.23246	0.51806
+main	>408	TM < 0.45	0.5% FPR	37	77	US-align	0.00000	0.61261	0.47849	0.74468
+main	>408	TM < 0.45	0.5% FPR	37	77	via aligner	0.12613	0.48649	0.36250	0.63338
+main	>408	TM 0.45-0.55	0.5% FPR	24	36	search	1.00000	0.00000	0.00000	0.00000
+main	>408	TM 0.45-0.55	0.5% FPR	24	36	LoL-align	0.84028	0.15972	0.01235	0.33333
+main	>408	TM 0.45-0.55	0.5% FPR	24	36	Foldseek	0.69444	0.30556	0.12496	0.47924
+main	>408	TM 0.45-0.55	0.5% FPR	24	36	US-align	0.79167	0.20833	0.00000	0.47536
+main	>408	TM 0.45-0.55	0.5% FPR	24	36	via aligner	0.59028	0.40972	0.19331	0.59176
+main	>408	TM >= 0.55	0.5% FPR	19	25	search	1.00000	0.00000	0.00000	0.00000
+main	>408	TM >= 0.55	0.5% FPR	19	25	LoL-align	0.94737	0.05263	0.00000	0.18182
+main	>408	TM >= 0.55	0.5% FPR	19	25	Foldseek	0.89474	0.10526	0.00000	0.26667
+main	>408	TM >= 0.55	0.5% FPR	19	25	US-align	1.00000	0.00000	0.00000	0.00000
+main	>408	TM >= 0.55	0.5% FPR	19	25	via aligner	1.00000	0.00000	0.00000	0.00000
+other FPR	>408	all	0.1% FPR	48	138	search	0.59722	0.00000	0.00000	0.00000
+other FPR	>408	all	0.1% FPR	48	138	LoL-align	0.28125	0.31597	0.21621	0.39720
+other FPR	>408	all	0.1% FPR	48	138	Foldseek	0.35764	0.23958	0.13725	0.32964
+other FPR	>408	all	0.1% FPR	48	138	US-align	0.20486	0.39236	0.27026	0.48215
+other FPR	>408	all	0.1% FPR	48	138	via aligner	0.28819	0.30903	0.20920	0.40598
+other FPR	>408	TM < 0.45	0.1% FPR	37	77	search	0.38739	0.00000	0.00000	0.00000
+other FPR	>408	TM < 0.45	0.1% FPR	37	77	LoL-align	0.02703	0.36036	0.20949	0.48151
+other FPR	>408	TM < 0.45	0.1% FPR	37	77	Foldseek	0.09910	0.28829	0.12962	0.42500
+other FPR	>408	TM < 0.45	0.1% FPR	37	77	US-align	0.00000	0.38739	0.23750	0.51774
+other FPR	>408	TM < 0.45	0.1% FPR	37	77	via aligner	0.04054	0.34685	0.20000	0.46848
+other FPR	>408	all	0.25% FPR	48	138	search	0.67361	0.00000	0.00000	0.00000
+other FPR	>408	all	0.25% FPR	48	138	LoL-align	0.37153	0.30208	0.19048	0.41346
+other FPR	>408	all	0.25% FPR	48	138	Foldseek	0.42014	0.25347	0.15554	0.37304
+other FPR	>408	all	0.25% FPR	48	138	US-align	0.33333	0.34028	0.24996	0.48398
+other FPR	>408	all	0.25% FPR	48	138	via aligner	0.34028	0.33333	0.23188	0.44551
+other FPR	>408	TM < 0.45	0.25% FPR	37	77	search	0.50901	0.00000	0.00000	0.00000
+other FPR	>408	TM < 0.45	0.25% FPR	37	77	LoL-align	0.07658	0.43243	0.28392	0.60119
+other FPR	>408	TM < 0.45	0.25% FPR	37	77	Foldseek	0.18468	0.32432	0.17094	0.49510
+other FPR	>408	TM < 0.45	0.25% FPR	37	77	US-align	0.00000	0.50901	0.38208	0.66667
+other FPR	>408	TM < 0.45	0.25% FPR	37	77	via aligner	0.04955	0.45946	0.31717	0.59877
+other FPR	>408	all	1% FPR	48	138	search	0.81944	0.00000	0.00000	0.00000
+other FPR	>408	all	1% FPR	48	138	LoL-align	0.54514	0.27431	0.18330	0.36667
+other FPR	>408	all	1% FPR	48	138	Foldseek	0.54167	0.27778	0.17361	0.36959
+other FPR	>408	all	1% FPR	48	138	US-align	0.47917	0.34028	0.21088	0.44928
+other FPR	>408	all	1% FPR	48	138	via aligner	0.48958	0.32986	0.22787	0.44716
+other FPR	>408	TM < 0.45	1% FPR	37	77	search	0.70721	0.00000	0.00000	0.00000
+other FPR	>408	TM < 0.45	1% FPR	37	77	LoL-align	0.27027	0.43694	0.29412	0.58891
+other FPR	>408	TM < 0.45	1% FPR	37	77	Foldseek	0.30631	0.40090	0.23732	0.54171
+other FPR	>408	TM < 0.45	1% FPR	37	77	US-align	0.05856	0.64865	0.43331	0.78509
+other FPR	>408	TM < 0.45	1% FPR	37	77	via aligner	0.19820	0.50901	0.35470	0.66093
+own cut-off per query	>408	all	0 false hits	48	138	search	0.70139	0.00000	0.00000	0.00000
+own cut-off per query	>408	all	0 false hits	48	138	LoL-align	0.54167	0.15972	0.07602	0.24565
+own cut-off per query	>408	all	0 false hits	48	138	Foldseek	0.44444	0.25694	0.15214	0.36542
+own cut-off per query	>408	all	0 false hits	48	138	US-align	0.47917	0.22222	0.12500	0.31853
+own cut-off per query	>408	all	0 false hits	48	138	via aligner	0.54861	0.15278	0.06667	0.23914
+own cut-off per query	>408	TM < 0.45	0 false hits	37	77	search	0.55856	0.00000	0.00000	0.00000
+own cut-off per query	>408	TM < 0.45	0 false hits	37	77	LoL-align	0.30180	0.25676	0.12602	0.38507
+own cut-off per query	>408	TM < 0.45	0 false hits	37	77	Foldseek	0.19369	0.36486	0.22072	0.51391
+own cut-off per query	>408	TM < 0.45	0 false hits	37	77	US-align	0.17568	0.38288	0.24074	0.52316
+own cut-off per query	>408	TM < 0.45	0 false hits	37	77	via aligner	0.31532	0.24324	0.12037	0.37356
+own cut-off per query	>408	all	4 false hits	48	138	search	0.82639	0.00000	0.00000	0.00000
+own cut-off per query	>408	all	4 false hits	48	138	LoL-align	0.65972	0.16667	0.09420	0.24733
+own cut-off per query	>408	all	4 false hits	48	138	Foldseek	0.56944	0.25694	0.17021	0.35044
+own cut-off per query	>408	all	4 false hits	48	138	US-align	0.63194	0.19444	0.10061	0.29825
+own cut-off per query	>408	all	4 false hits	48	138	via aligner	0.70139	0.12500	0.05691	0.20000
+own cut-off per query	>408	TM < 0.45	4 false hits	37	77	search	0.74775	0.00000	0.00000	0.00000
+own cut-off per query	>408	TM < 0.45	4 false hits	37	77	LoL-align	0.42342	0.32432	0.18803	0.47143
+own cut-off per query	>408	TM < 0.45	4 false hits	37	77	Foldseek	0.35586	0.39189	0.25488	0.53208
+own cut-off per query	>408	TM < 0.45	4 false hits	37	77	US-align	0.39640	0.35135	0.20830	0.50439
+own cut-off per query	>408	TM < 0.45	4 false hits	37	77	via aligner	0.53604	0.21171	0.09373	0.33840
+one target per group	>408	all	0.5% FPR	48	138	search	0.76389	0.00000	0.00000	0.00000
+one target per group	>408	all	0.5% FPR	48	138	LoL-align	0.48958	0.27431	0.18300	0.36992
+one target per group	>408	all	0.5% FPR	48	138	Foldseek	0.48611	0.27778	0.18918	0.37740
+one target per group	>408	all	0.5% FPR	48	138	US-align	0.39583	0.36806	0.26388	0.47154
+one target per group	>408	all	0.5% FPR	48	138	via aligner	0.39236	0.37153	0.26892	0.47287
+one target per group	>408	TM < 0.45	0.5% FPR	37	77	search	0.61261	0.00000	0.00000	0.00000
+one target per group	>408	TM < 0.45	0.5% FPR	37	77	LoL-align	0.16667	0.44595	0.29628	0.58572
+one target per group	>408	TM < 0.45	0.5% FPR	37	77	Foldseek	0.24775	0.36486	0.23246	0.51806
+one target per group	>408	TM < 0.45	0.5% FPR	37	77	US-align	0.00000	0.61261	0.47849	0.74468
+one target per group	>408	TM < 0.45	0.5% FPR	37	77	via aligner	0.12613	0.48649	0.36250	0.63338
+other F-group only	>408	all	0.5% FPR	48	134	search	0.75694	0.00000	0.00000	0.00000
+other F-group only	>408	all	0.5% FPR	48	134	LoL-align	0.48958	0.26736	0.17389	0.36396
+other F-group only	>408	all	0.5% FPR	48	134	Foldseek	0.48264	0.27431	0.18560	0.37681
+other F-group only	>408	all	0.5% FPR	48	134	US-align	0.38194	0.37500	0.25850	0.47967
+other F-group only	>408	all	0.5% FPR	48	134	via aligner	0.39236	0.36458	0.26188	0.46970
+other F-group only	>408	TM < 0.45	0.5% FPR	36	76	search	0.60185	0.00000	0.00000	0.00000
+other F-group only	>408	TM < 0.45	0.5% FPR	36	76	LoL-align	0.17130	0.43056	0.28160	0.57354
+other F-group only	>408	TM < 0.45	0.5% FPR	36	76	Foldseek	0.22685	0.37500	0.24074	0.53419
+other F-group only	>408	TM < 0.45	0.5% FPR	36	76	US-align	0.00000	0.60185	0.46667	0.73720
+other F-group only	>408	TM < 0.45	0.5% FPR	36	76	via aligner	0.12963	0.47222	0.34615	0.61905
+main	all	all	0.5% FPR	451	789	search	0.75979	0.00000	0.00000	0.00000
+main	all	all	0.5% FPR	451	789	LoL-align	0.65558	0.10421	0.06828	0.13715
+main	all	all	0.5% FPR	451	789	Foldseek	0.60347	0.15632	0.12361	0.18995
+main	all	all	0.5% FPR	451	789	US-align	0.60421	0.15558	0.11345	0.19106
+main	all	all	0.5% FPR	451	789	via aligner	0.59128	0.16851	0.12171	0.20843
+main	all	TM < 0.45	0.5% FPR	200	304	search	0.44333	0.00000	0.00000	0.00000
+main	all	TM < 0.45	0.5% FPR	200	304	LoL-align	0.17417	0.26917	0.19210	0.33250
+main	all	TM < 0.45	0.5% FPR	200	304	Foldseek	0.22333	0.22000	0.14999	0.28850
+main	all	TM < 0.45	0.5% FPR	200	304	US-align	0.00000	0.44333	0.36752	0.51101
+main	all	TM < 0.45	0.5% FPR	200	304	via aligner	0.12500	0.31833	0.23118	0.37702
+main	all	TM 0.45-0.55	0.5% FPR	153	190	search	0.88671	0.00000	0.00000	0.00000
+main	all	TM 0.45-0.55	0.5% FPR	153	190	LoL-align	0.83007	0.05664	0.00000	0.13649
+main	all	TM 0.45-0.55	0.5% FPR	153	190	Foldseek	0.60349	0.28322	0.22185	0.36408
+main	all	TM 0.45-0.55	0.5% FPR	153	190	US-align	0.82026	0.06645	-0.06395	0.22790
+main	all	TM 0.45-0.55	0.5% FPR	153	190	via aligner	0.60566	0.28105	0.18116	0.37824
+main	all	TM >= 0.55	0.5% FPR	221	295	search	0.99095	0.00000	0.00000	0.00000
+main	all	TM >= 0.55	0.5% FPR	221	295	LoL-align	0.98416	0.00679	-0.00673	0.01852
+main	all	TM >= 0.55	0.5% FPR	221	295	Foldseek	0.93213	0.05882	0.03017	0.09276
+main	all	TM >= 0.55	0.5% FPR	221	295	US-align	1.00000	-0.00905	-0.02679	0.00000
+main	all	TM >= 0.55	0.5% FPR	221	295	via aligner	0.99095	0.00000	-0.01754	0.02405
+other FPR	all	all	0.1% FPR	451	789	search	0.66038	0.00000	0.00000	0.00000
+other FPR	all	all	0.1% FPR	451	789	LoL-align	0.50074	0.15965	0.11025	0.20338
+other FPR	all	all	0.1% FPR	451	789	Foldseek	0.52328	0.13710	0.10152	0.17372
+other FPR	all	all	0.1% FPR	451	789	US-align	0.41796	0.24242	0.17591	0.28356
+other FPR	all	all	0.1% FPR	451	789	via aligner	0.44789	0.21249	0.16149	0.26304
+other FPR	all	TM < 0.45	0.1% FPR	200	304	search	0.26750	0.00000	0.00000	0.00000
+other FPR	all	TM < 0.45	0.1% FPR	200	304	LoL-align	0.04333	0.22417	0.16168	0.29148
+other FPR	all	TM < 0.45	0.1% FPR	200	304	Foldseek	0.10500	0.16250	0.10406	0.23206
+other FPR	all	TM < 0.45	0.1% FPR	200	304	US-align	0.00000	0.26750	0.20702	0.33679
+other FPR	all	TM < 0.45	0.1% FPR	200	304	via aligner	0.04583	0.22167	0.15957	0.28631
+other FPR	all	all	0.25% FPR	451	789	search	0.71656	0.00000	0.00000	0.00000
+other FPR	all	all	0.25% FPR	451	789	LoL-align	0.58537	0.13119	0.08315	0.17408
+other FPR	all	all	0.25% FPR	451	789	Foldseek	0.56356	0.15299	0.11558	0.18911
+other FPR	all	all	0.25% FPR	451	789	US-align	0.54508	0.17147	0.12814	0.23571
+other FPR	all	all	0.25% FPR	451	789	via aligner	0.54028	0.17627	0.13833	0.23400
+other FPR	all	TM < 0.45	0.25% FPR	200	304	search	0.36500	0.00000	0.00000	0.00000
+other FPR	all	TM < 0.45	0.25% FPR	200	304	LoL-align	0.09083	0.27417	0.20422	0.34596
+other FPR	all	TM < 0.45	0.25% FPR	200	304	Foldseek	0.17167	0.19333	0.12191	0.26903
+other FPR	all	TM < 0.45	0.25% FPR	200	304	US-align	0.00000	0.36500	0.29710	0.44531
+other FPR	all	TM < 0.45	0.25% FPR	200	304	via aligner	0.08667	0.27833	0.21175	0.35494
+other FPR	all	all	1% FPR	451	789	search	0.78197	0.00000	0.00000	0.00000
+other FPR	all	all	1% FPR	451	789	LoL-align	0.70806	0.07391	0.04615	0.10793
+other FPR	all	all	1% FPR	451	789	Foldseek	0.63230	0.14967	0.11259	0.17671
+other FPR	all	all	1% FPR	451	789	US-align	0.66925	0.11271	0.07868	0.14774
+other FPR	all	all	1% FPR	451	789	via aligner	0.65447	0.12749	0.08612	0.16556
+other FPR	all	TM < 0.45	1% FPR	200	304	search	0.48833	0.00000	0.00000	0.00000
+other FPR	all	TM < 0.45	1% FPR	200	304	LoL-align	0.28500	0.20333	0.13916	0.27892
+other FPR	all	TM < 0.45	1% FPR	200	304	Foldseek	0.25667	0.23167	0.15607	0.29273
+other FPR	all	TM < 0.45	1% FPR	200	304	US-align	0.05917	0.42917	0.32836	0.50785
+other FPR	all	TM < 0.45	1% FPR	200	304	via aligner	0.21500	0.27333	0.20720	0.33593
+own cut-off per query	all	all	0 false hits	451	789	search	0.71988	0.00000	0.00000	0.00000
+own cut-off per query	all	all	0 false hits	451	789	LoL-align	0.64930	0.07058	0.04481	0.09713
+own cut-off per query	all	all	0 false hits	451	789	Foldseek	0.59534	0.12454	0.09419	0.15476
+own cut-off per query	all	all	0 false hits	451	789	US-align	0.62158	0.09830	0.06793	0.12704
+own cut-off per query	all	all	0 false hits	451	789	via aligner	0.65115	0.06874	0.04361	0.09198
+own cut-off per query	all	TM < 0.45	0 false hits	200	304	search	0.38333	0.00000	0.00000	0.00000
+own cut-off per query	all	TM < 0.45	0 false hits	200	304	LoL-align	0.25000	0.13333	0.07875	0.18796
+own cut-off per query	all	TM < 0.45	0 false hits	200	304	Foldseek	0.21333	0.17000	0.10737	0.23167
+own cut-off per query	all	TM < 0.45	0 false hits	200	304	US-align	0.14750	0.23583	0.17445	0.29439
+own cut-off per query	all	TM < 0.45	0 false hits	200	304	via aligner	0.24917	0.13417	0.08376	0.18771
+own cut-off per query	all	all	4 false hits	451	789	search	0.78492	0.00000	0.00000	0.00000
+own cut-off per query	all	all	4 false hits	451	789	LoL-align	0.72395	0.06098	0.03609	0.08538
+own cut-off per query	all	all	4 false hits	451	789	Foldseek	0.66186	0.12306	0.09117	0.15442
+own cut-off per query	all	all	4 false hits	451	789	US-align	0.72579	0.05913	0.02987	0.08795
+own cut-off per query	all	all	4 false hits	451	789	via aligner	0.73540	0.04952	0.02303	0.07543
+own cut-off per query	all	TM < 0.45	4 false hits	200	304	search	0.51833	0.00000	0.00000	0.00000
+own cut-off per query	all	TM < 0.45	4 false hits	200	304	LoL-align	0.35500	0.16333	0.10487	0.21925
+own cut-off per query	all	TM < 0.45	4 false hits	200	304	Foldseek	0.31417	0.20417	0.13919	0.26633
+own cut-off per query	all	TM < 0.45	4 false hits	200	304	US-align	0.32917	0.18917	0.12714	0.24833
+own cut-off per query	all	TM < 0.45	4 false hits	200	304	via aligner	0.39583	0.12250	0.06365	0.18695
+one target per group	all	all	0.5% FPR	451	789	search	0.75979	0.00000	0.00000	0.00000
+one target per group	all	all	0.5% FPR	451	789	LoL-align	0.65558	0.10421	0.06828	0.13715
+one target per group	all	all	0.5% FPR	451	789	Foldseek	0.60347	0.15632	0.12361	0.18995
+one target per group	all	all	0.5% FPR	451	789	US-align	0.60421	0.15558	0.11345	0.19106
+one target per group	all	all	0.5% FPR	451	789	via aligner	0.59128	0.16851	0.12171	0.20843
+one target per group	all	TM < 0.45	0.5% FPR	200	304	search	0.44333	0.00000	0.00000	0.00000
+one target per group	all	TM < 0.45	0.5% FPR	200	304	LoL-align	0.17417	0.26917	0.19210	0.33250
+one target per group	all	TM < 0.45	0.5% FPR	200	304	Foldseek	0.22333	0.22000	0.14999	0.28850
+one target per group	all	TM < 0.45	0.5% FPR	200	304	US-align	0.00000	0.44333	0.36752	0.51101
+one target per group	all	TM < 0.45	0.5% FPR	200	304	via aligner	0.12500	0.31833	0.23118	0.37702
+other F-group only	all	all	0.5% FPR	362	655	search	0.72882	0.00000	0.00000	0.00000
+other F-group only	all	all	0.5% FPR	362	655	LoL-align	0.60727	0.12155	0.07735	0.16139
+other F-group only	all	all	0.5% FPR	362	655	Foldseek	0.53775	0.19107	0.15321	0.23287
+other F-group only	all	all	0.5% FPR	362	655	US-align	0.54558	0.18324	0.13210	0.22758
+other F-group only	all	all	0.5% FPR	362	655	via aligner	0.53315	0.19567	0.13974	0.24432
+other F-group only	all	TM < 0.45	0.5% FPR	184	283	search	0.44928	0.00000	0.00000	0.00000
+other F-group only	all	TM < 0.45	0.5% FPR	184	283	LoL-align	0.17754	0.27174	0.19161	0.34109
+other F-group only	all	TM < 0.45	0.5% FPR	184	283	Foldseek	0.20652	0.24275	0.17297	0.31685
+other F-group only	all	TM < 0.45	0.5% FPR	184	283	US-align	0.00000	0.44928	0.36892	0.52200
+other F-group only	all	TM < 0.45	0.5% FPR	184	283	via aligner	0.13043	0.31884	0.22964	0.38682

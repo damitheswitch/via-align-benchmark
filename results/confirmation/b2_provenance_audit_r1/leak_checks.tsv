@@ -1,0 +1,77 @@
+item	result	detail
+Suite B, VIA search	pass	{'queries': 352, 'targets': 352, 'discriminating_ids': 51, 'length_differs_from_corrected_file': 0}
+Suite B, VIA search, --min-score -20	pass	{'queries': 440, 'targets': 440, 'discriminating_ids': 60, 'length_differs_from_corrected_file': 0}
+Suite B, VIA aligner (exhaustive)	pass	{'queries': 442, 'targets': 442, 'discriminating_ids': 62, 'length_differs_from_corrected_file': 0}
+Suite B, Foldseek exhaustive (3Di+AA)	pass	{'queries': 442, 'targets': 442, 'discriminating_ids': 62, 'length_differs_from_corrected_file': 0}
+Suite B, Foldseek iterative	pass	{'queries': 441, 'targets': 438, 'discriminating_ids': 61, 'length_differs_from_corrected_file': 0}
+Suite B, Foldseek TM mode	pass	{'queries': 442, 'targets': 442, 'discriminating_ids': 62, 'length_differs_from_corrected_file': 0}
+Suite B, LoL-align (Foldseek build)	pass	{'queries': 442, 'targets': 442, 'discriminating_ids': 62, 'length_differs_from_corrected_file': 0}
+Suite B, GTalign main setting	pass	{'queries': 442, 'targets': 442, 'discriminating_ids': 62, 'length_differs_from_corrected_file': 0}
+Suite B, GTalign default setting	pass	{'queries': 442, 'targets': 442, 'discriminating_ids': 62, 'length_differs_from_corrected_file': 0}
+Suite B, DaliLite v5	pass	{'queries': 442, 'targets': 442, 'discriminating_ids': 60, 'length_differs_from_corrected_file': 0}
+Suite B, US-align	pass	{'queries': 442, 'targets': 442, 'discriminating_ids': 62, 'length_differs_from_corrected_file': 0}
+Suite B, Reseek	pass	{'queries': 442, 'targets': 442, 'discriminating_ids': 62, 'length_differs_from_corrected_file': 0}
+Suite H adjoff	pass	{'queries': 1516, 'targets': 1516, 'length_differs_from_corrected_file': 0}
+Suite H all	pass	{'queries': 1516, 'targets': 1516, 'length_differs_from_corrected_file': 0}
+Suite H b200_r1	pass	{'queries': 1705, 'targets': 1705, 'length_differs_from_corrected_file': 0}
+Suite H b200_r2	pass	{'queries': 1705, 'targets': 1705, 'length_differs_from_corrected_file': 0}
+Suite H b200_r3	pass	{'queries': 1705, 'targets': 1705, 'length_differs_from_corrected_file': 0}
+Suite H b200_r4	pass	{'queries': 1705, 'targets': 1705, 'length_differs_from_corrected_file': 0}
+Suite H b200_r5	pass	{'queries': 1705, 'targets': 1705, 'length_differs_from_corrected_file': 0}
+Suite H b20_r1	pass	{'queries': 1705, 'targets': 1705, 'length_differs_from_corrected_file': 0}
+Suite H b20_r2	pass	{'queries': 1705, 'targets': 1705, 'length_differs_from_corrected_file': 0}
+Suite H b20_r3	pass	{'queries': 1705, 'targets': 1705, 'length_differs_from_corrected_file': 0}
+Suite H big_b200	pass	{'queries': 1705, 'targets': 1705, 'length_differs_from_corrected_file': 0}
+Suite H block200	pass	{'queries': 1558, 'targets': 1558, 'length_differs_from_corrected_file': 0}
+Suite H block50	pass	{'queries': 1565, 'targets': 1565, 'length_differs_from_corrected_file': 0}
+Suite H block5000	pass	{'queries': 1516, 'targets': 1516, 'length_differs_from_corrected_file': 0}
+Suite H half_r1	pass	{'queries': 1418, 'targets': 1418, 'length_differs_from_corrected_file': 0}
+Suite H half_r2	pass	{'queries': 1422, 'targets': 1419, 'length_differs_from_corrected_file': 0}
+Suite H half_r3	pass	{'queries': 1444, 'targets': 1440, 'length_differs_from_corrected_file': 0}
+Suite H half_r4	pass	{'queries': 1425, 'targets': 1427, 'length_differs_from_corrected_file': 0}
+Suite H half_r5	pass	{'queries': 1425, 'targets': 1429, 'length_differs_from_corrected_file': 0}
+Suite H single	pass	{'queries': 1705, 'targets': 1705, 'length_differs_from_corrected_file': 0}
+Suite H two_r1	pass	{'queries': 452, 'targets': 452, 'length_differs_from_corrected_file': 0}
+Suite H two_r10	pass	{'queries': 460, 'targets': 460, 'length_differs_from_corrected_file': 0}
+Suite H two_r11	pass	{'queries': 451, 'targets': 451, 'length_differs_from_corrected_file': 0}
+Suite H two_r12	pass	{'queries': 458, 'targets': 458, 'length_differs_from_corrected_file': 0}
+Suite H two_r13	pass	{'queries': 466, 'targets': 466, 'length_differs_from_corrected_file': 0}
+Suite H two_r14	pass	{'queries': 458, 'targets': 458, 'length_differs_from_corrected_file': 0}
+Suite H two_r15	pass	{'queries': 458, 'targets': 458, 'length_differs_from_corrected_file': 0}
+Suite H two_r16	pass	{'queries': 458, 'targets': 458, 'length_differs_from_corrected_file': 0}
+Suite H two_r17	pass	{'queries': 451, 'targets': 451, 'length_differs_from_corrected_file': 0}
+Suite H two_r18	pass	{'queries': 451, 'targets': 451, 'length_differs_from_corrected_file': 0}
+Suite H two_r19	pass	{'queries': 469, 'targets': 469, 'length_differs_from_corrected_file': 0}
+Suite H two_r2	pass	{'queries': 458, 'targets': 458, 'length_differs_from_corrected_file': 0}
+Suite H two_r20	pass	{'queries': 453, 'targets': 453, 'length_differs_from_corrected_file': 0}
+Suite H two_r3	pass	{'queries': 455, 'targets': 455, 'length_differs_from_corrected_file': 0}
+Suite H two_r4	pass	{'queries': 462, 'targets': 462, 'length_differs_from_corrected_file': 0}
+Suite H two_r5	pass	{'queries': 451, 'targets': 451, 'length_differs_from_corrected_file': 0}
+Suite H two_r6	pass	{'queries': 455, 'targets': 455, 'length_differs_from_corrected_file': 0}
+Suite H two_r7	pass	{'queries': 452, 'targets': 452, 'length_differs_from_corrected_file': 0}
+Suite H two_r8	pass	{'queries': 446, 'targets': 446, 'length_differs_from_corrected_file': 0}
+Suite H two_r9	pass	{'queries': 471, 'targets': 471, 'length_differs_from_corrected_file': 0}
+Suite H enlarged database	pass	16928 chains: 1708 corrected B2 domains, 15220 SCOPe40 chains from 15169 files
+Suite H two-member databases	pass	20 databases, 635 to 635 domains, at most 2 per H-group, always from different F-groups
+Suite H candidate list	pass	118474 candidate pairs
+SCOPe40 similarity search	pass	1704 corrected queries
+sequence search mm	pass	2917264 rows; q.fa: 1708 sequences, all equal to the corrected table: True
+sequence search mmprof	pass	2917264 rows; q.fa: 1708 sequences, all equal to the corrected table: True
+independent subset	pass	1273 domains = corrected B2 minus corrected B
+paths in analysis/corrected_holdout/runner.sh	pass	no old domain set, score file or index
+paths in analysis/corrected_holdout/after_gtalign/run_suiteH_b2fix.py	pass	no old domain set, score file or index
+paths in analysis/corrected_holdout/after_gtalign/run_suiteH_seq_b2fix.sh	pass	no old domain set, score file or index
+paths in analysis/corrected_holdout/after_gtalign/run_suiteH_rest.sh	pass	no old domain set, score file or index
+paths in analysis/corrected_holdout/paper_tables/gt_b2.py	pass	no old domain set, score file or index
+paths in analysis/corrected_holdout/paper_tables/h.py	pass	no old domain set, score file or index
+paths in analysis/corrected_holdout/paper_tables/matched.py	pass	no old domain set, score file or index
+paths in analysis/corrected_holdout/paper_tables/round2.py	pass	no old domain set, score file or index
+paths in analysis/corrected_holdout/paper_tables/round3.py	pass	no old domain set, score file or index
+paths in analysis/corrected_holdout/paper_tables/s5.py	pass	no old domain set, score file or index
+paths in analysis/corrected_holdout/paper_tables/table_rows.py	pass	no old domain set, score file or index
+paths in analysis/corrected_holdout/paper_tables/run.sh	pass	no old domain set, score file or index
+paths in scripts/make_figures.py	pass	no old domain set, score file or index
+paths in scripts/check_draft_numbers.py	pass	no old domain set, score file or index
+tables built from B or B2 that are still identical to the old ones	pass	none (45 tables changed, 58 copied unchanged from suites that do not use B2)
+Suite D1 cut-offs come from the corrected Suite B	pass	{'via search score+z': -1000000000.0, 'via search z': -1000000000.0, 'via exhaustive z': 3.69, 'Foldseek bits': 17.0, 'US-align TM (shorter)': 0.521, 'US-align TM (longer)': 0.359, 'DaliLite Z': 4.6}
+Suite E cut-offs come from the corrected Suite B	pass	{'DaliLite': 5.3, 'Foldseek': 21.0, 'US-align': 0.3841, 'via-align': 4.43}

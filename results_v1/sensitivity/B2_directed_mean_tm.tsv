@@ -1,0 +1,7 @@
+tool	fpr	per_query	search_lead	lo	hi	per_query_groupmean	top1	false_hits_per_query	before_first_fp	top5
+via search (score+z)	0.00250	0.61301	0.00000	0.00000	0.00000	0.66018	0.77955	4.17213	0.47639	0.75694
+US-align (mean TM), better direction	0.00250	0.41787	0.19514	0.15718	0.23005	0.51200	0.75489	4.16979	0.36846	0.70105
+GTalign (mean TM), better direction	0.00250	0.41659	0.19643	0.15890	0.23041	0.51060	0.75054	4.16862	0.37116	0.70289
+US-align (TM, longer), better direction	0.00250	0.36246	0.25055	0.21146	0.28739	0.44667	0.72299	4.17213	0.31909	0.64595
+GTalign (TM, longer), better direction	0.00249	0.36181	0.25120	0.21224	0.28757	0.44185	0.72081	4.16042	0.32004	0.64575
+Foldseek TM mode (mean TM), weaker direction	0.00250	0.41870	0.19431	0.15710	0.22861	0.51285	0.74837	4.17096	0.36223	0.69300

@@ -1,0 +1,109 @@
+tool,fpr,measure,recall,via_lead,lo,hi
+VIA search,0.0001,pooled,3.9711,0.0000,0.0000,0.0000
+VIA search,0.0001,group mean,9.6925,0.0000,0.0000,0.0000
+VIA search,0.0010,pooled,39.7439,0.0000,0.0000,0.0000
+VIA search,0.0010,group mean,58.7137,0.0000,0.0000,0.0000
+VIA search,0.0025,pooled,53.1492,0.0000,0.0000,0.0000
+VIA search,0.0025,group mean,65.9095,0.0000,0.0000,0.0000
+VIA search,0.0043,pooled,62.2688,0.0000,0.0000,0.0000
+VIA search,0.0043,group mean,69.0091,0.0000,0.0000,0.0000
+VIA search,0.0050,pooled,64.4930,0.0000,0.0000,0.0000
+VIA search,0.0050,group mean,69.5101,0.0000,0.0000,0.0000
+VIA search,0.0100,pooled,73.7102,0.0000,0.0000,0.0000
+VIA search,0.0100,group mean,72.3283,0.0000,0.0000,0.0000
+"LoL mode 0, bits",0.0001,pooled,4.0200,-0.0488,-1.5551,14.1315
+"LoL mode 0, bits",0.0001,group mean,9.3454,0.3471,-4.8480,21.8491
+"LoL mode 0, bits",0.0010,pooled,25.8829,13.8610,7.6033,22.6638
+"LoL mode 0, bits",0.0010,group mean,45.6534,13.0603,7.7708,18.4885
+"LoL mode 0, bits",0.0025,pooled,35.9139,17.2354,10.0809,26.7379
+"LoL mode 0, bits",0.0025,group mean,52.4943,13.4152,9.2588,18.3989
+"LoL mode 0, bits",0.0043,pooled,42.6084,19.6604,12.1320,28.6487
+"LoL mode 0, bits",0.0043,group mean,56.6090,12.4001,7.5255,16.8596
+"LoL mode 0, bits",0.0050,pooled,44.3769,20.1161,12.3626,28.7490
+"LoL mode 0, bits",0.0050,group mean,58.0335,11.4766,7.0349,16.0726
+"LoL mode 0, bits",0.0100,pooled,52.2704,21.4398,12.8117,27.9765
+"LoL mode 0, bits",0.0100,group mean,64.1723,8.1561,4.1385,12.7887
+"LoL mode 0, own score",0.0001,pooled,2.6420,1.3291,-1.7007,22.1583
+"LoL mode 0, own score",0.0001,group mean,10.8564,-1.1639,-8.8079,36.4132
+"LoL mode 0, own score",0.0010,pooled,12.6349,27.1090,16.8947,41.6422
+"LoL mode 0, own score",0.0010,group mean,34.2890,24.4247,15.5856,32.8646
+"LoL mode 0, own score",0.0025,pooled,22.4109,30.7383,19.4690,42.6388
+"LoL mode 0, own score",0.0025,group mean,45.0471,20.8624,13.9903,27.7093
+"LoL mode 0, own score",0.0043,pooled,29.9843,32.2845,21.2395,43.6486
+"LoL mode 0, own score",0.0043,group mean,53.5586,15.4505,9.9345,22.7479
+"LoL mode 0, own score",0.0050,pooled,31.7800,32.7131,21.6969,43.7219
+"LoL mode 0, own score",0.0050,group mean,55.0822,14.4279,9.5314,21.2225
+"LoL mode 0, own score",0.0100,pooled,42.0387,31.6715,21.6908,41.6380
+"LoL mode 0, own score",0.0100,group mean,60.1635,12.1648,7.7045,16.2614
+Foldseek iter 3,0.0001,pooled,6.1195,-2.1483,-3.7388,8.0173
+Foldseek iter 3,0.0001,group mean,10.3468,-0.6543,-3.4911,18.9443
+Foldseek iter 3,0.0010,pooled,28.9210,10.8230,3.3445,18.9602
+Foldseek iter 3,0.0010,group mean,40.0505,18.6631,12.2753,23.9430
+Foldseek iter 3,0.0025,pooled,35.7565,17.3927,10.2270,26.5537
+Foldseek iter 3,0.0025,group mean,46.7172,19.1923,14.3123,24.8592
+Foldseek iter 3,0.0043,pooled,40.0206,22.2481,14.0779,31.5776
+Foldseek iter 3,0.0043,group mean,49.1996,19.8095,14.8209,24.3113
+Foldseek iter 3,0.0050,pooled,41.1599,23.3332,14.8798,32.4470
+Foldseek iter 3,0.0050,group mean,50.4493,19.0608,14.8059,24.2642
+Foldseek iter 3,0.0100,pooled,46.0207,27.6895,18.6457,33.1885
+Foldseek iter 3,0.0100,group mean,54.2272,18.1011,12.4259,22.1481
+Foldseek iter 0,0.0001,pooled,5.2460,-1.2749,-2.5206,11.1110
+Foldseek iter 0,0.0001,group mean,13.3411,-3.6486,-7.8608,16.3763
+Foldseek iter 0,0.0010,pooled,28.2645,11.4794,5.0473,19.3465
+Foldseek iter 0,0.0010,group mean,42.1739,16.5398,11.2669,21.9354
+Foldseek iter 0,0.0025,pooled,37.7475,15.4017,9.3431,24.7528
+Foldseek iter 0,0.0025,group mean,46.1868,19.7227,14.3378,24.9549
+Foldseek iter 0,0.0043,pooled,42.7440,19.5248,12.5402,29.1970
+Foldseek iter 0,0.0043,group mean,50.9423,18.0668,13.4332,23.1432
+Foldseek iter 0,0.0050,pooled,43.8887,20.6044,12.9934,29.7043
+Foldseek iter 0,0.0050,group mean,51.9120,17.5981,13.4754,23.1077
+Foldseek iter 0,0.0100,pooled,49.6772,24.0330,16.2635,30.4862
+Foldseek iter 0,0.0100,group mean,54.9756,17.3527,12.8011,22.0034
+Foldseek iter 3 + one hop,0.0001,pooled,4.7740,-0.8029,-4.2359,7.7944
+Foldseek iter 3 + one hop,0.0001,group mean,5.6310,4.0615,-0.7208,25.5175
+Foldseek iter 3 + one hop,0.0010,pooled,39.0278,0.7161,-10.1134,13.1875
+Foldseek iter 3 + one hop,0.0010,group mean,40.0431,18.6706,11.8312,25.6962
+Foldseek iter 3 + one hop,0.0025,pooled,48.1148,5.0344,-3.0662,16.2949
+Foldseek iter 3 + one hop,0.0025,group mean,44.2755,21.6340,15.6974,26.7693
+Foldseek iter 3 + one hop,0.0043,pooled,52.9431,9.3257,1.5109,19.9692
+Foldseek iter 3 + one hop,0.0043,group mean,47.3102,21.6989,16.6569,26.6381
+Foldseek iter 3 + one hop,0.0050,pooled,52.9431,11.5499,2.5348,20.2753
+Foldseek iter 3 + one hop,0.0050,group mean,47.3102,22.2000,16.8357,26.8901
+Foldseek iter 3 + one hop,0.0100,pooled,59.3121,14.3981,5.8608,21.6892
+Foldseek iter 3 + one hop,0.0100,group mean,50.0322,22.2962,16.4935,26.7353
+Foldseek iter 0 + one hop,0.0001,pooled,4.3997,-0.4286,-3.1593,7.6587
+Foldseek iter 0 + one hop,0.0001,group mean,11.0939,-1.4014,-4.4060,17.8445
+Foldseek iter 0 + one hop,0.0010,pooled,27.2934,12.4505,5.6049,19.0160
+Foldseek iter 0 + one hop,0.0010,group mean,40.0597,18.6540,12.7260,24.7110
+Foldseek iter 0 + one hop,0.0025,pooled,36.9934,16.1558,9.3190,23.0411
+Foldseek iter 0 + one hop,0.0025,group mean,42.2183,23.6912,18.0180,28.6170
+Foldseek iter 0 + one hop,0.0043,pooled,43.5415,18.7273,9.9243,24.8324
+Foldseek iter 0 + one hop,0.0043,group mean,44.5275,24.4816,18.0949,29.0237
+Foldseek iter 0 + one hop,0.0050,pooled,45.8091,18.6839,9.7093,24.9955
+Foldseek iter 0 + one hop,0.0050,group mean,45.4682,24.0420,17.5732,28.7157
+Foldseek iter 0 + one hop,0.0100,pooled,56.1384,17.5717,8.9227,23.9318
+Foldseek iter 0 + one hop,0.0100,group mean,51.1654,21.1629,15.8850,26.4193
+"LoL mode 0, bits + one hop",0.0001,pooled,0.0000,3.9711,-1.5775,14.7310
+"LoL mode 0, bits + one hop",0.0001,group mean,0.0000,9.6925,2.3230,27.8531
+"LoL mode 0, bits + one hop",0.0010,pooled,28.5249,11.2190,3.3024,21.1941
+"LoL mode 0, bits + one hop",0.0010,group mean,42.9795,15.7342,9.8327,23.0520
+"LoL mode 0, bits + one hop",0.0025,pooled,39.9175,13.2317,4.3144,24.7257
+"LoL mode 0, bits + one hop",0.0025,group mean,49.1290,16.7805,11.0205,23.2138
+"LoL mode 0, bits + one hop",0.0043,pooled,46.3571,15.9117,6.7546,26.8265
+"LoL mode 0, bits + one hop",0.0043,group mean,51.7885,17.2206,11.1014,22.7179
+"LoL mode 0, bits + one hop",0.0050,pooled,48.0551,16.4379,6.9050,26.8506
+"LoL mode 0, bits + one hop",0.0050,group mean,52.0203,17.4899,10.4333,22.4599
+"LoL mode 0, bits + one hop",0.0100,pooled,58.5038,15.2064,7.2360,25.6556
+"LoL mode 0, bits + one hop",0.0100,group mean,59.3076,13.0207,7.4244,19.3842
+"Reseek 3.01 sensitive, superfamily",0.0001,pooled,6.8898,-2.9187,-4.2415,14.4252
+"Reseek 3.01 sensitive, superfamily",0.0001,group mean,23.4558,-13.7633,-17.7548,15.6516
+"Reseek 3.01 sensitive, superfamily",0.0010,pooled,16.4488,23.2952,14.9540,34.0179
+"Reseek 3.01 sensitive, superfamily",0.0010,group mean,39.0215,19.6921,13.5954,26.2796
+"Reseek 3.01 sensitive, superfamily",0.0025,pooled,21.1252,32.0241,23.2137,42.5415
+"Reseek 3.01 sensitive, superfamily",0.0025,group mean,40.3588,25.5507,19.5516,30.9978
+"Reseek 3.01 sensitive, superfamily",0.0043,pooled,24.2500,38.0188,28.2596,47.8776
+"Reseek 3.01 sensitive, superfamily",0.0043,group mean,41.5695,27.4396,21.9676,32.3950
+"Reseek 3.01 sensitive, superfamily",0.0050,pooled,25.3187,39.1743,29.1155,48.8156
+"Reseek 3.01 sensitive, superfamily",0.0050,group mean,41.8309,27.6792,22.1978,32.6225
+"Reseek 3.01 sensitive, superfamily",0.0100,pooled,30.7329,42.9773,32.4272,51.4565
+"Reseek 3.01 sensitive, superfamily",0.0100,group mean,43.7741,28.5542,23.2540,33.7049

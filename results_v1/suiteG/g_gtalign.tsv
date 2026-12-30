@@ -1,0 +1,43 @@
+set	scope	n	tool	reported	recall	precision	f1	gt_minus	lo	hi
+both	all	350	DaliLite	316	0.7327	0.7519	0.7034	0.0273	-0.0062	0.0599
+both	all	350	Foldseek 3Di+AA	334	0.5112	0.5251	0.5020	0.2287	0.1990	0.2580
+both	all	350	Foldseek TM	334	0.7205	0.6754	0.6785	0.0523	0.0219	0.0829
+both	all	350	GTalign	350	0.7757	0.6944	0.7308	0.0000	0.0000	0.0000
+both	all	350	GTalign default	305	0.6926	0.7143	0.6538	0.0769	0.0515	0.1032
+both	all	350	US-align	350	0.7490	0.6682	0.7043	0.0264	0.0045	0.0496
+both	all	350	via-align	350	0.7900	0.6962	0.7380	-0.0073	-0.0329	0.0185
+both	reported by all	303	DaliLite	303	0.8107	0.7495	0.7774	-0.0316	-0.0583	-0.0054
+both	reported by all	303	Foldseek 3Di+AA	303	0.5376	0.5247	0.5274	0.2185	0.1894	0.2466
+both	reported by all	303	Foldseek TM	303	0.7570	0.6788	0.7139	0.0320	0.0048	0.0581
+both	reported by all	303	GTalign	303	0.7915	0.7087	0.7459	0.0000	0.0000	0.0000
+both	reported by all	303	GTalign default	270	0.7110	0.7159	0.6707	0.0751	0.0497	0.1023
+both	reported by all	303	US-align	303	0.7587	0.6773	0.7139	0.0320	0.0062	0.0575
+both	reported by all	303	via-align	303	0.7904	0.6969	0.7389	0.0070	-0.0182	0.0334
+malidup	all	233	DaliLite	210	0.7828	0.8058	0.7521	0.0327	-0.0015	0.0695
+malidup	all	233	Foldseek 3Di+AA	217	0.6124	0.6405	0.5997	0.1851	0.1505	0.2197
+malidup	all	233	Foldseek TM	217	0.7769	0.7482	0.7325	0.0523	0.0213	0.0859
+malidup	all	233	GTalign	233	0.8314	0.7473	0.7848	0.0000	0.0000	0.0000
+malidup	all	233	GTalign default	207	0.7504	0.7634	0.7104	0.0743	0.0466	0.1049
+malidup	all	233	US-align	233	0.8263	0.7404	0.7787	0.0061	-0.0125	0.0251
+malidup	all	233	via-align	233	0.8710	0.7728	0.8165	-0.0317	-0.0540	-0.0093
+malidup	reported by all	197	DaliLite	197	0.8711	0.8056	0.8356	-0.0316	-0.0577	-0.0051
+malidup	reported by all	197	Foldseek 3Di+AA	197	0.6592	0.6385	0.6445	0.1595	0.1320	0.1872
+malidup	reported by all	197	Foldseek TM	197	0.8385	0.7540	0.7918	0.0122	-0.0083	0.0323
+malidup	reported by all	197	GTalign	197	0.8517	0.7654	0.8040	0.0000	0.0000	0.0000
+malidup	reported by all	197	GTalign default	180	0.7739	0.7642	0.7322	0.0718	0.0410	0.1050
+malidup	reported by all	197	US-align	197	0.8413	0.7539	0.7930	0.0110	-0.0074	0.0299
+malidup	reported by all	197	via-align	197	0.8806	0.7819	0.8261	-0.0221	-0.0435	-0.0009
+malisam	all	117	DaliLite	106	0.6328	0.6453	0.6064	0.0167	-0.0444	0.0793
+malisam	all	117	Foldseek 3Di+AA	117	0.3098	0.3113	0.3075	0.3156	0.2577	0.3745
+malisam	all	117	Foldseek TM	117	0.6081	0.5402	0.5708	0.0523	-0.0044	0.1128
+malisam	all	117	GTalign	117	0.6647	0.5891	0.6231	0.0000	0.0000	0.0000
+malisam	all	117	GTalign default	98	0.5774	0.6106	0.5411	0.0821	0.0394	0.1283
+malisam	all	117	US-align	117	0.5951	0.5244	0.5562	0.0669	0.0117	0.1239
+malisam	all	117	via-align	117	0.6288	0.5437	0.5818	0.0413	-0.0173	0.1028
+malisam	reported by all	106	DaliLite	106	0.6985	0.6453	0.6694	-0.0316	-0.0917	0.0273
+malisam	reported by all	106	Foldseek 3Di+AA	106	0.3115	0.3131	0.3097	0.3281	0.2702	0.3846
+malisam	reported by all	106	Foldseek TM	106	0.6055	0.5390	0.5691	0.0687	0.0075	0.1322
+malisam	reported by all	106	GTalign	106	0.6796	0.6035	0.6378	0.0000	0.0000	0.0000
+malisam	reported by all	106	GTalign default	90	0.5942	0.6192	0.5565	0.0813	0.0370	0.1293
+malisam	reported by all	106	US-align	106	0.6054	0.5350	0.5668	0.0710	0.0149	0.1309
+malisam	reported by all	106	via-align	106	0.6227	0.5391	0.5767	0.0611	0.0029	0.1223

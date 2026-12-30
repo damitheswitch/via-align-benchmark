@@ -1,0 +1,17 @@
+against,measure,recall,shuffled_minus,lo,hi
+original names,pooled,0.60921,-0.01086,-0.03382,0.00883
+original names,group mean,0.68020,-0.02983,-0.05859,-0.00854
+all alanine,pooled,0.61213,-0.01378,-0.03483,0.01015
+all alanine,group mean,0.65485,-0.00448,-0.02329,0.01613
+Foldseek 3Di+AA,pooled,0.36164,0.23671,0.14591,0.34713
+Foldseek 3Di+AA,group mean,0.49794,0.15243,0.10488,0.20157
+Foldseek iterative,pooled,0.38223,0.21613,0.14018,0.31388
+Foldseek iterative,group mean,0.47074,0.17963,0.13294,0.23185
+Foldseek TM,pooled,0.35607,0.24229,0.15765,0.33018
+Foldseek TM,group mean,0.53377,0.11660,0.06432,0.16739
+US-align,pooled,0.32081,0.27755,0.19774,0.36531
+US-align,group mean,0.48137,0.16901,0.11820,0.22507
+DaliLite,pooled,0.27876,0.31960,0.18482,0.45384
+DaliLite,group mean,0.47368,0.17669,0.11188,0.23296
+VIA aligner (no names),pooled,0.32747,0.27089,0.13076,0.40278
+VIA aligner (no names),group mean,0.52061,0.12976,0.06353,0.18797

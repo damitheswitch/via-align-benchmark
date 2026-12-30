@@ -1,0 +1,12 @@
+tool	recall	search_lead	lo	hi
+search, no third relative	0.6667	0.0000	0.0000	0.0000
+via aligner (Z)	0.5062	0.1605	0.1124	0.2065
+US-align (mean TM)	0.5263	0.1404	0.0943	0.1873
+GTalign (mean TM)	0.5237	0.1429	0.0946	0.1910
+US-align (TM, longer)	0.4627	0.2040	0.1537	0.2542
+GTalign (TM, longer)	0.4633	0.2034	0.1542	0.2537
+Foldseek TM mode (mean TM)	0.5302	0.1364	0.0907	0.1819
+LoL-align mode 0 (bits)	0.5339	0.1328	0.0901	0.1743
+LoL-align mode 0 (pre-specified score)	0.4370	0.2297	0.1822	0.2780
+Foldseek (bits)	0.5353	0.1314	0.0910	0.1734
+Foldseek iterative 0 (bits)	0.5263	0.1404	0.0989	0.1833

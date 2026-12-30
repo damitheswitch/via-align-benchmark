@@ -1,0 +1,11 @@
+tool	recall	restricted_minus_tool	lo	hi
+search, no third relative	0.6667	0.0000	0.0000	0.0000
+search, full run	0.6864	-0.0198	-0.0404	0.0031
+via aligner (Z)	0.5062	0.1605	0.1124	0.2088
+Foldseek (bits)	0.5353	0.1314	0.0929	0.1737
+Foldseek iterative 0 (bits)	0.5263	0.1404	0.0997	0.1845
+DaliLite (Z)	0.4650	0.2017	0.1514	0.2542
+LoL-align mode 0 (bits)	0.5339	0.1328	0.0921	0.1754
+GTalign (TM, longer)	0.4633	0.2034	0.1531	0.2559
+Foldseek iterative 3 (bits)	0.5153	0.1514	0.1093	0.1960
+LoL-align mode 1 (bits)	0.5350	0.1316	0.0887	0.1749
