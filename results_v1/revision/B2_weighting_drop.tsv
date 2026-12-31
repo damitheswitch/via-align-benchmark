@@ -1,0 +1,5 @@
+tool	fpr	lead_pooled	lead_group_mean	drop	drop_lo	drop_hi	share_of_draws_with_drop
+VIA aligner (Z)	0.00500	0.29610	0.14162	0.15448	0.01120	0.29289	0.98600
+Foldseek (bits)	0.00500	0.26377	0.16248	0.10129	-0.00023	0.19202	0.97400
+LoL-align mode 1 (bits)	0.00500	0.19471	0.10448	0.09022	0.00423	0.17798	0.98100
+US-align (mean TM)	0.00500	0.23903	0.10260	0.13643	0.04393	0.20714	0.99900
