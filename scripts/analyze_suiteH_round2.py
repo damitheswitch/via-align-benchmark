@@ -1,4 +1,4 @@
-"""Suite H, third part (second round of external reviews): via search against one-hop-boosted tools at equal effective FPR; new vs unassigned F-groups.
+"""Suite H, third part (added later): via search against one-hop-boosted tools at equal effective FPR; new vs unassigned F-groups.
 Cut-off re-estimated in every H-group bootstrap resample (negatives resampled too), as in analyze_suiteH.py.
 0.43% is the FPR at which the list of the all-in-one-call run ends, so via search keeps everything it lists there; one hop is tested for search too.
 Usage: python -I analyze_suiteH_round2.py PROJECT_DIR WORK_DIR OUT_DIR

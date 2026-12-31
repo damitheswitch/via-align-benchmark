@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Suite B extra baselines (added after review): Foldseek TM-align mode, Foldseek iterative (profile) search, Reseek.
+# Suite B extra baselines (added later): Foldseek TM-align mode, Foldseek iterative (profile) search, Reseek.
 set -uo pipefail
 source "${BENCH_ROOT:?set BENCH_ROOT to the repository folder}/scripts/env.sh"
 O="$W/results/suiteB"; D="$W/data/suiteB/dom"; NT=$(nproc)

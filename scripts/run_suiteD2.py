@@ -63,7 +63,7 @@ if not os.path.exists(f"{out}/adj_off.tsv"):
     log["adj_off"] = search(qf, DB, f"{out}/adj_off.tsv", ["--adjust", "off"])
 if not os.path.exists(f"{out}/block5k.tsv"):
     log["block5k"] = search(qf, DB, f"{out}/block5k.tsv", ["--block-size", "5000"])
-for k in range(1, int(os.environ.get("NSPLITS", "3")) + 1):  # 3 in the first run; 10 after review
+for k in range(1, int(os.environ.get("NSPLITS", "3")) + 1):  # 3 in the first run; 10 in a later run
     dst = f"{out}/batch_rand{k}.tsv"
     if os.path.exists(dst):
         continue

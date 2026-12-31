@@ -1,4 +1,4 @@
-"""Suite G, both directions for every tool (second review round). Each tool's own score picks the direction, never the reference alignment.
+"""Suite G, both directions for every tool (added later). Each tool's own score picks the direction, never the reference alignment.
 Reuses the parsers of analyze_suiteG.py. FIXED COPY: DaliLite forward = R/dali only, swapped = R/dali_rev only (the original passed dali2(), the already merged result, as both).
 Usage: python -I analyze_suiteG_bidir_fixed.py SUITEG_DIR FWD_RAW_DIR SWAP_RAW_DIR ANALYZE_SUITEG_PY OUT_DIR
 """

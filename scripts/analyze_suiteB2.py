@@ -1,5 +1,5 @@
 """Audited version of 2026-12-26 (v1_audit_fixes_r1). Changes: the coverage of a pair is that of the direction whose score is kept; a value that is not a number, or an id that is not in the domain table, stops the run.
-Suite B evaluation, revised after review.
+Suite B evaluation, revised later.
 Changes vs analyze_suiteB.py:
 - pairs a tool did not report are 'not found' (never hits), instead of a -1e9 sentinel that could become the threshold;
 - recall at a common 0.5% FPR (reachable by every tool, incl. via search which reports only 0.53% of negatives),

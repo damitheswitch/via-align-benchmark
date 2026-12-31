@@ -1,4 +1,4 @@
-"""Referee checks from stored scores (exploratory, 2026-12-28). Usage: python -I run2.py PROJECT WORK CACHE
+"""Additional checks from stored scores (exploratory, 2026-12-28). Usage: python -I run2.py PROJECT WORK CACHE
 B2_precision.tsv: share of true pairs among the calls at each FPR. B2_per_query_cut.tsv: recall per query when every query gets its own cut-off (at most k false hits), which removes any gain from scores being comparable between queries.
 B2_group_robust.tsv: effective number of groups, leave-one-group-out range of the pooled lead, group mean over groups with >=5 and >=10 hard pairs, groups won, tied and lost. B2_precutoff_size.tsv: lead by the number of pre-cut-off ECOD domains in the H-group. B2_adjust_off.tsv: search without its third-chain adjustment."""
 import sys

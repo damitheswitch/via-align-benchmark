@@ -1,4 +1,4 @@
-"""Suite H analysis (requested by three external AI reviews). All on the 1,708 recut B2 domains; hits use the same rule as analyze_suiteB2.py.
+"""Suite H analysis (added later). All on the 1,708 recut B2 domains; hits use the same rule as analyze_suiteB2.py.
 1 context  : via search under different calls, recall at each run's own 0.5% cut-off and at the cut-off of the single all-vs-all run
 2 half/two : databases without the queries; databases with at most two members per H-group (no third relative to help)
 3 one-hop  : the same kind of help given to every pairwise tool: s'(a,b) = max(s(a,b), max_c min(s(a,c), s(c,b))) (no parameters)

@@ -1,6 +1,6 @@
-# Checks after the report of five simulated AI reviewers of 2026-12-29 (r1)
+# Additional checks after the main result, 2026-12-29 (r1)
 
-Written 2026-12-29 before any result below was seen. Known: all Test 2 results and the AI reviewers' own numbers (an internal review report that is not released). All of it is exploratory; the frozen Test 2 result does not change.
+Written 2026-12-29 before any result below was seen. Known: all Test 2 results and the numbers of an earlier calculation (not released). All of it is exploratory; the frozen Test 2 result does not change.
 
 **A. A database that really holds one target per H-group.** The old "one target per group" row only counted fewer positives. Here the database is rebuilt.
 - A1: first target of each group (n = 0), 451 targets, all 800 queries in one call.

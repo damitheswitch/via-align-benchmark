@@ -1,6 +1,6 @@
-# Checks after the second report of five simulated AI reviewers (r2): results, 2026-12-29
+# Second set of additional checks after the main result (r2): results, 2026-12-29
 
-Rules in `PROTOCOL.md` (written before our own numbers, but with the AI reviewers' values already seen). Tables in `tables/`. Exploratory. No engine was run. Points are percentage points; intervals 95%, 2,000 resamples of the H-groups.
+Rules in `PROTOCOL.md` (written before our own numbers, but with the values of an earlier calculation already seen). Tables in `tables/`. Exploratory. No engine was run. Points are percentage points; intervals 95%, 2,000 resamples of the H-groups.
 
 **T1. Achieved false hits.** "0.5% FPR" and "one false hit per query" are caps. Tools with coarse scores stay below them: Foldseek used 6,222 of 7,126 (Test 1), 7,991 of 8,218 and 751 of 800 (Test 2); DaliLite 6,581 of 7,126. `budgets_test1.tsv`, `budgets_test2.tsv`.
 

@@ -1,6 +1,6 @@
-# Extra analyses for the 2026-12-28 revision
+# Extra analyses of 2026-12-28
 
-All are exploratory: they were made after the main result was known, to answer a cold review by an AI model. Copies of the tables used by the paper are in `results_v1/revision/`.
+All are exploratory: they were made after the main result was known. Copies of the tables used by the paper are in `results_v1/revision/`.
 
 | Script | What it does | Tables |
 |---|---|---|

@@ -1,4 +1,4 @@
-"""Suite C3: natural disordered tails on HARD pairs (external review: Suite C used same-family targets, where the signal is strong).
+"""Suite C3: natural disordered tails on HARD pairs (added later: Suite C used same-family targets, where the signal is strong).
 Fixed before any tool was run:
 - queries: the Suite C truncation series (same files: domain core + first t residues of the natural AlphaFold tail);
 - superfamily of a Pfam family: best MMseqs2 hit of the query cores in SCOPe40 (E <= 1e-3, covering at least half of both: without this rule the UBA domain PF00627 was labelled kinase, found before any score was read), majority vote over queries; no structure tool is used;

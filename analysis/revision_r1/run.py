@@ -1,4 +1,4 @@
-"""Extra tables for the 2026-12-28 revision, from stored scores only (no engine). Exploratory.
+"""Extra tables of 2026-12-28, from stored scores only (no engine). Exploratory.
 Uses the sets, thresholds, draws and pair rules of scripts/sensitivity/b2_audit.py. Usage: python -I run.py PROJECT WORK CACHE drop|curves
 drop:   B2_largest_groups.tsv (recall and leads without the 2 and the 4 largest H-groups; the 2-group rows must equal B2_sensitivity.tsv), B2_leave_one_group.tsv
 curves: B2_curves.tsv (recall from 0.01 to 1% FPR, both measures, search with its print cut-off lowered), B2_group_size.tsv"""

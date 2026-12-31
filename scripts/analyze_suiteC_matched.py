@@ -1,4 +1,4 @@
-"""Suite C follow-up (after review): like-for-like detection, mechanism columns, pLDDT-filter arm differences.
+"""Suite C follow-up (added later): like-for-like detection, mechanism columns, pLDDT-filter arm differences.
 A query unit is (query accession, Pfam family): O94851 enters under two families.
 Usage: python analyze_suiteC_matched.py PROJECT_DIR
 """

@@ -1,4 +1,4 @@
-"""Suite H, fourth part (reviews of the rewritten draft). Everything from stored outputs; no aligner is run.
+"""Suite H, fourth part (added later). Everything from stored outputs; no aligner is run.
 1 parts    : the search stage's pair score alone, family score, and the aligner on the same candidate pairs, at the FPRs all of them reach
 2 robust   : lead of search as a mean over H-groups and without H-group 11.1, cut-off re-estimated in every resample
 3 directed : one query per call against the fixed database, no better-of-two-directions; pooled and per-query measures
